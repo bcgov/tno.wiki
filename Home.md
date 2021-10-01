@@ -26,11 +26,11 @@ Today's News Online (TNO) is a news aggregation system that takes in news source
 | Development | How to setup your local environment and get developing |
 | Architecture | Understand the workflow, processes, services, infrastructure |
 | DevOps | Setup and configure environments and pipelines to support automated build, test, and deploy |
-| Security |  |
-| App: Editor |  |
-| API: Editor |  |
-| App: Subscriber |  |
-| Database |  |
+| Security | Authentication, membership, design, and network |
+| App: Editor | Web application to support editors managing the app and content |
+| API: Editor | RESTful API to support the application |
+| App: Subscriber | Web application to support subscribers viewing and searching content |
+| Database | Application data location |
 
 ## Primary Features
 
