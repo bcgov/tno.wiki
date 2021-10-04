@@ -44,7 +44,7 @@ The intent of this project is to modernize the TNO platform, redesigning, -re-ar
 
 > The solution will be design with the following goals; Modern, Containerized, Cloud, Microservice, Secure, Responsive, Scalable, Maintainable, Upgradeable, and Engaging.
 
-![Features](assets/features.svg)
+[![Features](/assets/features.svg)](/assets/features.svg)
 
 ### Ingest
 
