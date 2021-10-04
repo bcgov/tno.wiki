@@ -21,22 +21,23 @@ Today's News Online (TNO) is a news aggregation system that takes in news source
 
 ## Table of Contents
 
-| Subject | Description |
-| -- | -- |
-| [Development](https://github.com/bcgov/tno/blob/master/docs/DEVELOPMENT.md) | How to setup your local environment and get developing |
-| [Development Environment](Development) | Dependencies and container management |
-| [Application Processes](Processes) | Solution workflow processes and components |
-| [Architecture](Architecture) | How everything is wired together |
-| [DevOps](DevOps) | Setup and configure environments and pipelines to support automated build, test, and deploy |
-| [Security](Security) | Authentication, membership, design, and network |
-| [Environments](Environments) | Infrastructure to support solution |
-| [App: Editor](App-Editor) | React - Web application to support editors managing the app and content |
-| [API: Editor](API-Editor) | Java - RESTful API to support the editor application |
-| [App: Subscriber](App-Subscriber) | React - Web application to support subscribers viewing and searching content |
-| [API: Subscriber](API-Subscriber) | Java - RESTful API to support the subscriber application |
-| [Database](App-Database) | PostgreSQL - Application data location |
-| [Search](Search) | Elasticsearch - Indexing and searching content |
-| [Queue](Queue) | Kafka - Publisher/Subscriber services |
+| Subject                                                                     | Description                                                                                 |
+| --------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------- |
+| [Timeline](Timeline)                                                        | Project timeline and schedule                                                               |
+| [Development](https://github.com/bcgov/tno/blob/master/docs/DEVELOPMENT.md) | How to setup your local environment and get developing                                      |
+| [Development Environment](Development)                                      | Dependencies and container management                                                       |
+| [Application Processes](Processes)                                          | Solution workflow processes and components                                                  |
+| [Architecture](Architecture)                                                | How everything is wired together                                                            |
+| [DevOps](DevOps)                                                            | Setup and configure environments and pipelines to support automated build, test, and deploy |
+| [Security](Security)                                                        | Authentication, membership, design, and network                                             |
+| [Environments](Environments)                                                | Infrastructure to support solution                                                          |
+| [App: Editor](App-Editor)                                                   | React - Web application to support editors managing the app and content                     |
+| [API: Editor](API-Editor)                                                   | Java - RESTful API to support the editor application                                        |
+| [App: Subscriber](App-Subscriber)                                           | React - Web application to support subscribers viewing and searching content                |
+| [API: Subscriber](API-Subscriber)                                           | Java - RESTful API to support the subscriber application                                    |
+| [Database](App-Database)                                                    | PostgreSQL - Application data location                                                      |
+| [Search](Search)                                                            | Elasticsearch - Indexing and searching content                                              |
+| [Queue](Queue)                                                              | Kafka - Publisher/Subscriber services                                                       |
 
 ## Primary Features
 
@@ -48,11 +49,11 @@ The intent of this project is to modernize the TNO platform, redesigning, -re-ar
 
 ### Ingest
 
-Listen, receive, and Import content.  Organize and identify each type of media content.  Manage connections and sources.  Copy content to data store.
+Listen, receive, and Import content. Organize and identify each type of media content. Manage connections and sources. Copy content to data store.
 
 ### Store
 
-Storage of content on file shares, database, and cloud storage.  Some content begins its lifecycle here by being uploaded directly by publishers.  Make content available for the duration of its lifecycle.
+Storage of content on file shares, database, and cloud storage. Some content begins its lifecycle here by being uploaded directly by publishers. Make content available for the duration of its lifecycle.
 
 ### Transcribe
 
@@ -68,19 +69,19 @@ All content is indexed so that it can be analyzed, categorized, identified, and 
 
 ### Editor Tools
 
-Editor app enables creating, reviewing, editing, and publishing content.  Generate and maintain reports, alerts, and subscriptions.  Administrative tools for user management, scheduling, reports, and alerts.
+Editor app enables creating, reviewing, editing, and publishing content. Generate and maintain reports, alerts, and subscriptions. Administrative tools for user management, scheduling, reports, and alerts.
 
 ### Subscriber Tools
 
-Subscriber app enables users to view and search content.  Generate reports and alerts.
+Subscriber app enables users to view and search content. Generate reports and alerts.
 
 ### Report/Alert
 
-Scheduled notifications containing aggregated categorized content.  Real time activity based alerts.
+Scheduled notifications containing aggregated categorized content. Real time activity based alerts.
 
 ### Archive/Clean
 
-Enforce licensing agreements for archiving and purging content. 
+Enforce licensing agreements for archiving and purging content.
 
 ### Monitor
 

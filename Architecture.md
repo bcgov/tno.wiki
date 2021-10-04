@@ -1,3 +1,3 @@
 # Architecture
 
-![Architecture](assets/architecture.png)
+![Architecture](assets/architecture.svg)
