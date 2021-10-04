@@ -1,5 +1,26 @@
 # Today's News Online (TNO)
 
+<style>
+  .image { 
+    float: left;
+    width: 100px;
+    padding: 5px;
+  }
+
+  .features {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: stretch;
+
+    div img {
+      float: left;
+      width: 100px;
+      padding: 5px;
+    }
+  }
+</style>
+
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
 [![contributions welcome](https://img.shields.io/badge/contributions-welcome-brightgreen.svg?style=flat)](https://github.com/bcgov/tno/issues)
 [![Lifecycle:Experimental](https://img.shields.io/badge/Lifecycle-Experimental-339999)](https://github.com/bcgov/tno/wiki)
@@ -46,37 +67,78 @@ The intent of this project is to modernize the TNO platform, redesigning, -re-ar
 
 [![Features](assets/features.svg)](assets/features.svg)
 
+<div class="features">
+<div>
+
 ### Ingest
 
+<img src="assets/ingest.svg" alt="Ingest">
+
 Listen, receive, and Import content.  Organize and identify each type of media content.  Manage connections and sources.  Copy content to data store.
+</div>
+
+<div>
+
 ### Store
 
+<img src="assets/store.svg" alt="Store">
+
 Storage of content on file shares, database, and cloud storage.  Some content begins its lifecycle here by being uploaded directly by publishers.  Make content available for the duration of its lifecycle.
+</div>
+<div>
 
 ### Transcribe
 
+<img src="assets/store.svg" alt="Transcribe">
+
 Video and audio content must be transcribed, or the transcription provided with the content must be extracted.
+</div>
+<div>
+
 ### NLP
 
 All content goes through Natural Language Processing to extract information that can be indexed.
+</div>
+<div>
+
 ### Search
 
 All content is indexed so that it can be analyzed, categorized, identified, and searched.
+</div>
+<div>
+
 ### Editor Tools
 
 Editor app enables creating, reviewing, editing, and publishing content.  Generate and maintain reports, alerts, and subscriptions.  Administrative tools for user management, scheduling, reports, and alerts.
+</div>
+<div>
+
 ### Subscriber Tools
 
 Subscriber app enables users to view and search content.  Generate reports and alerts.
+</div>
+<div>
+
 ### Report/Alert
 
 Scheduled notifications containing aggregated categorized content.  Real time activity based alerts.
+</div>
+<div>
+
 ### Archive/Clean
 
 Enforce licensing agreements for archiving and purging content. 
+</div>
+<div>
+
 ### Monitor
 
 Provide analytics on all aspects of the solution.
+</div>
+<div>
+
 ### DevOps
 
 Provide tools, automation, and infrastructure to support the solution
+</div>
+</div>
