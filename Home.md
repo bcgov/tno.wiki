@@ -67,7 +67,7 @@ The intent of this project is to modernize the TNO platform, redesigning, -re-ar
 
 ### Ingest
 
-<img src="assets/ingest.svg" alt="Ingest" class="image">
+<img src="assets/ingest.svg" alt="Ingest" style="width: 100px; float: left;">
 
 Listen, receive, and Import content.  Organize and identify each type of media content.  Manage connections and sources.  Copy content to data store.
 
