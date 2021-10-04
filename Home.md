@@ -23,14 +23,20 @@ Today's News Online (TNO) is a news aggregation system that takes in news source
 
 | Subject | Description |
 | -- | -- |
-| Development | How to setup your local environment and get developing |
-| Architecture | Understand the workflow, processes, services, infrastructure |
-| DevOps | Setup and configure environments and pipelines to support automated build, test, and deploy |
-| Security | Authentication, membership, design, and network |
-| App: Editor | Web application to support editors managing the app and content |
-| API: Editor | RESTful API to support the application |
-| App: Subscriber | Web application to support subscribers viewing and searching content |
-| Database | Application data location |
+| [Development](https://github.com/bcgov/tno/blob/master/docs/DEVELOPMENT.md) | How to setup your local environment and get developing |
+| [Development Environment](/Development) | Dependencies and container management |
+| [Application Processes](/Processes) | Solution workflow processes and components |
+| [Architecture](/Architecture) | How everything is wired together |
+| [DevOps](/DevOps) | Setup and configure environments and pipelines to support automated build, test, and deploy |
+| [Security](/Security) | Authentication, membership, design, and network |
+| [Environments](/Environments) | Infrastructure to support solution |
+| [App: Editor](/App-Editor) | React - Web application to support editors managing the app and content |
+| [API: Editor](/API-Editor) | Java - RESTful API to support the editor application |
+| [App: Subscriber](/App-Subscriber) | React - Web application to support subscribers viewing and searching content |
+| [API: Subscriber](/API-Subscriber) | Java - RESTful API to support the subscriber application |
+| [Database](/App-Database) | PostgreSQL - Application data location |
+| [Search](/Search) | Elasticsearch - Indexing and searching content |
+| [Queue](/Queue) | Kafka - Publisher/Subscriber services |
 
 ## Primary Features
 
@@ -38,15 +44,5 @@ The intent of this project is to modernize the TNO platform, redesigning, -re-ar
 
 > The solution will be design with the following goals; Modern, Containerized, Cloud, Microservice, Secure, Responsive, Scalable, Maintainable, Upgradeable, and Engaging.
 
-![Ingest](assets/primary-feature-ingest.png)
-![Ingest](assets/primary-feature-store.png)
-![Ingest](assets/primary-feature-transcribe.png)
-![Ingest](assets/primary-feature-nlp.png)
-![Ingest](assets/primary-feature-index.png)
-![Ingest](assets/primary-feature-editor.png)
-![Ingest](assets/primary-feature-subscriber.png)
-![Ingest](assets/primary-feature-report.png)
-![Ingest](assets/primary-feature-archive.png)
-![Ingest](assets/primary-feature-monitor.png)
-![Ingest](assets/primary-feature-devops.png)
+![Features](assets/features.png)
 
