@@ -44,5 +44,39 @@ The intent of this project is to modernize the TNO platform, redesigning, -re-ar
 
 > The solution will be design with the following goals; Modern, Containerized, Cloud, Microservice, Secure, Responsive, Scalable, Maintainable, Upgradeable, and Engaging.
 
-![Features](assets/features.png)
+![Features](assets/features.svg)
 
+### Ingest
+
+Listen, receive, and Import content.  Organize and identify each type of media content.  Manage connections and sources.  Copy content to data store.
+### Store
+
+Storage of content on file shares, database, and cloud storage.  Some content begins its lifecycle here by being uploaded directly by publishers.  Make content available for the duration of its lifecycle.
+
+### Transcribe
+
+Video and audio content must be transcribed, or the transcription provided with the content must be extracted.
+### NLP
+
+All content goes through Natural Language Processing to extract information that can be indexed.
+### Search
+
+All content is indexed so that it can be analyzed, categorized, identified, and searched.
+### Editor Tools
+
+Editor app enables creating, reviewing, editing, and publishing content.  Generate and maintain reports, alerts, and subscriptions.  Administrative tools for user management, scheduling, reports, and alerts.
+### Subscriber Tools
+
+Subscriber app enables users to view and search content.  Generate reports and alerts.
+### Report/Alert
+
+Scheduled notifications containing aggregated categorized content.  Real time activity based alerts.
+### Archive/Clean
+
+Enforce licensing agreements for archiving and purging content. 
+### Monitor
+
+Provide analytics on all aspects of the solution.
+### DevOps
+
+Provide tools, automation, and infrastructure to support the solution
