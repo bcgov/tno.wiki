@@ -2,9 +2,20 @@
 
 <style>
   .image { 
-    float: left;
     width: 100px;
-    padding: 5px;
+    padding: 10px;
+    float:left;
+  }
+  
+  .image::after { 
+    float:right;
+  }
+
+  .image + p::after {
+    content: "";
+    clear: both;
+    display: table;
+    overflow: auto;
   }
 </style>
 
