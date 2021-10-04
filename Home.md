@@ -1,24 +1,5 @@
 # Today's News Online (TNO)
 
-<style>
-  .image { 
-    width: 100px;
-    padding: 10px;
-    float:left;
-  }
-  
-  .image::after { 
-    float:right;
-  }
-
-  .image + p::after {
-    content: "";
-    clear: both;
-    display: table;
-    overflow: auto;
-  }
-</style>
-
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
 [![contributions welcome](https://img.shields.io/badge/contributions-welcome-brightgreen.svg?style=flat)](https://github.com/bcgov/tno/issues)
 [![Lifecycle:Experimental](https://img.shields.io/badge/Lifecycle-Experimental-339999)](https://github.com/bcgov/tno/wiki)
@@ -67,19 +48,13 @@ The intent of this project is to modernize the TNO platform, redesigning, -re-ar
 
 ### Ingest
 
-| | |
-|-|-|
-|<img src="assets/ingest.svg" alt="Ingest" style="width: 100px; float: left;">|Listen, receive, and Import content.  Organize and identify each type of media content.  Manage connections and sources.  Copy content to data store.|
+Listen, receive, and Import content.  Organize and identify each type of media content.  Manage connections and sources.  Copy content to data store.
 
 ### Store
-
-<img src="assets/store.svg" alt="Store" class="image">
 
 Storage of content on file shares, database, and cloud storage.  Some content begins its lifecycle here by being uploaded directly by publishers.  Make content available for the duration of its lifecycle.
 
 ### Transcribe
-
-<img src="assets/transcribe.svg" alt="Transcribe" class="image">
 
 Video and audio content must be transcribed, or the transcription provided with the content must be extracted.
 
