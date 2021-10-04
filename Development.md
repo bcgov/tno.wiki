@@ -1,3 +1,3 @@
 # Development
 
-![Development](assets/development.svg)
+![Development](assets/development.png)
