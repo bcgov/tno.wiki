@@ -6,6 +6,8 @@ This enables developers to have identical development environments which ensures
 
 > You should no longer need to worry about "it works on my computer, not sure why it doesn't work in yours".
 
+Refer to the repo docs for more information - [here](https://github.com/bcgov/tno/blob/master/docs/DEVELOPMENT.md).
+
 ## Diagram
 
 Through the use of Docker all required components of the solution can be run locally to build and test each feature.
