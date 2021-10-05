@@ -39,7 +39,7 @@ Each service is a Kafka Producer which ensures all content events are pushed int
 | Recorder - Stream   | Service that records streamed video                                   |
 | Recorder - TV       | Service that records TV                                               |
 | Recorder = Radio    | Service that records radio                                            |
-| File Share Listener | Service that listends for file uploads to file shares                 |
+| File Share Listener | Service that listens for file uploads to file shares                  |
 | Editor App          | Web application that provides editors ability to manually add content |
 
 ### Workflow Activities
