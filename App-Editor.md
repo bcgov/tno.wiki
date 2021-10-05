@@ -1,5 +1,3 @@
-# Editor Application
-
 This is a React web application that provides editors a way to create, publish, update, and review content. Administrators can create, manage, automated reports and alerts. Administrators can manage user subscriptions and content licensing agreements.
 
 This is the primary internal access point of the TNO solution and is focused on supporting the external subscriber application.

@@ -1,5 +1,3 @@
-# Subscriber Application
-
 This is a React web application that provides subscribers a way to search, read, view, listen to content. Users can create, manage, and subscribe to reports and alerts.
 
 This is the primary external access point of the TNO solution and is the core features that users are interested in.

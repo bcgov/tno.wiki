@@ -1,5 +1,3 @@
-# Development
-
 One of the overarching goals of the TNO project is to ensure the long-term maintainability and incremental enhance-ability of the solution.
 To support this, Docker containers will be used to allow developers to generate identical or similar local environments which will speed up development and testing.
 

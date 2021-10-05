@@ -1,5 +1,3 @@
-# Timeline
-
 > The schedule has not yet been planned, this is only an example.
 
 |           Date | Event                                                                                                                                                                       |

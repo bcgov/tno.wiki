@@ -1,5 +1,3 @@
-# Editor API
-
 This RESTful API supports the Editor Web Application.
 It is built with the Java Spring framework.
 

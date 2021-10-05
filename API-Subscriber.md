@@ -1,5 +1,3 @@
-# Subscriber API
-
 This RESTful API supports the Subscriber Web Application.
 It is built with the Java Spring framework.
 

@@ -1,5 +1,3 @@
-# Architecture
-
 TNO has been designed with a modern containerized, microservice architecture.
 This will enable future incremental enhancements, while remaining independently maintainable.
 Cloud based architecture ensures both horizontal and vertical scalability, while also enabling cross platform connectivity and transferability.

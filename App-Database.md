@@ -1,5 +1,3 @@
-# Application Database
-
 The TNO solution has several data sources and data storage locations.
 To support the configuration and web applications there is a relational PostgreSQL database.
 This database provides tables to structure and manage editor, subscriber, and administrator features within the Editor and Subscriber web applications.

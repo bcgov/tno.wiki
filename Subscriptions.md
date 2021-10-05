@@ -1,5 +1,3 @@
-# Subscriptions
-
 TNO provides a subscription service to users that enables them to access content by signing into the subscriber web application.
 
 > The Subscription solution has not yet been fully designed or implemented.

@@ -1,5 +1,3 @@
-# Queue Services
-
 Apache Kafka has been implemented to support the Queue.
 The Queue enables a performant process where all other dependent and independent systems can interact with.
 This enables horizontal and vertical scaling, along with enabling the ability to separate other services geographically.
