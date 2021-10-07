@@ -8,8 +8,12 @@ This enables developers to have identical development environments which ensures
 
 Refer to the repo docs for more information - [here](https://github.com/bcgov/tno/blob/master/docs/DEVELOPMENT.md).
 
-## Diagram
+## Tooling
 
-Through the use of Docker all required components of the solution can be run locally to build and test each feature.
+Through the use of Docker most required components of the solution can be run locally to build and test each feature.
+There are a few cloud dependencies that are required for a few of the features.
+These require an Azure subscription to a few services, Storage, Cognitive Services, and Video Analyzer.
+
+> Some of these dependencies may/will change over the course of the project.
 
 ![Development](assets/development.png)
