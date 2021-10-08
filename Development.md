@@ -29,7 +29,7 @@ The source code is organized to keep the many different parts and technology gro
 | /.github        | Configuration for GitHub, and GitHub Actions                                                 |
 | /.vscode        | Configuration for VS Code                                                                    |
 | /libs           | Various dependency libraries required by the other projects                                  |
-| /libs/java/dal  | Data Access Layer to connect to the database                                                 |
+| /libs/java/dal  | Data Access Layer to connect to the data sources                                             |
 | /libs/java/core | Common library package for the java projects                                                 |
 | /libs/npm/core  | Common library package for the react web applications                                        |
 | /api            | Backend RESTful APIs and associated projects projects                                        |
@@ -45,6 +45,27 @@ The source code is organized to keep the many different parts and technology gro
 | /openshift      | Infrastructure as code, everything to setup Openshift                                        |
 | /test           | Global testing tools for the solution. All other tests will be within each project           |
 | /tools          | Tools that are used in the solution for development                                          |
+
+## Common Components and Libraries
+
+Common components and libraries that are shared between different parts of the solution should be separated and placed in the `/libs` folder.
+These libraries should be packaged into their respective language package managers (Maven, npm, Nuget, Docker, ...) so that they can be imported as dependencies ino multiple projects.
+An example of this is the DAL to connect to the various data sources.
+It will use Hibernate and enable the Java Spring APIs access to the data.
+The APIs will continue to be light weight and only server their specific purpose of listening for requests and providing responses.
+All the actual work will be performed by these commonly shared libraries to apply business rules and data access.
+
+Examples of common components.
+
+- dal.db: Data Access Layer to PostgreSQL database
+- dal.es: Data Access Layer to Elasticsearch
+- dal.kafka: Data Access Layer to Kafka
+- dal.azure.blob: Data Access Layer to Azure
+- dal.azure.cognitiveservices: Data Access Layer to Azure Cognitive Services
+- dal.azure.videoanalyzer: Data Access Layer to Azure Video Analyzer
+- bl: Business Layer which will reference the various DALs and enforce business rules
+
+This architecture while more complex than placing all the code in a single project, will ensure SOLID principles.
 
 ## Source Control Workflow Strategy
 
