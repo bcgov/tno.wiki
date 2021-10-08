@@ -21,23 +21,23 @@ Today's News Online (TNO) is a news aggregation system that takes in news source
 
 ## Table of Contents
 
-| Subject                                                                           | Description                                                                                 |
-| --------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------- |
-| [Timeline](Timeline)                                                              | Project timeline and schedule                                                               |
-| [Begin Development](https://github.com/bcgov/tno/blob/master/docs/DEVELOPMENT.md) | How to setup your local environment and get developing                                      |
-| [Development Environment](Development)                                            | Dependencies and container management                                                       |
-| [Application Processes](Processes)                                                | Solution workflow processes and components                                                  |
-| [Architecture](Architecture)                                                      | How everything is wired together                                                            |
-| [DevOps](DevOps)                                                                  | Setup and configure environments and pipelines to support automated build, test, and deploy |
-| [Security](Security)                                                              | Authentication, membership, roles, and network                                              |
-| [Infrastructure](Infrastructure)                                                  | Infrastructure and environments to support solution                                         |
-| [Queue](Queue)                                                                    | Kafka - Publisher/Subscriber services                                                       |
-| [Search](Search)                                                                  | Elasticsearch - Indexing and searching content                                              |
-| [Database](App-Database)                                                          | PostgreSQL - Application data location                                                      |
-| [App: Editor](App-Editor)                                                         | React - Web application to support editors managing the app and content                     |
-| [API: Editor](API-Editor)                                                         | Java - RESTful API to support the editor application                                        |
-| [App: Subscriber](App-Subscriber)                                                 | React - Web application to support subscribers viewing and searching content                |
-| [API: Subscriber](API-Subscriber)                                                 | Java - RESTful API to support the subscriber application                                    |
+| Subject                                                                     | Description                                                                                 |
+| --------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------- |
+| [Timeline](Timeline)                                                        | Project timeline and schedule                                                               |
+| [Get Started](https://github.com/bcgov/tno/blob/master/docs/DEVELOPMENT.md) | How to setup your local environment and get developing                                      |
+| [Development](Development)                                                  | Dependencies and container management                                                       |
+| [Application Processes](Processes)                                          | Solution workflow processes and components                                                  |
+| [Architecture](Architecture)                                                | How everything is wired together                                                            |
+| [DevOps](DevOps)                                                            | Setup and configure environments and pipelines to support automated build, test, and deploy |
+| [Security](Security)                                                        | Authentication, membership, roles, and network                                              |
+| [Infrastructure](Infrastructure)                                            | Infrastructure and environments to support solution                                         |
+| [Queue](Queue)                                                              | Kafka - Publisher/Subscriber services                                                       |
+| [Search](Search)                                                            | Elasticsearch - Indexing and searching content                                              |
+| [Database](App-Database)                                                    | PostgreSQL - Application data location                                                      |
+| [App: Editor](App-Editor)                                                   | React - Web application to support editors managing the app and content                     |
+| [API: Editor](API-Editor)                                                   | Java - RESTful API to support the editor application                                        |
+| [App: Subscriber](App-Subscriber)                                           | React - Web application to support subscribers viewing and searching content                |
+| [API: Subscriber](API-Subscriber)                                           | Java - RESTful API to support the subscriber application                                    |
 
 ## Primary Features
 

@@ -9,6 +9,25 @@ Each component is designed with the SOLID principles to ensure independent lifec
 
 > The TNO architecture has not yet been fully designed or implemented.
 
+## Project Goals
+
+- Rewriting entire legacy application in current and modern language
+- Open source Today’s News Online application code to allow continuous improvement by vendor community
+- Reduce / eliminate vendor lock-in limitation and risk.
+- Reviewing and improving current database architecture
+- Creating and implementing a new modern architecture and design, as a minimal viable product (MVP) that allows TNO staff to work from home option
+- Allowing better performance of the application, with faster integration with media providers and partners and higher-quality video content.
+- Be scalable and flexible, more secure, and responsive to users’ requirements
+- Improving / modernizing user interfaces (desktop and mobile)
+- Meet “report send” deadlines, while including new content added within five minutes of send time
+- Faster posting times of video & audio
+- Allow integration with features such as Artificial Intelligence(AI) / Machine Learning (ML) services and other advanced analytics services that will improve usability and quality of TNO data
+- Provide staff with the tools to better monitor and measure new, non-traditional media sources
+- Maximize new tools and data to improve integration of live media events
+- Integrate MS Azure’s audio-to-text tool into application for both live and pre-recorded events and programing
+- Improve integration of third-party social media content into overall product including mainstream sources
+- Configure automated testing, including security testing, continuous integration / continuous development pipelines
+
 ## Diagram
 
 The following diagram provides a high-level overview of the integrated components, services, infrastructure and workflow that is required to support the TNO solution.
