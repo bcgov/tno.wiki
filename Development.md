@@ -57,6 +57,7 @@ All the actual work will be performed by these commonly shared libraries to appl
 
 Examples of common components.
 
+- core: Common functions, features, components, configuration
 - dal.db: Data Access Layer to PostgreSQL database
 - dal.es: Data Access Layer to Elasticsearch
 - dal.kafka: Data Access Layer to Kafka
