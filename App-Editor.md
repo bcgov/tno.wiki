@@ -18,3 +18,8 @@ Published content can be directed to reports, alerts, and sections within the we
 ## Snippets
 
 The legacy solution has a tool called **Snippets** which enables Editors to search for content then create and publish snippets.
+
+## CBRA Reports
+
+The legacy solution has a tool called" **Reports** which is used to generate a CBRA report.
+This report provides time spent editing content.
