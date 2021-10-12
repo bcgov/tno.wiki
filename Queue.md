@@ -48,3 +48,10 @@ The TNO solution will have several services (Consumers) that will pull content f
 | Index/Search            | Elasticsearch storage and indexing of content for the purpose of search   |
 | Store Content           | All metadata and content is stored within TNO for it's licensed lifecycle |
 | Archive/Clean           | All content has license rules that must enforce lifecycle and lifespan    |
+
+## Diagram
+
+The following diagram provides the flow of data in relation to the Kafka queue.
+It represents the heart of the solution.
+
+![Queue](assets/queue.png)
