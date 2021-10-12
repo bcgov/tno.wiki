@@ -7,7 +7,10 @@ Audio and Video content is instead serviced and provided through additional serv
 
 > The Queue solution has not yet been fully designed or implemented.
 
-More information from **Apache Kafka** [here](https://kafka.apache.org/documentation/)
+More information from **Apache Kafka**
+
+- [Apache Kafka](https://kafka.apache.org/documentation/)
+- [Confluent Kafka](https://www.confluent.io/learn/kafka-tutorial/)
 
 # Producers
 
