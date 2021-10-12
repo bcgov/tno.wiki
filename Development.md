@@ -32,6 +32,9 @@ The source code is organized to keep the many different parts and technology gro
 | /libs/java/dal  | Data Access Layer to connect to the data sources                                             |
 | /libs/java/core | Common library package for the java projects                                                 |
 | /libs/npm/core  | Common library package for the react web applications                                        |
+| /services       | Backend Kafka Producers and Consumers (and other services)                                   |
+| /services/rss   | Backend Kafka Producer for ingesting RSS syndication feeds                                   |
+| /services/atom  | Backend Kafka Producer for ingesting ATOM syndication feeds                                  |
 | /api            | Backend RESTful APIs and associated projects projects                                        |
 | /api/editor     | Backend RESTful API for the editor app                                                       |
 | /api/subscriber | Backend RESTful API for the subscriber app                                                   |
