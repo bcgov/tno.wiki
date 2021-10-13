@@ -12,11 +12,11 @@ Producers are services that receive or fetch content from 3rd parties.
 
 The content is then picked up and added to the Queue.
 Apache Kafka has been implemented to support the Queue.
-The Queue enables a performant process where all other dependent and independent systems can interact with.
+The Queue enables a performant process where all other dependent and independent systems can interact, which allows abstraction and separation of concerns.
 This enables horizontal and vertical scaling, along with enabling the ability to separate other services geographically.
 The Queue also enables automated management of the lifecycle and lifespan of content.
 Audio and Video content is never uploaded to the Queue, however the metadata is.
-Audio and Video content is instead serviced and provided through additional services that are physically closer to the content, which enables better performance and reduces network bandwidth.
+Audio and Video content is instead maintained and provided through additional services that are physically closer to the content, which enables better performance and reduces network bandwidth.
 
 Once content is in the Queue, consumers automatically pick it up and begin transcription, natural language processing, and indexing of the content and it's metadata.
 These processes and services enable searching, viewing, reporting, and analysis of the content and subscriber activities.
