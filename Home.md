@@ -27,7 +27,7 @@ Today's News Online (TNO) is a news aggregation system that takes in news source
 | [Get Started](https://github.com/bcgov/tno/blob/master/docs/DEVELOPMENT.md) | How to setup your local environment and get developing                                      |
 | [Development](Development)                                                  | Dependencies and container management                                                       |
 | [Questions](Questions)                                                      | Questions and Inquires that need answers                                                    |
-| [Application Processes](Processes)                                          | Solution workflow processes and components                                                  |
+| [Application Workflow](Workflow)                                            | Solution workflow processes and components                                                  |
 | [Architecture](Architecture)                                                | How everything is wired together                                                            |
 | [DevOps](DevOps)                                                            | Setup and configure environments and pipelines to support automated build, test, and deploy |
 | [Security](Security)                                                        | Authentication, membership, roles, and network                                              |
