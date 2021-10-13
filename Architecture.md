@@ -5,7 +5,7 @@ Cloud based architecture ensures both horizontal and vertical scalability, while
 Another goal of the TNO solution is to limit or eliminate vendor lock-in.
 Features have been designed and built with opensource and industry leading libraries, tools, languages, and services.
 
-Each component is designed with the SOLID principles to ensure independent lifecycle, maintainability, configurability, and extendability.
+Each component is designed with the [SOLID](https://en.wikipedia.org/wiki/SOLID) principles to ensure independent lifecycle, maintainability, configurability, and extendability.
 
 > The TNO architecture has not yet been fully designed or implemented.
 
