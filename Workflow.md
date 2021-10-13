@@ -21,7 +21,7 @@ Audio and Video content is instead serviced and provided through additional serv
 Once content is in the Queue, consumers automatically pick it up and begin transcription, natural language processing, and indexing of the content and it's metadata.
 These processes and services enable searching, viewing, reporting, and analysis of the content and subscriber activities.
 
-![Processes](assets/processes-v2.png)
+![Workflow](assets/workflow.png)
 
 ### Inputs
 
