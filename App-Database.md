@@ -19,3 +19,74 @@ In addition to the relational database, there is also a non-relational database 
 | Tags        | Provide a way to identify content so that it can be organized |
 | Preferences | User preference configuration options                         |
 | Components  | Web page component configuration                              |
+
+## Audit Columns
+
+All tables will have the following common auditing columns.
+
+| Column      | Type        | Required | Description                                                      |
+| ----------- | ----------- | -------- | ---------------------------------------------------------------- |
+| CreatedById | uuid        | \*       | Loose foreign key reference to User, or blank guid for non-User. |
+| CreatedBy   | varchar(50) | \*       | Username to identify the source.                                 |
+| CreatedOn   | datetime    | \*       | Date and time when created.                                      |
+| UpdatedById | uuid        | \*       | Loose foreign key reference to User, or blank guid for non-User. |
+| UpdatedBy   | varchar(50) | \*       | Username to identify the source.                                 |
+| UpdatedOn   | datetime    | \*       | Date and time when updated.                                      |
+
+## Data Sources
+
+Manage the various data sources being imported into TNO.
+
+| Column            | Type          | Required     | Description                                                      |
+| ----------------- | ------------- | ------------ | ---------------------------------------------------------------- |
+| Id                | int           | PK, Sequence |                                                                  |
+| Name              | varchar(50)   | \*, Unique   |                                                                  |
+| Description       | varchar(2000) |              |                                                                  |
+| IsEnabled         | boolean       | \*           |                                                                  |
+| TypeId            | int           | \*, FK       |                                                                  |
+| LicenseId         | int           | \*, FK       |                                                                  |
+| ExpiresAfterNDays | int           | \*           | Number of days before content is purged. "`0`" represents never. |
+| LastRan           | datetime      |              | Date and time when the process was last run successfully.        |
+| ScheduleId        | int           | \*, FK       |                                                                  |
+
+## Data Source Types
+
+Identify the type of data source [RSS, ATOM, ]
+
+| Column      | Type          | Required     | Description |
+| ----------- | ------------- | ------------ | ----------- |
+| Id          | int           | PK, Sequence |             |
+| Name        | varchar(50)   | \*, Unique   |             |
+| Description | varchar(2000) |              |             |
+| IsEnabled   | boolean       | \*           |             |
+
+## Licenses
+
+Manage the different types of licenses.
+
+| Column            | Type          | Required     | Description                                                      |
+| ----------------- | ------------- | ------------ | ---------------------------------------------------------------- |
+| Id                | int           | PK, Sequence |                                                                  |
+| Name              | varchar(50)   | \*, Unique   |                                                                  |
+| Description       | varchar(2000) |              |                                                                  |
+| IsEnabled         | boolean       | \*           |                                                                  |
+| ExpiresAfterNDays | int           | \*           | Number of days before content is purged. "`0`" represents never. |
+
+## Schedules
+
+Manage the different types of schedules and when processes are run (and how often).
+A process will run as often as the schedule allows.
+Each time the processes runs it will connect to the configuration to determine whether it should still run.
+
+| Column            | Type          | Required     | Description                                                                                                                                                             |
+| ----------------- | ------------- | ------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Id                | int           | PK, Sequence |                                                                                                                                                                         |
+| Name              | varchar(50)   | \*, Unique   |                                                                                                                                                                         |
+| Description       | varchar(2000) |              |                                                                                                                                                                         |
+| IsEnabled         | boolean       | \*           |                                                                                                                                                                         |
+| DelayMilliseconds | int           | \*           | Number of milliseconds before the process attempts to run again.                                                                                                        |
+| RunAt             | datetime      |              | The time of day to begin running. "`null`" is used when the schedule is continuous                                                                                      |
+| Repeat            | int           | \*           | Number of times to run before waiting for next `RunAt`. "`0`" is used for continuous running.                                                                           |
+| RunOnWeekDays     | int           | \*           | Which weekdays to run on. [0=N/A, 1=Sunday, 2=Monday, 4=Tuesday, 8=Wednesday, 16=Thursday, 32=Friday, 64=Saturday]                                                      |
+| RunOnMonth        | int           | \*           | Which month to run on. [0=N/A, 1=January, 2=February, 4=March, 8=April, 16=May, 32=June, 64=July, 128=August, 256=September, 512=October, 1024=November, 2048=December] |
+| DayOfMonth        | int           | \*           | Which day of the month to run on. "`0`" means this setting is not applicable.                                                                                           |

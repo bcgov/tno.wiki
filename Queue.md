@@ -32,6 +32,9 @@ This content will be pushed to the queue so that additional processes can be per
 | File Share Listener | Service that listens for file uploads to file shares                  |
 | Editor App          | Web application that provides editors ability to manually add content |
 
+Producers will make a request to the TNO database for Data Source configuration.
+This configuration is used to manage the producer, whether it's enabled, when it will run, and how often it will run.
+
 # Consumers
 
 Kafka terms services that subscribe or pull content from the queue as a **Consumer**.
