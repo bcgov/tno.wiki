@@ -58,7 +58,7 @@ Storage of content on file shares, database, and cloud storage. Some content beg
 
 ### Transcribe
 
-Video and audio content must be transcribed, or the transcription provided with the content must be extracted. Editors must have opportunity to proof transcripts prior to alerting. Separate streams for English, Punjabi and Cantonese content. NEW FEATURE - automated transcription of raw A/V feed scanning for key words or issues.
+Video and audio content must be transcribed, or the transcription provided with the content must be extracted. Editors must have opportunity to proof transcripts prior to alerting. Separate streams for English, Punjabi and Cantonese content. NEW FEATURE - automated transcription of raw A/V feed scanning for key words or issues. COMPLAINT - transcripts need to come out much quicker.
 
 ### NLP
 
@@ -74,11 +74,11 @@ Editor app enables creating, reviewing, editing, and publishing content. Generat
 
 ### Subscriber Tools
 
-Subscriber app enables users to view and search content. Generate reports and alerts.
+Subscriber app enables users to view and search content. Generate reports and alerts. COMPLAINT - clients can't find what they are looking for on current site. Only search e-mail for alerted content before contacting TNO for help.
 
 ### Report/Alert
 
-Scheduled notifications containing aggregated categorized content. Real time activity based alerts.
+Scheduled notifications containing aggregated categorized content. Real time activity based alerts. COMPLAINT - alerts not close enough to real time. Report send times are unreliable. Can't find reports in Outlook - always ending up in trash or junk.
 
 ### Archive/Clean
 
@@ -91,3 +91,11 @@ Provide analytics on all aspects of the solution.
 ### DevOps
 
 Provide tools, automation, and infrastructure to support the solution
+
+### Analytics
+
+Develop new analytics to replace and/or amalgamate historic data such as circulation, reach, earned media, etc. New analytics must be live.
+
+### New Client Products
+
+Event Report Card - QP Report Card - Top Issues (AM) & (PM).
