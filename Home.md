@@ -80,6 +80,10 @@ Subscriber app enables users to view and search content. Generate reports and al
 
 Scheduled notifications containing aggregated categorized content. Real time activity based alerts. COMPLAINT - alerts not close enough to real time. Report send times are unreliable. Can't find reports in Outlook - always ending up in trash or junk.
 
+### Universal TNO Products
+
+Support existing TNO products including, Front Pages, Top Stories, TNO Morning Report and TNO Overview. All manually sent by TNO editors. 
+
 ### Archive/Clean
 
 Enforce licensing agreements for archiving and purging content.
@@ -98,4 +102,8 @@ Develop new analytics to replace and/or amalgamate historic data such as circula
 
 ### New Client Products
 
-Event Report Card - QP Report Card - Top Issues (AM) & (PM).
+Develop new client products - Event Report Card - QP Report Card - Top Issues (AM) & (PM).
+
+### Social Media
+
+Experiment outsourcing social media monitoring was unsuccessful. Adopt hybrid model with analytics available through TNO fed through either new aggregator or Talkwaker.
