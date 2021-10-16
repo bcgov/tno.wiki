@@ -86,7 +86,7 @@ Support existing TNO products including, Front Pages, Top Stories, TNO Morning R
 
 ### Archive/Clean
 
-Enforce licensing agreements for archiving and purging content.
+Enforce licensing agreements for archiving and purging content. Binary files, excluding live events, can be retained on the site for three months and then archived on a "CD, DVD or equivalent technology". Transcripts can be retained for ten years. Live event binary files and transcripts can be retained indefinitely.
 
 ### Monitor
 
