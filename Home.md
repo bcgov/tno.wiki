@@ -50,7 +50,7 @@ The intent of this project is to modernize the TNO platform, redesigning, -re-ar
 
 ### Ingest
 
-Listen, receive, and Import content. Organize and identify each type of media content. Manage connections and sources. Copy content to data store.
+Listen, receive, and Import content. Organize and identify each type of media content. Manage connections and sources. Copy content to data store. Constantly checking for new or updated content. 
 
 ### Store
 
@@ -58,7 +58,7 @@ Storage of content on file shares, database, and cloud storage. Some content beg
 
 ### Transcribe
 
-Video and audio content must be transcribed, or the transcription provided with the content must be extracted.
+Video and audio content must be transcribed, or the transcription provided with the content must be extracted. Editors must have opportunity to proof transcripts prior to alerting. Separate streams for English, Punjabi and Cantonese content. NEW FEATURE - automated transcription of raw A/V feed scanning for key words or issues.
 
 ### NLP
 
@@ -66,7 +66,7 @@ All content goes through Natural Language Processing to extract information that
 
 ### Search
 
-All content is indexed so that it can be analyzed, categorized, identified, and searched.
+All content is indexed so that it can be analyzed, categorized, identified, and searched. New content must be indexed immediately for report and alert inclusion. NEW FEATURE - notification system so editors are aware of new content.
 
 ### Editor Tools
 
