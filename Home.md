@@ -88,6 +88,10 @@ Support existing TNO products including, Front Pages, Top Stories, TNO Morning R
 
 Enforce licensing agreements for archiving and purging content. Binary files, excluding live events, can be retained on the site for three months and then archived on a "CD, DVD or equivalent technology". Transcripts can be retained for ten years. Live event binary files and transcripts can be retained indefinitely.
 
+### CBRA Reports
+
+Generate CBRA reports for license payment and reporting. Report details include: running time by program (hh:mm:ss), source (hh:mm:ss), number of excerpts which exceed ten minutes, total number of CBRA items posted, items which do not meet qualified subject matter and staff time spent on CBRA content broken down by staff person.
+
 ### Monitor
 
 Provide analytics on all aspects of the solution.
