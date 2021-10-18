@@ -14,4 +14,4 @@ The following diagram provides some insight into how the on location office is s
 
 > Diagram details not yet complete
 
-![Office Infrastructure](assets/office-infrastructure.png)
+[![Office Infrastructure](assets/office-infrastructure.png)](assets/office-infrastructure.png)
