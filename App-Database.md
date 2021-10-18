@@ -37,21 +37,24 @@ All tables will have the following common auditing columns.
 
 Manage the various data sources being imported into TNO.
 
-| Column            | Type          | Required     | Description                                                      |
-| ----------------- | ------------- | ------------ | ---------------------------------------------------------------- |
-| Id                | int           | PK, Sequence |                                                                  |
-| Name              | varchar(50)   | \*, Unique   |                                                                  |
-| Description       | varchar(2000) |              |                                                                  |
-| IsEnabled         | boolean       | \*           |                                                                  |
-| TypeId            | int           | \*, FK       |                                                                  |
-| LicenseId         | int           | \*, FK       |                                                                  |
-| ExpiresAfterNDays | int           | \*           | Number of days before content is purged. "`0`" represents never. |
-| LastRan           | datetime      |              | Date and time when the process was last run successfully.        |
-| ScheduleId        | int           | \*, FK       |                                                                  |
+![Data Sources](assets/erd-data-sources.png)
+
+| Column      | Type          | Required     | Description                                                      |
+| ----------- | ------------- | ------------ | ---------------------------------------------------------------- |
+| Id          | int           | PK, Sequence |                                                                  |
+| Name        | varchar(50)   | \*, Unique   |                                                                  |
+| Abbr        | varchar(10)   | \*, Unique   |                                                                  |
+| Description | varchar(2000) |              |                                                                  |
+| IsEnabled   | boolean       | \*           |                                                                  |
+| TypeId      | int           | \*, FK       |                                                                  |
+| LicenseId   | int           | \*, FK       |                                                                  |
+| TTL         | int           | \*           | Number of days before content is purged. "`0`" represents never. |
+| LastRanOn   | datetime      |              | Date and time when the process was last run successfully.        |
+| ScheduleId  | int           | \*, FK       |                                                                  |
 
 ## Data Source Types
 
-Identify the type of data source [RSS, ATOM, ]
+Identify the type of data source [RSS, ATOM, Newspaper, Radio News, Talk Radio, Regional, AV Archive, CC News, TV News, Today's Edition, Transcript, CP News, Scrum, Webcast]
 
 | Column      | Type          | Required     | Description |
 | ----------- | ------------- | ------------ | ----------- |
@@ -64,13 +67,13 @@ Identify the type of data source [RSS, ATOM, ]
 
 Manage the different types of licenses.
 
-| Column            | Type          | Required     | Description                                                      |
-| ----------------- | ------------- | ------------ | ---------------------------------------------------------------- |
-| Id                | int           | PK, Sequence |                                                                  |
-| Name              | varchar(50)   | \*, Unique   |                                                                  |
-| Description       | varchar(2000) |              |                                                                  |
-| IsEnabled         | boolean       | \*           |                                                                  |
-| ExpiresAfterNDays | int           | \*           | Number of days before content is purged. "`0`" represents never. |
+| Column      | Type          | Required     | Description                                                        |
+| ----------- | ------------- | ------------ | ------------------------------------------------------------------ |
+| Id          | int           | PK, Sequence |                                                                    |
+| Name        | varchar(50)   | \*, Unique   |                                                                    |
+| Description | varchar(2000) |              |                                                                    |
+| IsEnabled   | boolean       | \*           |                                                                    |
+| TTL         | int           | \*           | Number of days before content is purged. "`0`" represents forever. |
 
 ## Schedules
 
@@ -90,3 +93,17 @@ Each time the processes runs it will connect to the configuration to determine w
 | RunOnWeekDays     | int           | \*           | Which weekdays to run on. [0=N/A, 1=Sunday, 2=Monday, 4=Tuesday, 8=Wednesday, 16=Thursday, 32=Friday, 64=Saturday]                                                      |
 | RunOnMonth        | int           | \*           | Which month to run on. [0=N/A, 1=January, 2=February, 4=March, 8=April, 16=May, 32=June, 64=July, 128=August, 256=September, 512=October, 1024=November, 2048=December] |
 | DayOfMonth        | int           | \*           | Which day of the month to run on. "`0`" means this setting is not applicable.                                                                                           |
+
+## Syndication Sources
+
+Manage the different types of syndication sources.
+
+| Column       | Type          | Required     | Description                                   |
+| ------------ | ------------- | ------------ | --------------------------------------------- |
+| Id           | int           | PK, Sequence |                                               |
+| Name         | varchar(50)   | \*, Unique   |                                               |
+| Description  | varchar(2000) |              |                                               |
+| IsEnabled    | boolean       | \*           |                                               |
+| URL          | varchar(250)  | \*           |                                               |
+| TypeId       | int           | \*           | The type of syndication feed. [0=RSS, 1=ATOM] |
+| DataSourceId | int           | \*, FK       |                                               |

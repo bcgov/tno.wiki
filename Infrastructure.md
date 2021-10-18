@@ -7,3 +7,11 @@ Externally cloud based infrastructure is hosted within Azure and GitHub.
 ## Diagram
 
 ![Environments](assets/environments.png)
+
+## Existing Office Infrastructure
+
+The following diagram provides some insight into how the on location office is setup to support the capture of audio, video, and online data sources.
+
+> Diagram details not yet complete
+
+![Office Infrastructure](assets/office-infrastructure.png)
