@@ -51,6 +51,7 @@ Manage the various data sources being imported into TNO.
 | TTL         | int           | \*           | Number of days before content is purged. "`0`" represents never. |
 | LastRanOn   | datetime      |              | Date and time when the process was last run successfully.        |
 | ScheduleId  | int           | \*, FK       |                                                                  |
+| Topic       | varchar(50)   | \*           | The Kafka Topic this data source will be push to.                |
 
 ## Data Source Types
 
