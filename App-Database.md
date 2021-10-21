@@ -94,17 +94,3 @@ Each time the processes runs it will connect to the configuration to determine w
 | RunOnWeekDays     | int           | \*           | Which weekdays to run on. [0=N/A, 1=Sunday, 2=Monday, 4=Tuesday, 8=Wednesday, 16=Thursday, 32=Friday, 64=Saturday]                                                      |
 | RunOnMonth        | int           | \*           | Which month to run on. [0=N/A, 1=January, 2=February, 4=March, 8=April, 16=May, 32=June, 64=July, 128=August, 256=September, 512=October, 1024=November, 2048=December] |
 | DayOfMonth        | int           | \*           | Which day of the month to run on. "`0`" means this setting is not applicable.                                                                                           |
-
-## Syndication Sources
-
-Manage the different types of syndication sources.
-
-| Column       | Type          | Required     | Description                                   |
-| ------------ | ------------- | ------------ | --------------------------------------------- |
-| Id           | int           | PK, Sequence |                                               |
-| Name         | varchar(50)   | \*, Unique   |                                               |
-| Description  | varchar(2000) |              |                                               |
-| IsEnabled    | boolean       | \*           |                                               |
-| URL          | varchar(250)  | \*           |                                               |
-| TypeId       | int           | \*           | The type of syndication feed. [0=RSS, 1=ATOM] |
-| DataSourceId | int           | \*, FK       |                                               |
