@@ -75,6 +75,7 @@ We posted 357 broadcast items yesterday. 84 TV, 82 Talk, 190 news radio, 1 event
 
 ---
 
-![High](https://img.shields.io/static/v1?label=&message=H&color=critical) | What other requirements are associated with licencing of content? When content must be purged, etc.?
+![High](https://img.shields.io/static/v1?label=&message=H&color=critical)
+What other requirements are associated with licencing of content? When content must be purged, etc.?
 
 ---
