@@ -6,19 +6,20 @@ In addition to the relational database, there is also a non-relational database 
 
 > The database has not yet been designed but the following tables represent some early concepts.
 
-| Table       | Description                                                   |
-| ----------- | ------------------------------------------------------------- |
-| Users       | User account information                                      |
-| Roles       | User roles                                                    |
-| Claims      | User access privileges                                        |
-| Accounts    | User account management                                       |
-| Reports     | Automated report configuration                                |
-| Alerts      | Automated alert configuration                                 |
-| DataSources | Configuration details for ingesting 3rd party content         |
-| Filters     | Configurable options to search for content                    |
-| Tags        | Provide a way to identify content so that it can be organized |
-| Preferences | User preference configuration options                         |
-| Components  | Web page component configuration                              |
+| Table            | Description                                                   |
+| ---------------- | ------------------------------------------------------------- |
+| User             | User account information                                      |
+| Role             | User roles                                                    |
+| Claim            | User access privileges                                        |
+| Account          | User account management                                       |
+| Report           | Automated report configuration                                |
+| Alert            | Automated alert configuration                                 |
+| DataSource       | Configuration details for ingesting 3rd party content         |
+| Filter           | Configurable options to search for content                    |
+| Tag              | Provide a way to identify content so that it can be organized |
+| Preference       | User preference configuration options                         |
+| Component        | Web page component configuration                              |
+| ContentReference | Reference to ingested content to map to the Kafka Topic       |
 
 ## Audit Columns
 
@@ -26,14 +27,14 @@ All tables will have the following common auditing columns.
 
 | Column      | Type        | Required | Description                                                      |
 | ----------- | ----------- | -------- | ---------------------------------------------------------------- |
-| CreatedById | uuid        | \*       | Loose foreign key reference to User, or blank guid for non-User. |
-| CreatedBy   | varchar(50) | \*       | Username to identify the source.                                 |
-| CreatedOn   | timestamp   | \*       | Date and time when created.                                      |
-| UpdatedById | uuid        | \*       | Loose foreign key reference to User, or blank guid for non-User. |
-| UpdatedBy   | varchar(50) | \*       | Username to identify the source.                                 |
-| UpdatedOn   | timestamp   | \*       | Date and time when updated.                                      |
+| createdById | uuid        | \*       | Loose foreign key reference to User, or blank guid for non-User. |
+| createdBy   | varchar(50) | \*       | Username to identify the source.                                 |
+| createdOn   | timestamp   | \*       | Date and time when created. Trigger to update.                   |
+| updatedById | uuid        | \*       | Loose foreign key reference to User, or blank guid for non-User. |
+| updatedBy   | varchar(50) | \*       | Username to identify the source.                                 |
+| updatedOn   | timestamp   | \*       | Date and time when updated. Trigger to update.                   |
 
-## Data Sources
+## Data Source
 
 Manage the various data sources being imported into TNO.
 
@@ -41,17 +42,17 @@ Manage the various data sources being imported into TNO.
 
 | Column      | Type          | Required     | Description                                               |
 | ----------- | ------------- | ------------ | --------------------------------------------------------- |
-| Id          | int           | PK, Sequence |                                                           |
-| Name        | varchar(50)   | \*, Unique   |                                                           |
-| Abbr        | varchar(10)   | \*, Unique   |                                                           |
-| Description | varchar(2000) |              |                                                           |
-| IsEnabled   | boolean       | \*           |                                                           |
-| TypeId      | int           | \*, FK       |                                                           |
-| LicenseId   | int           | \*, FK       |                                                           |
-| ScheduleId  | int           | \*, FK       |                                                           |
-| Topic       | varchar(50)   | \*           | The Kafka Topic this data source will be push to.         |
-| Connection  | json          | \*           | Connection information.                                   |
-| LastRanOn   | timestamp     |              | Date and time when the process was last run successfully. |
+| id          | int           | PK, Sequence |                                                           |
+| name        | varchar(50)   | \*, Unique   |                                                           |
+| abbr        | varchar(10)   | \*, Unique   |                                                           |
+| description | varchar(2000) |              |                                                           |
+| isEnabled   | boolean       | \*           |                                                           |
+| typeId      | int           | \*, FK       |                                                           |
+| licenseId   | int           | \*, FK       |                                                           |
+| scheduleId  | int           | \*, FK       |                                                           |
+| topic       | varchar(50)   | \*           | The Kafka Topic this data source will be push to.         |
+| connection  | json          | \*           | Connection information.                                   |
+| lastRanOn   | timestamp     |              | Date and time when the process was last run successfully. |
 
 ## Data Source Types
 
@@ -59,10 +60,10 @@ Identify the type of data source [RSS, ATOM, Newspaper, Radio News, Talk Radio, 
 
 | Column      | Type          | Required     | Description |
 | ----------- | ------------- | ------------ | ----------- |
-| Id          | int           | PK, Sequence |             |
-| Name        | varchar(50)   | \*, Unique   |             |
-| Description | varchar(2000) |              |             |
-| IsEnabled   | boolean       | \*           |             |
+| id          | int           | PK, Sequence |             |
+| name        | varchar(50)   | \*, Unique   |             |
+| description | varchar(2000) |              |             |
+| isEnabled   | boolean       | \*           |             |
 
 ## Licenses
 
@@ -70,11 +71,11 @@ Manage the different types of licenses.
 
 | Column      | Type          | Required     | Description                                                        |
 | ----------- | ------------- | ------------ | ------------------------------------------------------------------ |
-| Id          | int           | PK, Sequence |                                                                    |
-| Name        | varchar(50)   | \*, Unique   |                                                                    |
-| Description | varchar(2000) |              |                                                                    |
-| IsEnabled   | boolean       | \*           |                                                                    |
-| TTL         | int           | \*           | Number of days before content is purged. "`0`" represents forever. |
+| id          | int           | PK, Sequence |                                                                    |
+| name        | varchar(50)   | \*, Unique   |                                                                    |
+| description | varchar(2000) |              |                                                                    |
+| isEnabled   | boolean       | \*           |                                                                    |
+| ttl         | int           | \*           | Number of days before content is purged. "`0`" represents forever. |
 
 ## Schedules
 
@@ -84,13 +85,27 @@ Each time the processes runs it will connect to the configuration to determine w
 
 | Column            | Type          | Required     | Description                                                                                                                                                             |
 | ----------------- | ------------- | ------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Id                | int           | PK, Sequence |                                                                                                                                                                         |
-| Name              | varchar(50)   | \*, Unique   |                                                                                                                                                                         |
-| Description       | varchar(2000) |              |                                                                                                                                                                         |
-| IsEnabled         | boolean       | \*           |                                                                                                                                                                         |
-| DelayMilliseconds | int           | \*           | Number of milliseconds before the process attempts to run again.                                                                                                        |
-| RunAt             | timestamp     |              | The time of day to begin running. "`null`" is used when the schedule is continuous                                                                                      |
-| Repeat            | int           | \*           | Number of times to run before waiting for next `RunAt`. "`0`" is used for continuous running.                                                                           |
-| RunOnWeekDays     | int           | \*           | Which weekdays to run on. [0=N/A, 1=Sunday, 2=Monday, 4=Tuesday, 8=Wednesday, 16=Thursday, 32=Friday, 64=Saturday]                                                      |
-| RunOnMonth        | int           | \*           | Which month to run on. [0=N/A, 1=January, 2=February, 4=March, 8=April, 16=May, 32=June, 64=July, 128=August, 256=September, 512=October, 1024=November, 2048=December] |
-| DayOfMonth        | int           | \*           | Which day of the month to run on. "`0`" means this setting is not applicable.                                                                                           |
+| id                | int           | PK, Sequence |                                                                                                                                                                         |
+| name              | varchar(50)   | \*, Unique   |                                                                                                                                                                         |
+| description       | varchar(2000) |              |                                                                                                                                                                         |
+| isEnabled         | boolean       | \*           |                                                                                                                                                                         |
+| delayMilliseconds | int           | \*           | Number of milliseconds before the process attempts to run again.                                                                                                        |
+| runAt             | timestamp     |              | The time of day to begin running. "`null`" is used when the schedule is continuous                                                                                      |
+| repeat            | int           | \*           | Number of times to run before waiting for next `RunAt`. "`0`" is used for continuous running.                                                                           |
+| runOnWeekDays     | int           | \*           | Which weekdays to run on. [0=N/A, 1=Sunday, 2=Monday, 4=Tuesday, 8=Wednesday, 16=Thursday, 32=Friday, 64=Saturday]                                                      |
+| runOnMonth        | int           | \*           | Which month to run on. [0=N/A, 1=January, 2=February, 4=March, 8=April, 16=May, 32=June, 64=July, 128=August, 256=September, 512=October, 1024=November, 2048=December] |
+| dayOfMonth        | int           | \*           | Which day of the month to run on. "`0`" means this setting is not applicable.                                                                                           |
+
+## Content Reference
+
+A content reference provides a way to ensure duplication of content is not pushed to the Kafka Topics.
+Each reference will maintain the current status of its content and its location within the Kafka Topic.
+
+| Column      | Type         | Required | Description                                                                                                     |
+| ----------- | ------------ | -------- | --------------------------------------------------------------------------------------------------------------- |
+| source      | varchar(50)  | PK       | The data source abbreviation code.                                                                              |
+| uid         | varchar(100) | PK       | The unique key to identify the content from the source.                                                         |
+| topic       | varchar(50)  | \*       | The topic the content was pushed.                                                                               |
+| offset      | int          | \*       | The location within the Kafka Topic.                                                                            |
+| status      | int          | \*       | The status of the content within TNO processing [InProgress(0), Success(1), Transcribed(2), NLP(3), Failed(-1)] |
+| publishedOn | timestamp    |          | When the content was published by the source.                                                                   |

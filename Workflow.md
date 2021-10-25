@@ -33,6 +33,7 @@ Each service is a Kafka Producer which ensures all content events are pushed int
 
 | Service             | Description                                                           |
 | ------------------- | --------------------------------------------------------------------- |
+| Syndication         | Service that pulls syndication content from 3rd party APIs            |
 | API Listener        | Open RESTful API that 3rd parties can push content to                 |
 | API Requester       | Service that pulls content from 3rd party APIs                        |
 | Web Reader          | Service that crawls websites for content                              |
@@ -41,6 +42,15 @@ Each service is a Kafka Producer which ensures all content events are pushed int
 | Recorder = Radio    | Service that records radio                                            |
 | File Share Listener | Service that listens for file uploads to file shares                  |
 | Editor App          | Web application that provides editors ability to manually add content |
+
+#### Ingest Workflow
+
+A docker process will continually run based on configuration.
+It will have a local default configuration that it has to get started.
+It will make a request to the TNO DB for the latest configuration settings.
+To ensure duplicate entries are not pushed to Kafka it will maintain a reference in the TNO DB.
+
+![Ingest Workflow](assets/ingest-workflow.png)
 
 ### Workflow Activities
 
