@@ -15,3 +15,40 @@ The following diagram provides some insight into how the on location office is s
 > Diagram details not yet complete
 
 [![Office Infrastructure](assets/office-infrastructure.png)](assets/office-infrastructure.png)
+
+All inputs to the NAS are through network connection. Kalel plays a significant role in all channel selections. Please check under `Kalel>File>Events` for text selection commands.
+
+### CC Radio Plus tuner
+
+- (channel selected at CC tuner)
+- **Input** - AC & radio signals Output 3.5mm (F) to Linux PC Fedora 10 - _Delta 1010LT PCI card_
+
+### Grace Digital tuners
+
+- (channel selected at Grace tuner)
+- **Input** - network connection & AC Output - two RCA (F) to Linux PC Fedora 10 - _Delta 1010LT PCI card_
+
+### Hansard Vecima feed
+
+- (channels are selected on the PC and in Kalel)
+- **Input** - AC & coax cable feed from Legislature passing through numerous amps Output - coax (F) analogue Victoria Shaw television feed to multiple splitters to Linux PC Fedora 10 - _WinTV-HVR-1600 card_
+
+### Shaw satellite boxes
+
+- (channels selected at the Shaw tuner)
+- **Input** - AC, satellite dish (roof 617 Gov't) - splitter - Shaw tuners Output - coax (F) to Linux PC Fedora 10 - _WinTV-HVR-1600 card_
+
+### Shaw cable boxes
+
+- (channels selected at the Shaw tuner)
+- **Input** - AC, Shaw coax feed - Shaw tuners Output - coax (F) to Linux PC Fedora 10 - _WinTV-HVR-1600 card_
+
+### Raspberry PI
+
+- (channel selected at Shaw tuner)
+- **Input** - network, AC & USB 2.0 Output - Network connection to NAS Connection
+- note - HDMI output from Shaw tuner to HDMI splitter to HDMI to USB converter to USB input in Raspberry PI. (the HDMI splitter was inserted to overcome propriety restrictions)
+
+The support budget for this equipment is included in the AKTIV support contract which includes application support, 24/7 on call support and all troubleshooting work. All of the current A/V capture solutions were created using off-the-shelf hardware. GDX is interested in bringing all the support for TNO in-house. As a result, we are looking for a more reliable, purpose built solution for all AV capturing. The current system requires daily on-site maintenance and would not meet the WFH requirement of the current upgrade.
+
+Please note, many of these solutions are expiring. We had to move to Raspberry PI as the new WinTV cards and drivers had computability issues. Similarly, the Delta cards no longer work in the gov't PCs we can acquire.

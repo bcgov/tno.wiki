@@ -19,7 +19,7 @@ Need connection information for each data source. See document [here](Datasource
 ---
 
 ![Medium](https://img.shields.io/static/v1?label=&message=M&color=yellow)
-Do users need SSO with IDIR or BCeID? | No idea - what does that mean?
+Do any users need Single Sign On (SSO) with IDIR or BCeID? | internal users are able to login with IDIR. External users currently use custom accounts.
 
 ---
 
