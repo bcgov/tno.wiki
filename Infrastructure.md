@@ -70,8 +70,8 @@ Audio and Video streams are collected using a variety of devices but in each cas
 ### Capture and clip commands 
 
 | CHMB Talk Radio | Hello |
-----------------------------
+------------------|---------|
 | Capture | Hello |
 | Clip | Hello |
-------------------------
+
 
