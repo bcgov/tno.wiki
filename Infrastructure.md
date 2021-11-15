@@ -52,3 +52,13 @@ All inputs to the NAS are through network connection. Kalel plays a significant 
 The support budget for this equipment is included in the AKTIV support contract which includes application support, 24/7 on call support and all troubleshooting work. All of the current A/V capture solutions were created using off-the-shelf hardware. GDX is interested in bringing all the support for TNO in-house. As a result, we are looking for a more reliable, purpose built solution for all AV capturing. The current system requires daily on-site maintenance and would not meet the WFH requirement of the current upgrade.
 
 Please note, many of these solutions are expiring. We had to move to Raspberry PI as the new WinTV cards and drivers had computability issues. Similarly, the Delta cards no longer work in the gov't PCs we can acquire.
+
+## The Audio and Video Capture Process
+
+Audio and Video streams are collected using a variety of devices but in each case the process follows these steps:
+
+- The audio/video signal is received by a tuner or digital capture device.
+- The capture device feeds a signal into an A/V card mounted in a PC (running Linux) or a Macintosh.
+- The A/V card maps to a device in the host operating system's /dev directory.
+- Once per day Jorel spawns an ffmpeg process that streams the digital content from this device and stores it in a single NAS file.
+- At intervals, defined in the Jorel event table, snippets are extracted from the parent file and are stored on disk.
