@@ -71,12 +71,14 @@ Audio and Video streams are collected using a variety of devices but in each cas
 
 The capture commands run either at 12:10 am or 3:00 am every day to start capturing a day’s worth of programming. The values in square brackets are substitution variables that are replaced with values from other fields in related database tables or files:
 
-| CHMB Talk Radio |||
+| CHMB Talk Radio ||
 ------------------|---------|
 | Capture | ffmpeg -f oss -i /dev/[channel] -t [duration] -acodec mp2 -ab 64k -ar 22050 -vol 550 -y [capture] &> /dev/null |
 | Clip | ffmpeg -ss [start] -i [capture] -t [duration] -f mov -acodec alac -ab 64k -ar 22050 -vol 550 -y [clip].mov &> /dev/null |
 
-| Global TV News |||
+| Global TV News ||
 ------------------|---------|
 | Capture | cat /dev/[channel] \| tee [capture] \| ffmpeg -i - -t [duration] -f mpeg -vcodec mpeg2video -b 1000k -s 360x240 -r 25 -acodec mp2 -ab 128k -y [streamlocal].mpg &> /dev/null |
 | Clip | ffmpeg -ss [start] -i [streamlocal].mpg -t [duration] -f mov -vcodec mpeg4 -sameq -vsync 1 -acodec alac -ab 128k -async 22050 -vol 75 -y [clip].mov &> /dev/null |
+
+The clip values are templates with substitution variables that are populated from the EVENT_CLIPS table. Clips run many times per day and slice the file being captured into usable chunks with explicit start and end times. Here are the clip records for CHMB and Global TV News:
