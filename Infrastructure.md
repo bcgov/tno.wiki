@@ -69,9 +69,9 @@ Audio and Video streams are collected using a variety of devices but in each cas
 
 ### Capture and clip commands 
 
-| CHMB Talk Radio | Hello |
+| CHMB Talk Radio |   |
 ------------------|---------|
-| Capture | Hello |
-| Clip | Hello |
+| Capture | ffmpeg -f oss -i /dev/[channel] -t [duration] -acodec mp2 -ab 64k -ar 22050 -vol 550 -y [capture] &> /dev/null |
+| Clip | ffmpeg -ss [start] -i [capture] -t [duration] -f mov -acodec alac -ab 64k -ar 22050 -vol 550 -y [clip].mov &> /dev/null |
 
 
