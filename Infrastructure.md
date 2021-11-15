@@ -60,5 +60,11 @@ Audio and Video streams are collected using a variety of devices but in each cas
 - The audio/video signal is received by a tuner or digital capture device.
 - The capture device feeds a signal into an A/V card mounted in a PC (running Linux) or a Macintosh.
 - The A/V card maps to a device in the host operating system's /dev directory.
-- Once per day Jorel spawns an ffmpeg process that streams the digital content from this device and stores it in a single NAS file.
-- At intervals, defined in the Jorel event table, snippets are extracted from the parent file and are stored on disk.
+- Once per day Jorel spawns an ffmpeg *capture* process that streams the digital content from this device and stores it in a single NAS file.
+- At intervals, defined in the Jorel event table, *clips* are extracted from the parent file and are stored on the NAS located in Victoria.
+- The timespan of these clips overlap so that there is no missed content.
+- Relevant clips are imported into QuickTime by editors, where the overlapping sections and any unwanted content are removed.
+- The curated clips are then saved to local storage on the editor's workstation.
+- The editors use Kalel to upload the completed clips to the web-accessible storage in Kamloops and create a corresponding news item.
+
+### Capture and clip commands 
