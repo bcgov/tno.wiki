@@ -84,6 +84,10 @@ The capture commands run either at 12:10 am or 3:00 am every day to start captur
 
 The clip values are templates with substitution variables that are populated from the EVENT_CLIPS table. Clips run many times per day and slice the file being captured into usable chunks with explicit start and end times. Here are the clip records for CHMB and Global TV News:
 
-## CHMB
+## CHMB Talk Radio
+
+[![Office Infrastructure](assets/global-clips.jpg)](assets/chmb-clips.jpg)
+
+## Global TV News
 
 [![Office Infrastructure](assets/global-clips.jpg)](assets/global-clips.jpg)
