@@ -83,8 +83,7 @@ The Events table contains records describing 18 media servers that appear to be 
 | media7 | CHECK, CTV | TV News |
 | media8 | CJRJ, CHNM TV, CKSP, CKYE | TV News/Talk Radio |
 | media9 | CHNL, CBYG, CBU, CBCV, CKFR, CKWX | Talk Radio |
-| media10 | CHMB, CBTK, CJVB, CACA, NWTEST | TV News |
-| media10 | CHMB, CBTK, CJVB, CACA, NWTEST | TV News |
+| media10 | CHMB, CBTK, CJVB, CACA, NWTEST | Talk Radio |
 | media11X | PTC | TV News |
 | mediaHD2 | CFTV | TV News |
 | mediaHD2X | ZeeTV | TV News |
