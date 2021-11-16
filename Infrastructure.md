@@ -70,11 +70,18 @@ Audio and Video streams are collected using a variety of devices but in each cas
 
 ### Capture server infrastructure
 
-The Events table contains records describing 22 media servers but not all of these are in use. A media server can capture at most two television channels or six radio channels. The table below shows the channel assignments of the various servers:
+The Events table contains records describing 22 media servers but not all of these are in use. A media server can capture at most two television channels or six radio channels. Some servers support a mix of TV and radio capture, in which case at most one TV channel can be processed. The table below shows the channel assignments of the various servers:
 
-| Server&nbsp;Process | Source | Type |
+| Server&nbsp;Process | Sources | Type |
 |---------------------|-------|---------|
-|  media1 | CIVT | TV News |
+| media1 | CIVT, BNN | TV News |
+| media2 | CBYK, CFAX, CKNW, CKFU, CBU_2, CJCN | Talk Radio |
+| media3 | CKPG, CBUT | TV News |
+| media4 | CFJC, CHAN | TV News |
+| media5 | CHBC | TV News |
+| media6 | CIVI, Global | TV News |
+| media7 | CHECK, CTV | TV News |
+| media8 | CHECK, CTV | TV News |
 
 ### Capture and clip commands 
 
