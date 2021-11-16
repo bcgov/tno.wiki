@@ -81,7 +81,17 @@ The Events table contains records describing 22 media servers but not all of the
 | media5 | CHBC | TV News |
 | media6 | CIVI, Global | TV News |
 | media7 | CHECK, CTV | TV News |
-| media8 | CHECK, CTV | TV News |
+| media8 | CJRJ, CHNM TV, CKSP, CKYE | TV News/Talk Radio |
+| media9 | CHNL, CBYG, CBU, CBCV, CKFR, CKWX | Talk Radio |
+| media10 | CHMB, CBTK, CJVB, CACA, NWTEST | TV News |
+| media10 | CHMB, CBTK, CJVB, CACA, NWTEST | TV News |
+| media11X | PTC | TV News |
+| mediaHD2 | CFTV | TV News |
+| mediaHD2X | ZeeTV | TV News |
+| mediaHD3X | HDCHAN6 | TV News |
+| mediaHDRasp1 | CBC Newsworld | TV News |
+| mediaHDRasp2 | CBUT | TV News |
+| mediaHDRasp3 | CKPG, APTN | TV News |
 
 ### Capture and clip commands 
 
