@@ -92,3 +92,4 @@ The clip values are templates with substitution variables that are populated fro
 
 [![Office Infrastructure](assets/global-clips.jpg)](assets/global-clips.jpg)
 [![Office Infrastructure](assets/global-clips2.jpg)](assets/global-clips2.jpg)
+[![Office Infrastructure](assets/global-clips3.jpg)](assets/global-clips3.jpg)
