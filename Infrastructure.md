@@ -91,3 +91,4 @@ The clip values are templates with substitution variables that are populated fro
 ## Global TV News
 
 [![Office Infrastructure](assets/global-clips.jpg)](assets/global-clips.jpg)
+[![Office Infrastructure](assets/global-clips.jpg)](assets/global-clips2.jpg)
