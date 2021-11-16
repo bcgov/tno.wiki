@@ -70,7 +70,7 @@ Audio and Video streams are collected using a variety of devices but in each cas
 
 ### Capture server infrastructure
 
-The Events table contains records describing 22 media servers but not all of these are in use. A media server can capture at most two television channels or six radio channels. Some servers support a mix of TV and radio capture, in which case at most one TV channel can be processed. The table below shows the channel assignments of the various servers:
+The Events table contains records describing 18 media servers that appear to be active. A media server can capture at most two television channels or six radio channels. Some servers support a mix of TV and radio capture, in which case at most one TV channel can be processed. The table below shows the channel assignments of the various servers:
 
 | Server&nbsp;Process | Sources | Type |
 |---------------------|-------|---------|
