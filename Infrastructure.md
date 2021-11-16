@@ -68,6 +68,14 @@ Audio and Video streams are collected using a variety of devices but in each cas
 - The editors use Kalel to upload the completed clips to the web-accessible storage in Kamloops and create a corresponding news item.
 - At the end of the day a ShellCommand event runs that terminates the capture process.
 
+### Capture server infrastructure
+
+The Events table contains records describing 22 media servers but not all of these are in use. A media server can capture at most two television channels or six radio channels. The table below shows the channel assignments of the various servers:
+
+| Server&nbsp;Process | Source | Type |
+|---------------------|-------|---------|
+|  media1 | CIVT | TV News |
+
 ### Capture and clip commands 
 
 The capture commands run either at 12:10 am or 3:00 am every day to start capturing a day’s worth of programming. The values in square brackets are substitution variables that are replaced with values from other fields in related database tables or files:
