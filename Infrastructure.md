@@ -83,3 +83,7 @@ The capture commands run either at 12:10 am or 3:00 am every day to start captur
 | Clip | ffmpeg -ss [start] -i [streamlocal].mpg -t [duration] -f mov -vcodec mpeg4 -sameq -vsync 1 -acodec alac -ab 128k -async 22050 -vol 75 -y [clip].mov &> /dev/null |
 
 The clip values are templates with substitution variables that are populated from the EVENT_CLIPS table. Clips run many times per day and slice the file being captured into usable chunks with explicit start and end times. Here are the clip records for CHMB and Global TV News:
+
+## CHMB
+
+[![Office Infrastructure](assets/global-clips.jpg)](assets/global-clips.jpg)
