@@ -120,4 +120,4 @@ Clip commands are also run by Jorel on a fixed schedule. The clip values are tem
 
 ## AV Server Room inventory
 
-| [![Office Infrastructure](assets/hd-boxes-front.jpg)](assets/hd-boxes-front.jpg) | [![Office Infrastructure](assets/hd-boxes.jpg)](assets/hd-boxes.jpg) | [![Office Infrastructure](assets/radio-boxes-front.jpg)](assets/radio-boxes-front.jpg) |
+<img src="assets/hd-boxes-front.jpg" width="800">
