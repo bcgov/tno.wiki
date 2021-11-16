@@ -66,6 +66,7 @@ Audio and Video streams are collected using a variety of devices but in each cas
 - Relevant clips are imported into QuickTime by editors, where the overlapping sections and any unwanted content are removed.
 - The curated clips are then saved to local storage on the editor's workstation.
 - The editors use Kalel to upload the completed clips to the web-accessible storage in Kamloops and create a corresponding news item.
+- At the end of the day a ShellCommand event runs that terminates the capture process.
 
 ### Capture and clip commands 
 
