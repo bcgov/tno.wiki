@@ -329,5 +329,5 @@ The server room contains two banks of Mac Mini computers, some of which are over
 
 The two banks of OS/X boxes are shown below:
 
-<a href="assets/mac-mini-block1.jpg"><img src="assets/mac-mini-block1.jpg" width="435" title="Mac Mini bank one"></a>&nbsp;&nbsp;
+<a href="assets/max-mini-block1.jpg"><img src="assets/max-mini-block1.jpg" width="435" title="Mac Mini bank one"></a>&nbsp;&nbsp;
 <a href="assets/mac-mini-block2.jpg"><img src="assets/mac-mini-block2.jpg" width="435" title="Mac Mini bank two"></a>
