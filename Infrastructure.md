@@ -283,9 +283,9 @@ The media boxes are arranged in ascending order, by name, from left to right. Th
 
 Audio and Video signals enter the server room by different routes. The digital radio tuners received their input directly from RJ45/Cat8 Ethernet cables. The Motorolla DSR600 satellite tuners get their input from a satellite dish on the roof.
 
-<a href="assets/hd-boxes-front.jpg"><img src="assets/hd-boxes-front.jpg" width="280" title="Front of satellite TV boxes"></a>&nbsp;&nbsp;
-<a href="assets/hd-boxes.jpg"><img src="assets/hd-boxes.jpg" width="280" title="Rear of satellite TV boxes (closeup)"></a>&nbsp;&nbsp;
-<a href="assets/radio-boxes-front.jpg"><img src="assets/radio-boxes-front.jpg" width="280" title="Front of digital radio tuners"></a>
+<a href="assets/hd-boxes-front.jpg"><img src="assets/hd-boxes-front.jpg" width="285" title="Front of satellite TV boxes"></a>&nbsp;&nbsp;
+<a href="assets/hd-boxes.jpg"><img src="assets/hd-boxes.jpg" width="285" title="Rear of satellite TV boxes (closeup)"></a>&nbsp;&nbsp;
+<a href="assets/radio-boxes-front.jpg"><img src="assets/radio-boxes-front.jpg" width="285" title="Front of digital radio tuners"></a>
 
 There are two types of radio tuner. On the left is the Grace Tuner rear and on the right is the CC Radio Tuner rear. The CC Radio Tuner is newer, smaller, more reliable and more capable.
 
@@ -299,7 +299,7 @@ The Lenovo towers ingest analog audio and video using the expansion card models 
 
 One of the towers (media8) captures both video and audio concurrently. 
 
-<a href="assets/av-capture-back.jpg"><img src="assets/av-capture-back.jpg" width="870" title="Analog video and audio capture (media8)"></a>
+<a href="assets/av-capture-back.jpg"><img src="assets/av-capture-back.jpg" width="885" title="Analog video and audio capture (media8)"></a>
 
 Digital video is captured using the Raspberry PI devices. As these share the form factor of a credit card there is no room internally for expansion hardware. For this reason separate HDMI capture cards are required for each channel (below left). An interstitial device (splitter) is also required between the HDMI source and the capture card (below right).
 
@@ -310,7 +310,7 @@ Prior to adopting the Raspberry PI as the digital video capture device, three ad
 
 The Raspberry PI devices proved to be much more capable at capturing digital video, likely because they store the video stream on their local solid-state drives. The three proposed HD capture servers are shown below.
 
-<a href="assets/hd-boxes-back.jpg"><img src="assets/hd-boxes-back.jpg" width="870" title="Proposed HD video capture boxes"></a>
+<a href="assets/hd-boxes-back.jpg"><img src="assets/hd-boxes-back.jpg" width="885" title="Proposed HD video capture boxes"></a>
 
 When a combination of hardware that adequately performs a task is identified, TNO will purchase multiple instances of those devices for future use. This mitigates the situation where newer models become incompatible over time. Two types of surplus hardware are shown below (Raspberry PIs and an HD video splitter).
 
