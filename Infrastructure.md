@@ -120,6 +120,15 @@ Clip commands are also run by Jorel on a fixed schedule. The clip values are tem
 
 ## AV Server Room inventory
 
+Video and audio are captured using two different platforms:
+
+- Lenovo tower systems running Linux.
+- Raspberry PI systems running Linux.
+
+<a href="assets/lenovo-front.jpg"><img src="assets/lenovo-front.jpg" width="290" title="Front of analog capture boxes"></a>
+
+Audio and Video signals enter the server room by different routes. The digital radio tuners received their input directly from RJ45/Cat8 Ethernet cables. The video input for the analog capture boxes comes from a bank of Motorolla DSR600 satellite tuners.
+
 <a href="assets/hd-boxes-front.jpg"><img src="assets/hd-boxes-front.jpg" width="290" title="Front of satellite TV boxes"></a>
 <a href="assets/hd-boxes.jpg"><img src="assets/hd-boxes.jpg" width="290" title="Rear of satellite TV boxes (closeup)"></a>
 <a href="assets/radio-boxes-front.jpg"><img src="assets/radio-boxes-front.jpg" width="290" title="Front of digital radio tuners"></a>
