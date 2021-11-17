@@ -125,7 +125,8 @@ Video and audio are captured using two different platforms:
 - Lenovo tower systems running Linux.
 - Raspberry PI systems running Linux.
 
-<a href="assets/lenovo-front.jpg"><img src="assets/lenovo-front.jpg" width="290" title="Front of analog capture boxes"></a>
+<a href="assets/lenovo-front.jpg"><img src="assets/lenovo-front.jpg" width="435" title="Row of Lenovo/Linux analog video capture boxes"></a>
+<a href="assets/raspberry-pi.jpg"><img src="assets/raspberry-pi.jpg" width="435" title="Raspberry PI digital video capture boxes"></a>
 
 Audio and Video signals enter the server room by different routes. The digital radio tuners received their input directly from RJ45/Cat8 Ethernet cables. The video input for the analog capture boxes comes from a bank of Motorolla DSR600 satellite tuners.
 
