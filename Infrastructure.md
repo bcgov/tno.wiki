@@ -120,7 +120,7 @@ Clip commands are also run by Jorel on a fixed schedule. The clip values are tem
 
 ## AV Server Room inventory
 
-Video and audio are captured using two different platforms (mouse hover will provide an image description):
+Video and audio are captured using two different platforms (mouse hover provides an image description):
 
 - Lenovo tower systems running Linux (analog).
 - Raspberry PI systems running Linux (digital).
@@ -155,3 +155,7 @@ One of the towers (media8) captures both video and audio concurrently.
 
 <a href="assets/av-capture-back.jpg"><img src="assets/av-capture-back.jpg" width="870" title="Analog video and audio capture (media8)"></a>
 
+Digital video is captured using the Raspberry PI devices. As these share the form factor of a credit card there is no room internally for expansion hardware. For this reason separate HDMI capture cards are required for each channel (below left). An interstitial device (splitter) is also required between the HDMI source and the capture card (below right).
+
+<a href="assets/pi-capture-cards.jpg"><img src="assets/pi-capture-cards.jpg" width="435" title="Rapberry PI capture cards"></a>
+<a href="assets/production-splitter.jpg"><img src="assets/production-splitter.jpg" width="435" title="Digital video splitter"></a>
