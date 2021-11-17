@@ -163,6 +163,11 @@ Digital video is captured using the Raspberry PI devices. As these share the for
 
 Prior to adopting the Raspberry PI as the digital video capture device, three additional Lenovo towers were purchased and configured for this purpose. These have more CPU and more memory than the other media boxes, but they were never able to reliably accomplish the task. They are currently being used for purposes other than video ingestion, including Jorel2 testing. 
 
-The Raspberry PI devices proved to be much more capable at capturing digital video, likely because they store the video stream on their local solid-state drives. These three proposed HD capture servers are shown below.
+The Raspberry PI devices proved to be much more capable at capturing digital video, likely because they store the video stream on their local solid-state drives. The three proposed HD capture servers are shown below.
 
 <a href="assets/hd-boxes-back.jpg"><img src="assets/hd-boxes-back.jpg" width="870" title="Proposed HD video capture boxes"></a>
+
+When a combination of hardware that adequately performs a task is identified, TNO will purchase multiple instances of those devices for future use. This mitigates the situation where newer models become incompatible over time. Two types of surplus hardware are shown below (Raspberry PIs and an HD video splitter).
+
+<a href="assets/spare-raspberry.jpg"><img src="assets/spare-raspberry.jpg" width="435" title="Surplus Raspberry PI devices"></a>
+<a href="assets/spare-splitter.jpg"><img src="assets/spare-splitter.jpg" width="435" title="Surplus digital video splitter"></a>
