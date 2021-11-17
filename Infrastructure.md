@@ -122,10 +122,17 @@ Clip commands are also run by Jorel on a fixed schedule. The clip values are tem
 
 Video and audio are captured using two different platforms:
 
-- Lenovo tower systems running Linux.
-- Raspberry PI systems running Linux.
+- Lenovo tower systems running Linux (analog).
+- Raspberry PI systems running Linux (digital).
+
+The row of tower systems below represent the majority of the media boxes listed in the events table.
 
 <a href="assets/lenovo-front.jpg"><img src="assets/lenovo-front.jpg" width="435" title="Row of Lenovo/Linux analog video capture boxes"></a>
+<a href="assets/raspberry-pi.jpg"><img src="assets/raspberry-pi.jpg" width="435" title="Raspberry PI digital video capture boxes"></a>
+
+The media boxes are arranged in ascending order, by name, from left to right. The image on the left includes media4, media5 and media6. These machines store the captured video in the 4 Terrabyte storage devices on the right (local NAS).
+
+<a href="assets/lenovo-face-on.jpg"><img src="assets/lenovo-face-on.jpg" width="435" title="Media capture boxes media4, media5 and media6"></a>
 <a href="assets/raspberry-pi.jpg"><img src="assets/raspberry-pi.jpg" width="435" title="Raspberry PI digital video capture boxes"></a>
 
 Audio and Video signals enter the server room by different routes. The digital radio tuners received their input directly from RJ45/Cat8 Ethernet cables. The video input for the analog capture boxes comes from a bank of Motorolla DSR600 satellite tuners.
