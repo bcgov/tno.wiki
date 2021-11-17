@@ -278,14 +278,14 @@ The row of tower systems below left represents the majority of the media boxes l
 
 The media boxes are arranged in ascending order, by name, from left to right. The image on the left includes media4, media5 and media6. These machines store the captured video on one of the 4 Terrabyte storage devices on the right (local NAS). The other NAS is spare and has been configured for use as a mapped drive for testing from home office locations.
 
-<a href="assets/lenovo-face-on.jpg"><img src="assets/lenovo-face-on.jpg" width="435" title="Media capture boxes media4, media5 and media6"></a>
+<a href="assets/lenovo-face-on.jpg"><img src="assets/lenovo-face-on.jpg" width="435" title="Media capture boxes media4, media5 and media6"></a>&nbsp;&nbsp;
 <a href="assets/nas-front.jpg"><img src="assets/nas-front.jpg" width="435" title="Raspberry PI digital video capture boxes"></a>
 
 Audio and Video signals enter the server room by different routes. The digital radio tuners received their input directly from RJ45/Cat8 Ethernet cables. The Motorolla DSR600 satellite tuners get their input from a satellite dish on the roof.
 
-<a href="assets/hd-boxes-front.jpg"><img src="assets/hd-boxes-front.jpg" width="290" title="Front of satellite TV boxes"></a>&nbsp;&nbsp;
-<a href="assets/hd-boxes.jpg"><img src="assets/hd-boxes.jpg" width="290" title="Rear of satellite TV boxes (closeup)"></a>&nbsp;&nbsp;
-<a href="assets/radio-boxes-front.jpg"><img src="assets/radio-boxes-front.jpg" width="290" title="Front of digital radio tuners"></a>
+<a href="assets/hd-boxes-front.jpg"><img src="assets/hd-boxes-front.jpg" width="280" title="Front of satellite TV boxes"></a>&nbsp;&nbsp;
+<a href="assets/hd-boxes.jpg"><img src="assets/hd-boxes.jpg" width="280" title="Rear of satellite TV boxes (closeup)"></a>&nbsp;&nbsp;
+<a href="assets/radio-boxes-front.jpg"><img src="assets/radio-boxes-front.jpg" width="280" title="Front of digital radio tuners"></a>
 
 There are two types of radio tuner. On the left is the Grace Tuner rear and on the right is the CC Radio Tuner rear. The CC Radio Tuner is newer, smaller, more reliable and more capable.
 
