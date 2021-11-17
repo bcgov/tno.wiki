@@ -170,4 +170,4 @@ The Raspberry PI devices proved to be much more capable at capturing digital vid
 When a combination of hardware that adequately performs a task is identified, TNO will purchase multiple instances of those devices for future use. This mitigates the situation where newer models become incompatible over time. Two types of surplus hardware are shown below (Raspberry PIs and an HD video splitter).
 
 <a href="assets/spare-raspberry.jpg"><img src="assets/spare-raspberry.jpg" width="435" title="Surplus Raspberry PI devices"></a>
-<a href="assets/spare-splitter.jpg"><img src="assets/spare-splitter.jpg" width="435" title="Surplus digital video splitter"></a>
+<a href="assets/spare-hd-splitter.jpg"><img src="assets/spare-hd-splitter.jpg" width="435" title="Surplus digital video splitter"></a>
