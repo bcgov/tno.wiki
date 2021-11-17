@@ -316,3 +316,18 @@ When a combination of hardware that adequately performs a task is identified, TN
 
 <a href="assets/spare-raspberry.jpg"><img src="assets/spare-raspberry.jpg" width="435" title="Surplus Raspberry PI devices"></a>&nbsp;&nbsp;
 <a href="assets/spare-hd-splitter.jpg"><img src="assets/spare-hd-splitter.jpg" width="435" title="Surplus digital video splitter"></a>
+
+The server room contains two banks of Mac Mini computers, some of which are over ten years old. These perform various tasks, including producing a time-based video editor usage report, receiving newspaper front page images, receiving newspaper content and executing a Jorel2 instance that processes the following production events:
+
+- PL/SQL
+- RSS
+- LDAP 
+- Alert 
+- HTML 
+- Pagewatcher 
+- Syndication
+
+The two banks of OS/X boxes are shown below:
+
+<a href="assets/mac-mini-block1.jpg"><img src="assets/mac-mini-block1.jpg" width="435" title="Mac Mini bank one"></a>&nbsp;&nbsp;
+<a href="assets/mac-mini-block2.jpg"><img src="assets/mac-mini-block2.jpg" width="435" title="Mac Mini bank two"></a>
