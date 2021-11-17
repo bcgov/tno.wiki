@@ -120,7 +120,7 @@ Clip commands are also run by Jorel on a fixed schedule. The clip values are tem
 
 ## AV Server Room inventory
 
-Video and audio are captured using two different platforms:
+Video and audio are captured using two different platforms (mouse hover will provide an image description):
 
 - Lenovo tower systems running Linux (analog).
 - Raspberry PI systems running Linux (digital).
@@ -133,7 +133,7 @@ The row of tower systems below left represent the majority of the media boxes li
 The media boxes are arranged in ascending order, by name, from left to right. The image on the left includes media4, media5 and media6. These machines store the captured video on one of the 4 Terrabyte storage devices on the right (local NAS). The other NAS is spare and has been configured for use as a mapped drive for testing from home office locations.
 
 <a href="assets/lenovo-face-on.jpg"><img src="assets/lenovo-face-on.jpg" width="435" title="Media capture boxes media4, media5 and media6"></a>
-<a href="assets/raspberry-pi.jpg"><img src="assets/raspberry-pi.jpg" width="435" title="Raspberry PI digital video capture boxes"></a>
+<a href="assets/nas-front.jpg"><img src="assets/nas-front.jpg" width="435" title="Raspberry PI digital video capture boxes"></a>
 
 Audio and Video signals enter the server room by different routes. The digital radio tuners received their input directly from RJ45/Cat8 Ethernet cables. The video input for the analog capture boxes comes from a bank of Motorolla DSR600 satellite tuners.
 
