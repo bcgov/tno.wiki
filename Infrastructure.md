@@ -107,7 +107,7 @@ The capture commands are run by Jorel either at 12:10 am or 3:00 am every day to
 | Capture | cat /dev/[channel] \| tee [capture] \| ffmpeg -i - -t [duration] -f mpeg -vcodec mpeg2video -b 1000k -s 360x240 -r 25 -acodec mp2 -ab 128k -y [streamlocal].mpg &> /dev/null |
 | Clip | ffmpeg -ss [start] -i [streamlocal].mpg -t [duration] -f mov -vcodec mpeg4 -sameq -vsync 1 -acodec alac -ab 128k -async 22050 -vol 75 -y [clip].mov &> /dev/null |
 
-Clip commands are also run by Jorel on a fixed schedule. The clip values are templates with substitution variables that are populated from the EVENT_CLIPS table. Clips run many times per day and slice the file being captured into usable chunks with explicit start and end times. Here are the clip records for CHMB and Global TV News. (Due to inconsistencies in the format of start_time, it's difficult to present these in chronological order.)
+Clip commands are also run by Jorel on a fixed schedule. The clip values are templates with substitution variables that are populated from the EVENT_CLIPS table. Clips run many times per day and slice the file being captured into usable chunks with explicit start and end times. Here are the clip records for CHMB and Global TV News. This gives a sense of the granularity of the audio/video capture process.
 
 ### CHMB Talk Radio
 
