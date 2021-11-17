@@ -160,3 +160,9 @@ Digital video is captured using the Raspberry PI devices. As these share the for
 
 <a href="assets/pi-capture-cards.jpg"><img src="assets/pi-capture-cards.jpg" width="435" title="Rapberry PI capture cards"></a>
 <a href="assets/production-splitter.jpg"><img src="assets/production-splitter.jpg" width="435" title="Digital video splitter"></a>
+
+Prior to adopting the Raspberry PI as the digital video capture device, three additional Lenovo towers were purchased and configured for this purpose. These have more CPU and more memory than the other media boxes, but they were never able to reliably accomplish the task. They are currently being used for purposes other than video ingestion, including Jorel2 testing. 
+
+The Raspberry PI devices proved to be much more capable at capturing digital video, likely because they store the video stream on their local solid-state drives. These three proposed HD capture servers are shown below.
+
+<a href="assets/hd-boxes-back.jpg"><img src="assets/hd-boxes-back.jpg" width="435" title="Proposed HD video capture boxes"></a>
