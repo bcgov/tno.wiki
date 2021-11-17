@@ -165,4 +165,4 @@ Prior to adopting the Raspberry PI as the digital video capture device, three ad
 
 The Raspberry PI devices proved to be much more capable at capturing digital video, likely because they store the video stream on their local solid-state drives. These three proposed HD capture servers are shown below.
 
-<a href="assets/hd-boxes-back.jpg"><img src="assets/hd-boxes-back.jpg" width="435" title="Proposed HD video capture boxes"></a>
+<a href="assets/hd-boxes-back.jpg"><img src="assets/hd-boxes-back.jpg" width="870" title="Proposed HD video capture boxes"></a>
