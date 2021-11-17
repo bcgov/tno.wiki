@@ -111,13 +111,13 @@ Clip commands are also run by Jorel on a fixed schedule. The clip values are tem
 
 ### CHMB Talk Radio
 
-<a href="assets/global-clips.jpg"><img src="assets/global-clips.jpg" width="750"></a>
+<a href="assets/chmb-clips.jpg"><img src="assets/chmb-clips.jpg" width="750"></a>
 
 ### Global TV News
 
-[![Office Infrastructure](assets/global-clips.jpg)](assets/global-clips.jpg)
-[![Office Infrastructure](assets/global-clips2.jpg)](assets/global-clips2.jpg)
-[![Office Infrastructure](assets/global-clips3.jpg)](assets/global-clips3.jpg)
+<a href="assets/global-clips.jpg"><img src="assets/global-clips.jpg" width="750"></a>
+<a href="assets/global-clips2.jpg"><img src="assets/global-clips2.jpg" width="750"></a>
+<a href="assets/global-clips3.jpg"><img src="assets/global-clips3.jpg" width="750"></a>
 
 ## AV Server Room inventory
 
