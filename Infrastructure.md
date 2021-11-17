@@ -141,6 +141,11 @@ Audio and Video signals enter the server room by different routes. The digital r
 <a href="assets/hd-boxes.jpg"><img src="assets/hd-boxes.jpg" width="290" title="Rear of satellite TV boxes (closeup)"></a>
 <a href="assets/radio-boxes-front.jpg"><img src="assets/radio-boxes-front.jpg" width="290" title="Front of digital radio tuners"></a>
 
+There are two types of radio tuner. On the left is the Grace Tuner rear and on the right is the CC Radio Tuner rear. The CC Radio Tuner is newer, smaller, more reliable and more capable.
+
+<a href="assets/old-tuner-back.jpg"><img src="assets/old-tuner-back.jpg" width="435" title="Grace Tuner rear"></a>
+<a href="assets/new-tuner-back.jpg"><img src="assets/new-tuner-back.jpg" width="435" title="CC Radio Tuner rear"></a>
+
 The Lenovo towers ingest analog audio and video using the expansion cards identified under "Existing office infrastructure" above. Each tower can capture using at most two analog TV feeds into two separate cards. This limit is based on previous reliability and longevity research performed by Aktiv Solutions. The ingestion of analog audio puts less stress on the hardware so multiple (currently at most six) audio feeds can be captured by a single tower. The images below illustrate the interface types and arrangements for these two cases. Media10 is shown on the left, media4 is on the right.
 
 <a href="assets/audio-capture-back.jpg"><img src="assets/audio-capture-back.jpg" width="435" title="Analog audio capture (media10) "></a>
