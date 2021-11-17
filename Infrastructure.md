@@ -111,7 +111,7 @@ Clip commands are also run by Jorel on a fixed schedule. The clip values are tem
 
 ### CHMB Talk Radio
 
-[![Office Infrastructure](assets/global-clips.jpg)](assets/chmb-clips.jpg)
+<a href="assets/global-clips.jpg"><img src="assets/global-clips.jpg" width="600"></a>
 
 ### Global TV News
 
