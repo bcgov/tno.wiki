@@ -125,7 +125,7 @@ Video and audio are captured using two different platforms (mouse hover provides
 - Lenovo tower systems running Linux (analog).
 - Raspberry PI systems running Linux (digital).
 
-The row of tower systems below left represent the majority of the media boxes listed in the events table.
+The row of tower systems below left represents the majority of the media boxes listed in the events table. The two Raspberry PI devices are mediaHDRasp3 (right) mediaHDRasp2 (left).
 
 <a href="assets/lenovo-front.jpg"><img src="assets/lenovo-front.jpg" width="435" title="Row of Lenovo/Linux analog video capture boxes"></a>
 <a href="assets/raspberry-pi.jpg"><img src="assets/raspberry-pi.jpg" width="435" title="Raspberry PI digital video capture boxes"></a>
