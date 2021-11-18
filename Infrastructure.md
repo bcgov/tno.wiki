@@ -323,16 +323,12 @@ The server room contains two banks of Mac Mini computers, some of which are over
 <tr>
 <td>PL/SQL</td>
 <td>RSS</td>
-</tr>
-<tr>
 <td>LDAP</td>
 <td>Alert</td> 
 </tr>
 <tr>
 <td>HTML</td> 
 <td>Pagewatcher</td>
-</tr>
-<tr>
 <td>Syndication</td><td></td>
 </tr>
 </table>
