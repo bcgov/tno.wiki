@@ -319,13 +319,23 @@ When a combination of hardware that adequately performs a task is identified, TN
 
 The server room contains two banks of Mac Mini computers, some of which are over ten years old. These perform various tasks, including producing a time-based video editor usage report, receiving newspaper front page images, receiving newspaper content and executing a Jorel2 instance that processes the following production events:
 
-- PL/SQL
-- RSS
-- LDAP 
-- Alert 
-- HTML 
-- Pagewatcher 
-- Syndication
+<table>
+<tr>
+<td>PL/SQL</td>
+<td>RSS</td>
+</tr>
+<tr>
+<td>LDAP</td>
+<td>Alert</td> 
+</tr>
+<tr>
+<td>HTML</td> 
+<td>Pagewatcher</td>
+</tr>
+<tr>
+<td>Syndication</td><td></td>
+</tr>
+</table>
 
 The two banks of OS/X boxes are shown below:
 
