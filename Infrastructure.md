@@ -106,8 +106,13 @@ The capture commands are run by Jorel either at 12:10 am or 3:00 am every day to
 ------------------|---------|
 | Capture | cat /dev/[channel] \| tee [capture] \| ffmpeg -i - -t [duration] -f mpeg -vcodec mpeg2video -b 1000k -s 360x240 -r 25 -acodec mp2 -ab 128k -y [streamlocal].mpg &> /dev/null |
 | Clip | ffmpeg -ss [start] -i [streamlocal].mpg -t [duration] -f mov -vcodec mpeg4 -sameq -vsync 1 -acodec alac -ab 128k -async 22050 -vol 75 -y [clip].mov &> /dev/null |
+| ccCapture | ccextractor -i [input].cc -startat [start] -endat [stop] -noru -delay [delay] -out=txt -sc -o [tempfile][ext] &> /dev/null; /jorel/fix_cc.sh [tempfile][ext] [output][ext] &> /dev/null |
 
-Clip commands are also run by Jorel on a fixed schedule. The clip values are templates with substitution variables that are populated from the EVENT_CLIPS table. Clips run many times per day and slice the file being captured into usable chunks with explicit start and end times. Here are the clip records for CHMB and Global TV News. There's a lot of information in the following two tables, but they give a sense of the granularity of the audio/video clipping process.
+Clip commands are also run by Jorel on a fixed schedule and extract a portion of the captured video stream from a start time to an end time. The clip values are templates with substitution variables that are populated from the EVENT_CLIPS table. Clips run many times per day and slice the file being captured into usable chunks. 
+
+If the CC_CAPTURE column of the Capture event record is set to true it will have a corresponding clip with the same start and end time. The closed-captioned text will be extracted from the same portion of the captured video stream, using the ccextractor command, and stored in the clips directory with a file name that matches that of the clip. 
+
+Here are the EVENT_CLIPS records for CHMB and Global TV News. There's a lot of information in the following two tables, but they give a sense of the granularity of the audio/video clipping process.
 
 ### CHMB Talk Radio
 
