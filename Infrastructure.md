@@ -333,8 +333,19 @@ The two banks of OS/X boxes are shown below:
 
 Video capture is hard on mechanical storage devices and creates a lot of heat in the motherboards of the capturing machines. Historically this has caused the failure of both hard drives and motherboards. This situation was mitigated by installing a powerful HVAC device in the server room, but the capturing machines are still vulnerable to failure. The risk of failure also increases as the hardware ages.
 
-Within each video capture box there is a tight set of integration parameters linking the capture card, the motherboard and their associated drivers. A hard drive failure might be simple to address, but When a failure occurs in a motherboard or capture card it is very difficult to find contemporary models of either that work well together. This is the main reason why Scott is eager to replace these aging systems.
+Within each video capture box there is a tight set of version/model dependencies linking the capture card, the motherboard and their associated drivers. A hard drive failure might be simple to address, but When a failure occurs in a motherboard or capture card it is very difficult to find contemporary models of either that work well together. This is the main reason why Scott is eager to replace these aging systems.
 
 ### Closed captioning
 
+The media boxes that capture standard-definition analog video have a distinct advantage over the digital capture devices. When ffmpeg saves a video stream as an mpeg2 file, the closed-captioned text is saved along with it. The text for each corresponding clip is then extracted from the underlying stream, when the clip is created, using a command-line tool called ccextractor. 
 
+The extracted text is a reliable representation of the words spoken during the clip and is superior in many ways to the speech-to-text functionality offered by Azure. As news items for TNO reports and alerts are selected based on their textual content, it is important that the text stored in the database matches the spoken word content of a TV or Radio show as closely as possible. The closed captioning approach has two main advantages over Azure's speech-to-text solution:
+
+- Accuracy
+- Accessibility
+
+Closed-captioned text is available at the same time as the clip, whereas text extraction using Azure requires the following steps:
+
+- The clip is uploaded to the Azure server.
+- Speech to text processing is performed in real-time, so a five-minute clip will take five minutes to process.
+- After receipt of the text, it must be checked for content and formatting before being added as a news item.
