@@ -333,6 +333,9 @@ The server room contains two banks of Mac Mini computers, some of which are over
 </tr>
 </table>
 
+| PL/SQL | RSS | LDAP | Alert | HTML | Pagewatcher | Syndication |
+|----|----|----|----|----|----|----|
+
 The two banks of OS/X boxes are shown below:
 
 <a href="assets/max-mini-block1.jpg"><img src="assets/max-mini-block1.jpg" width="435" title="Mac Mini bank one"></a>&nbsp;&nbsp;
