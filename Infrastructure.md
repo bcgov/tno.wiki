@@ -306,7 +306,7 @@ Digital video is captured using the Raspberry PI devices. As these share the for
 <a href="assets/pi-capture-cards.jpg"><img src="assets/pi-capture-cards.jpg" width="435" title="Rapberry PI capture cards"></a>&nbsp;&nbsp;
 <a href="assets/production-splitter.jpg"><img src="assets/production-splitter.jpg" width="435" title="Digital video splitter"></a>
 
-Prior to adopting the Raspberry PI as the digital video capture device, three additional Lenovo towers were purchased and configured for this purpose. These have more CPU and more memory than the other media boxes, but they were never able to reliably accomplish the task. They are currently being used for purposes other than video ingestion, including Jorel2 testing. 
+Prior to adopting the Raspberry PI as the digital video capture device, three additional Lenovo towers were purchased and configured for this purpose. These have more CPU and more memory than the other media boxes, but they were never able to reliably accomplish the task. They couldn't keep up with the video capture process for an entire 24 hour period. These machines are currently being used for purposes other than video ingestion, including Jorel2 testing. 
 
 The Raspberry PI devices proved to be much more capable at capturing digital video, likely because they store the video stream on their local solid-state drives. The three proposed HD capture servers are shown below.
 
@@ -319,20 +319,6 @@ When a combination of hardware that adequately performs a task is identified, TN
 
 The server room contains two banks of Mac Mini computers, some of which are over ten years old. These perform various tasks, including producing a time-based video editor usage report, receiving newspaper front page images, receiving newspaper content and executing a Jorel2 instance that processes the following production events:
 
-<table>
-<tr>
-<td>PL/SQL</td>
-<td>RSS</td>
-<td>LDAP</td>
-<td>Alert</td> 
-</tr>
-<tr>
-<td>HTML</td> 
-<td>Pagewatcher</td>
-<td>Syndication</td><td></td>
-</tr>
-</table>
-
 | PL/SQL | RSS | LDAP | Alert | HTML | Pagewatcher | Syndication |
 |----|----|----|----|----|----|----|
 
@@ -340,3 +326,15 @@ The two banks of OS/X boxes are shown below:
 
 <a href="assets/max-mini-block1.jpg"><img src="assets/max-mini-block1.jpg" width="435" title="Mac Mini bank one"></a>&nbsp;&nbsp;
 <a href="assets/mac-mini-block2.jpg"><img src="assets/mac-mini-block2.jpg" width="435" title="Mac Mini bank two"></a>
+
+## Video capture issues and pain-points
+
+### Hardware compatibility and reliability
+
+Video capture is hard on mechanical storage devices and creates a lot of heat in the motherboards of the capturing machines. Historically this has caused the failure of both hard drives and motherboards. This situation was mitigated by installing a powerful HVAC device in the server room, but the capturing machines are still vulnerable to failure. The risk of failure also increases as the hardware ages.
+
+Within each video capture box there is a tight set of integration parameters linking the capture card, the motherboard and their associated drivers. A hard drive failure might be simple to address, but When a failure occurs in a motherboard or capture card it is very difficult to find contemporary models of either that work well together. This is the main reason why Scott is eager to replace these aging systems.
+
+### Closed captioning
+
+
