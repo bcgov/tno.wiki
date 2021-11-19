@@ -347,10 +347,24 @@ The media boxes that capture standard-definition analog video have a distinct ad
 The extracted text is a reliable representation of the words spoken during the clip and is superior in many ways to the speech-to-text functionality offered by Azure. As news items for TNO reports and alerts are selected based on their textual content, it is important that the text stored in the database matches the spoken word content of a TV or Radio show as closely as possible. The closed captioning approach has two main advantages over Azure's speech-to-text solution:
 
 - Accuracy
-- Accessibility
+- Speed
 
 Closed-captioned text is available at the same time as the clip, whereas text extraction using Azure requires the following steps:
 
 - The clip is uploaded to the Azure server.
 - Speech to text processing is performed in real-time, so a five-minute clip will take five minutes to process.
-- After receipt of the text, it must be checked for content and formatting before being added as a news item.
+- The extracted text is then downloaded from Azure to the NAS.
+- After receipt of the text, it must be checked for content and formatting before being added as a news item. While this step also applies to closed-captioned text, the number and scope of the edits is greater in this case.
+
+### Consumer grade infrastructure
+
+The audio/video capture infrastructure operates using the same devices as those available in the consumer space. This approach requires a separate tuner/decoder for each channel being captured. Every device requires an input (coaxial or ethernet cable) and provides an output (analog audio or analog/digital video). This strategy results in the proliferation of cables and their associated front-end and back-end devices. For example, a single video channel requires:
+
+- Input from the satellite dish on the roof of 617 Government St.
+- A DSR600 satellite receiver (<a href="http://www.kusat.com/shaw-direct/DSR600-HD-System/">http://www.kusat.com/shaw-direct/DSR600-HD-System/</a>)
+- A coaxial cable leading from the DSR600's SD composite video output to the capture box
+- A WinTV-HVR-1600 card in an expansion slot on the capture box (<a href="https://www.hauppauge.com/pages/products/data_hvr1600.html">https://www.hauppauge.com/pages/products/data_hvr1600.html</a>)
+
+A separate DSR600 device is required for each TV channel because that's the only method, provided by Shaw, by which a single channel can be extracted from the satellite signal. An ideal solution would move the channel tuning requirement into a single device that also ran the video capture process. While this would expose a single point of failure, a duplex failover solution is likely achievable.
+
+### Power failure 
