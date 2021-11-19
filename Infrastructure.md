@@ -317,7 +317,7 @@ The Raspberry PI devices proved to be much more capable at capturing digital vid
 
 <a href="assets/hd-boxes-back.jpg"><img src="assets/hd-boxes-back.jpg" width="885" title="Proposed HD video capture boxes"></a>
 
-When a combination of hardware that adequately performs a task is identified, TNO will purchase multiple instances of those devices for future use. This mitigates the situation where newer models become incompatible over time. Two types of surplus hardware are shown below (Raspberry PIs and an HD video splitter).
+When a combination of hardware that adequately performs a task is identified, TNO will purchase multiple instances of those devices for future use. This mitigates the situation where newer models become incompatible with existing hardware over time and ensures that a new identical device can be swapped in if there is a failure. Two types of surplus hardware are shown below (Raspberry PIs and an HD video splitter).
 
 <a href="assets/spare-raspberry.jpg"><img src="assets/spare-raspberry.jpg" width="435" title="Surplus Raspberry PI devices"></a>&nbsp;&nbsp;
 <a href="assets/spare-hd-splitter.jpg"><img src="assets/spare-hd-splitter.jpg" width="435" title="Surplus digital video splitter"></a>
