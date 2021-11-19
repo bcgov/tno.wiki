@@ -349,12 +349,12 @@ The extracted text is a reliable representation of the words spoken during the c
 - Accuracy
 - Speed
 
-Closed-captioned text is available at the same time as the clip, whereas text extraction using Azure requires the following steps:
+Closed-captioned text is available when the clip is created, whereas text extraction using Azure requires the following steps:
 
 - The clip is uploaded to the Azure server.
-- Speech to text processing is performed in real-time, so a five-minute clip will take five minutes to process.
+- Speech to text processing is performed on the clip in real-time, so a five-minute clip will take five minutes to process.
 - The extracted text is then downloaded from Azure to the NAS.
-- After receipt of the text, it must be checked for content and formatting before being added as a news item. While this step also applies to closed-captioned text, the number and scope of the edits is greater in this case.
+- After receipt of the text, it must be checked for content and formatting before being added as a news item/transcript. While this step also applies to closed-captioned text, the number and scope of the edits is greater in this case.
 
 ### Consumer grade infrastructure
 
