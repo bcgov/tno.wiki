@@ -342,7 +342,7 @@ Within each video capture box there is a tight set of version/model dependencies
 
 ### Closed captioning
 
-The media boxes that capture standard-definition analog video have a distinct advantage over the digital capture devices. When ffmpeg saves a video stream as an mpeg2 file, the closed-captioned text, for the stream, is embedded in the video. The text for each clip is extracted from the underlying stream, when the clip is created, using the ccextractor command line utility. 
+The media boxes that capture standard-definition analog video have a distinct advantage over the digital capture devices. When ffmpeg saves an analog video as an mpeg2 file, the closed-captioned text, for the stream, is embedded in the file. The text for each clip is extracted from the underlying stream, when the clip is created, using the ccextractor command line utility. 
 
 The extracted text is a reliable representation of the words spoken during the clip and is superior in many ways to the speech-to-text functionality offered by Azure. As news items for TNO reports and alerts are selected based on their textual content, it is important that the text stored in the database matches the spoken word content of a TV or Radio show as closely as possible. The closed captioning approach has two main advantages over Azure's speech-to-text solution:
 
