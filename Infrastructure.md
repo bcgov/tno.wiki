@@ -332,7 +332,7 @@ The two banks of OS/X boxes are shown below:
 <a href="assets/max-mini-block1.jpg"><img src="assets/max-mini-block1.jpg" width="435" title="Mac Mini bank one"></a>&nbsp;&nbsp;
 <a href="assets/mac-mini-block2.jpg"><img src="assets/mac-mini-block2.jpg" width="435" title="Mac Mini bank two"></a>
 
-## Video capture issues and pain-points
+## A/V capture issues and pain-points
 
 ### Hardware compatibility and reliability
 
@@ -366,5 +366,7 @@ The audio/video capture infrastructure operates using the same devices as those 
 - A WinTV-HVR-1600 card in an expansion slot on the capture box (<a href="https://www.hauppauge.com/pages/products/data_hvr1600.html">https://www.hauppauge.com/pages/products/data_hvr1600.html</a>)
 
 A separate DSR600 device is required for each TV channel because that's the only method, provided by Shaw, by which a single channel can be extracted from the satellite signal. An ideal solution would move the channel tuning requirement into a single device that also ran the video capture process. While this would expose a single point of failure, a duplex failover solution is likely achievable.
+
+The proliferation of tuners/decoders introduces an increased administrative overhead, most notably each device must be tuned to the correct channel. Most modern A/V devices can only be fully programmed using an infrared remote control. Some manufacturers segment the frequency ranges of their remote controls so that there is no overlap between devices while others do not. In the worst case, a single remote control could affect all the devices from the same manufacturer. Without blocking the IR detectors on devices other than the one you want to configure there's a danger that more than one device will respond to IR commands. This situation could be avoided if a single device could capture multiple channels and maintain the tuning configuration in persistent storage.
 
 ### Power failure 
