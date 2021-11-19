@@ -271,12 +271,12 @@ Here are the EVENT_CLIPS records for CHMB and Global TV News. There's a lot of i
 
 ## AV Server Room inventory
 
-Video and audio are captured using two different platforms (mouse hover provides an image description):
+Video and audio are captured using two different platforms:
 
 - Lenovo tower systems running Linux (analog).
 - Raspberry PI systems running Linux (digital).
 
-The row of tower systems below left represents the majority of the media boxes listed in the events table. The two Raspberry PI devices are mediaHDRasp3 (right) mediaHDRasp2 (left).
+The row of tower systems below left represents the majority of the media boxes listed in the events table. The two Raspberry PI devices are mediaHDRasp3 (right) mediaHDRasp2 (left). (Hovering your mouse over these images provides a description.) 
 
 <a href="assets/lenovo-front.jpg"><img src="assets/lenovo-front.jpg" width="435" title="Row of Lenovo/Linux analog video capture boxes"></a>&nbsp;&nbsp;
 <a href="assets/raspberry-pi.jpg"><img src="assets/raspberry-pi.jpg" width="435" title="Raspberry PI digital video capture boxes"></a>
