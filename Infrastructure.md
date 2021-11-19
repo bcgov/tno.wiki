@@ -60,9 +60,9 @@ Audio and Video streams are collected using a variety of devices but in each cas
 - The audio/video signal is received by a tuner or digital capture device.
 - The capture device feeds a signal into an A/V card mounted in a Lenovo PC or Raspberry PI (running Linux).
 - The A/V card maps to a device in the host operating system's /dev directory.
-- Once per day Jorel spawns an ffmpeg **capture** process that streams the digital content from this device and stores it in a single NAS file.
+- Once per day Jorel spawns an ffmpeg **capture** process that streams the digital content from this device and stores it in a single file in local storage.
 
-### Capture 24 hours of a single TV/Radio broadcast
+### Capture 24 hours of a single TV/Radio broadcast (the four steps above)
 [![Office Infrastructure](assets/media-capture.png)](assets/media-capture.png)
 
 - At intervals, defined in the Jorel event table, **clips** are extracted from the parent file and are stored on the NAS located in Victoria.
