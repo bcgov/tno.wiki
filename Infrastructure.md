@@ -284,7 +284,7 @@ The row of tower systems below left represents the majority of the media boxes l
 The media boxes are arranged in ascending order, by name, from left to right. The image on the left includes media4, media5 and media6. These machines store the captured video on one of the 4 Terrabyte storage devices on the right (local NAS). The other NAS is spare and has been configured for use as a mapped drive for testing from home office locations.
 
 <a href="assets/lenovo-face-on.jpg"><img src="assets/lenovo-face-on.jpg" width="435" title="Media capture boxes media4, media5 and media6"></a>&nbsp;&nbsp;
-<a href="assets/nas-front.jpg"><img src="assets/nas-front.jpg" width="435" title="Raspberry PI digital video capture boxes"></a>
+<a href="assets/nas-front.jpg"><img src="assets/nas-front.jpg" width="435" title="Two 4 Terrabyte NAS drives"></a>
 
 Audio and Video signals enter the server room by different routes. The digital radio tuners received their input directly from RJ45/Cat8 Ethernet cables. The Motorolla DSR600 satellite tuners get their input from a satellite dish on the roof.
 
@@ -292,7 +292,7 @@ Audio and Video signals enter the server room by different routes. The digital r
 <a href="assets/hd-boxes.jpg"><img src="assets/hd-boxes.jpg" width="285" title="Rear of satellite TV boxes"></a>&nbsp;&nbsp;
 <a href="assets/radio-boxes-front.jpg"><img src="assets/radio-boxes-front.jpg" width="285" title="Front of digital radio tuners"></a>
 
-There are two types of radio tuner. On the left is the Grace Tuner rear and on the right is the CC Radio Tuner rear. The CC Radio Tuner is newer, smaller, more reliable and more capable.
+There are two types of radio tuner. The Grace Tuner (left) and the CC Radio Tuner (right). The CC Radio Tuner is newer, smaller, more reliable and more capable. These images show the rear of these devices and their respective I/O interfaces.
 
 <a href="assets/old-tuner-back.jpg"><img src="assets/old-tuner-back.jpg" width="435" title="Grace Tuner rear"></a>&nbsp;&nbsp;
 <a href="assets/new-tuner-back.jpg"><img src="assets/new-tuner-back.jpg" width="435" title="CC Radio Tuner rear"></a>
@@ -313,16 +313,16 @@ Digital video is captured using the Raspberry PI devices. As these share the for
 
 Prior to adopting the Raspberry PI as the digital video capture device, three additional Lenovo towers were purchased and configured for this purpose. These have more CPU and more memory than the other media boxes, but they were never able to reliably accomplish the task. They couldn't keep up with the video capture process for an entire 24 hour period. These machines are currently being used for purposes other than video ingestion, including Jorel2 testing. 
 
-The Raspberry PI devices proved to be much more capable at capturing digital video, likely because they store the video stream on their local solid-state drives. The three proposed HD capture servers are shown below.
+The Raspberry PI devices proved to be much more capable at capturing digital video, likely because they store the video stream on their local solid-state drives. The three HD capture servers (unused) are shown below.
 
-<a href="assets/hd-boxes-back.jpg"><img src="assets/hd-boxes-back.jpg" width="885" title="Proposed HD video capture boxes"></a>
+<a href="assets/hd-boxes-back.jpg"><img src="assets/hd-boxes-back.jpg" width="885" title="HD video capture boxes"></a>
 
-When a combination of hardware that adequately performs a task is identified, TNO will purchase multiple instances of those devices for future use. This mitigates the situation where newer models become incompatible over time. Two types of surplus hardware are shown below (Raspberry PIs and an HD video splitter).
+When a combination of hardware that adequately performs a task is identified, TNO will purchase multiple instances of those devices for future use. This mitigates the situation where newer models become incompatible with existing hardware over time and ensures that a new identical device can be swapped in if there is a failure. Two types of surplus hardware are shown below (Raspberry PIs and an HD video splitter).
 
 <a href="assets/spare-raspberry.jpg"><img src="assets/spare-raspberry.jpg" width="435" title="Surplus Raspberry PI devices"></a>&nbsp;&nbsp;
 <a href="assets/spare-hd-splitter.jpg"><img src="assets/spare-hd-splitter.jpg" width="435" title="Surplus digital video splitter"></a>
 
-The server room contains two banks of Mac Mini computers, some of which are over ten years old. These perform various tasks, including producing a time-based video editor usage report, receiving newspaper front page images, receiving newspaper content and executing a Jorel2 instance that processes the following production events:
+The server room contains two banks of Mac Mini computers, some of which are over ten years old. These perform various tasks, including producing a time-based video editor usage report, receiving newspaper front page images, receiving newspaper content, running Azure scripts and executing a Jorel2 instance that processes the following production events:
 
 | PL/SQL | RSS | LDAP | Alert | HTML | Pagewatcher | Syndication |
 |----|----|----|----|----|----|----|
@@ -332,7 +332,7 @@ The two banks of OS/X boxes are shown below:
 <a href="assets/max-mini-block1.jpg"><img src="assets/max-mini-block1.jpg" width="435" title="Mac Mini bank one"></a>&nbsp;&nbsp;
 <a href="assets/mac-mini-block2.jpg"><img src="assets/mac-mini-block2.jpg" width="435" title="Mac Mini bank two"></a>
 
-## Video capture issues and pain-points
+## A/V capture issues and pain-points
 
 ### Hardware compatibility and reliability
 
@@ -367,4 +367,11 @@ The audio/video capture infrastructure operates using the same devices as those 
 
 A separate DSR600 device is required for each TV channel because that's the only method, provided by Shaw, by which a single channel can be extracted from the satellite signal. An ideal solution would move the channel tuning requirement into a single device that also ran the video capture process. While this would expose a single point of failure, a duplex failover solution is likely achievable.
 
+The proliferation of tuners/decoders introduces an increased administrative overhead, most notably each device must be tuned to the correct channel. Most modern A/V devices can only be fully programmed using an infrared remote control. Some manufacturers segment the frequency ranges of their remote controls so that there is no overlap between devices while others do not. In the worst case, a single remote control could affect all the devices from the same manufacturer. Without blocking the IR detectors on devices other than the one you want to configure there's a danger that more than one device will respond to IR commands. This situation could be avoided if a single device could capture multiple channels and maintain the tuning configuration in persistent storage.
+
 ### Power failure 
+
+If the server room power supply is interrupted, much of the TNO functionality will cease to run. The website will continue to operate, as it is located in a data centre in Kamloops, but many of its data ingestion streams will cease to function. When the power supply resumes, every device in the room must reboot and begin running the same task(s) it was undertaking prior to the interruption. The list below outlines some of the issues that might arise during this recovery process:
+
+- Tuners/Decoders may revert to their default channel settings and require the manual selection of the correct channel.
+- Servers may select a plug-and-play configuration that is different from the one they were using prior to the reboot. This may render their capture cards inaccessible to their respective operating systems.
