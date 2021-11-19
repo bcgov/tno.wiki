@@ -292,7 +292,7 @@ Audio and Video signals enter the server room by different routes. The digital r
 <a href="assets/hd-boxes.jpg"><img src="assets/hd-boxes.jpg" width="285" title="Rear of satellite TV boxes"></a>&nbsp;&nbsp;
 <a href="assets/radio-boxes-front.jpg"><img src="assets/radio-boxes-front.jpg" width="285" title="Front of digital radio tuners"></a>
 
-There are two types of radio tuner. On the left is the Grace Tuner rear and on the right is the CC Radio Tuner rear. The CC Radio Tuner is newer, smaller, more reliable and more capable.
+There are two types of radio tuner. The Grace Tuner (left) and the CC Radio Tuner (right). The CC Radio Tuner is newer, smaller, more reliable and more capable. These images show the rear of these devices and their respective I/O interfaces.
 
 <a href="assets/old-tuner-back.jpg"><img src="assets/old-tuner-back.jpg" width="435" title="Grace Tuner rear"></a>&nbsp;&nbsp;
 <a href="assets/new-tuner-back.jpg"><img src="assets/new-tuner-back.jpg" width="435" title="CC Radio Tuner rear"></a>
