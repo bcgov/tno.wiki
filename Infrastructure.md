@@ -61,6 +61,9 @@ Audio and Video streams are collected using a variety of devices but in each cas
 - The capture device feeds a signal into an A/V card mounted in a Lenovo PC or Raspberry PI (running Linux).
 - The A/V card maps to a device in the host operating system's /dev directory.
 - Once per day Jorel spawns an ffmpeg **capture** process that streams the digital content from this device and stores it in a single NAS file.
+
+[![Office Infrastructure](assets/media-capture.png)](assets/media-capture.png)
+
 - At intervals, defined in the Jorel event table, **clips** are extracted from the parent file and are stored on the NAS located in Victoria.
 - The timespan of these clips overlap so that there is no missed content.
 - As the clips are extracted based on the time of day, it is important that, should the capture event start late, the start time of recording is noted in the database. This then becomes the timestamp relative to which the clips are extracted.
