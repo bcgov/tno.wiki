@@ -110,7 +110,7 @@ The capture commands are run by Jorel either at 12:10 am or 3:00 am every day to
 
 Clip commands are also run by Jorel on a fixed schedule and extract a portion of the captured video stream from a start time to an end time. The clip values are templates with substitution variables that are populated from the EVENT_CLIPS table. Clips run many times per day and slice the file being captured into usable chunks. 
 
-If the CC_CAPTURE column of the Capture event record is set to true it will have a corresponding clip with the same start and end time. The closed-captioned text will be extracted from the same portion of the captured video stream, using the ccextractor command, and stored in the clips directory with a file name that matches that of the clip. The closed-captioned text is not included in files captured from a high-definition digital source.
+If the CC_CAPTURE column of the Capture event record is set to true related clip events will be provided in pairs. Each of these will have a shared start and end time. One will extract the av clip, the other will extract the text. The closed-captioned text will be extracted from the captured video stream, using the ccextractor command, and stored in the clips directory with a file name that matches that of the clip. The closed-captioned text is not included in files captured from a high-definition digital source.
 
 Here are the EVENT_CLIPS records for CHMB and Global TV News. There's a lot of information in the following two tables, but they give a sense of the granularity of the audio/video clipping process.
 
