@@ -39,7 +39,7 @@ Today's News Online (TNO) is a news aggregation system that takes in news source
 | [API: Editor](API-Editor)                                                   | Java - RESTful API to support the editor application                                        |
 | [App: Subscriber](App-Subscriber)                                           | React - Web application to support subscribers viewing and searching content                |
 | [API: Subscriber](API-Subscriber)                                           | Java - RESTful API to support the subscriber application                                    |
-| [User Subscription](User-Subscription)                                      | Test
+| [User Subscription](User-Subscription)                                      | How to sign-up users and manage user authentication
 |
 
 ## Primary Features
