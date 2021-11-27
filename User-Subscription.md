@@ -15,7 +15,7 @@ The table below contains a list of common acronyms used in connection with Keycl
 
 ## The current system's user base
 
-A simple analysis of the current user base gives some context for discussing how these users can be migrated to the new system. 
+A simple analysis of the current user base gives some context for discussing how these users can be migrated to the new system and how their unique needs might be met using existing Keycloak standards.
 
 The table below lists the number of users associated with each email domain. The domains listed give a sense of the geographical and organizational scope of the user base and how many users of each organization have access to the system.
 
@@ -51,3 +51,8 @@ The table below lists the number of users associated with each email domain. The
 |Viha.ca| 1|
 |Vca.ca| 1|
 |Fraserhealth.ca| 1|
+
+Two things to note about these domains:
+
+* A user can only have a gov.bc.ca email address if they are a government employee or contractor.
+* Any user with a gov.bc.ca email address will have an associated idir account, although it may not be active.
