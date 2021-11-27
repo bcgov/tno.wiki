@@ -17,10 +17,11 @@ The table below contains a list of common acronyms used in connection with Keycl
 
 A simple analysis of the current user base gives some context for discussing how these users can be migrated to the new system and how their unique needs might be met using existing Keycloak standards.
 
-The table below lists the number of users associated with each email domain. The domains listed give a sense of the geographical and organizational scope of the user base and how many users of each organization have access to the system.
+The table below lists the number of users associated with each email domain. The domains listed give a sense of the geographical and organizational scope of the user base and how many users of each organization have access to the system. There are currently 532 records in the user table:
 
 | Domain | User Count |
 |--------|------------|
+|gov.bc.ca| 449|
 |leg.bc.ca| 14|
 |Translink.ca| 11|
 |Phsa.ca| 3|
