@@ -23,35 +23,35 @@ The table below lists the number of users associated with each email domain. The
 |--------|------------|
 |gov.bc.ca| 449|
 |leg.bc.ca| 14|
-|Translink.ca| 11|
-|Phsa.ca| 3|
-|Bchousing.org| 2|
-|Bcogc.ca| 2|
-|Fnha.ca| 2|
-|Bchydro.com| 1|
-|Bclc.com| 1|
-|Bctransit.com| 1|
+|translink.ca| 11|
+|phsa.ca| 3|
+|bchousing.org| 2|
+|bcogc.ca| 2|
+|fnha.ca| 2|
+|bchydro.com| 1|
+|bclc.com| 1|
+|bctransit.com| 1|
 |opcc.bc.ca| 1|
-|Ticorp.ca| 1|
-|Sfu.ca| 1|
-|Bcldb.com| 1|
-|Mac.com| 1|
-|Victoriachamber.ca| 1|
-|Gov.ab.ca| 1|
-|Aglg.ca| 1|
+|ticorp.ca| 1|
+|sfu.ca| 1|
+|bcldb.com| 1|
+|mac.com| 1|
+|victoriachamber.ca| 1|
+|gov.ab.ca| 1|
+|aglg.ca| 1|
 |partnershipsbc.ca| 1|
-|Trustee.bc.ca| 1|
-|Rcybc.ca| 1|
+|trustee.bc.ca| 1|
+|rcybc.ca| 1|
 |bcombudsperson.ca| 1|
-|Oipc.bc.ca| 1|
+|oipc.bc.ca| 1|
 |elections.bc.ca| 1|
 |infrastructurebc.com| 1|
 |bcuc.com| 1|
 |interiorhealth.ca| 1|
 |northernhealth.ca| 1|
-|Viha.ca| 1|
-|Vca.ca| 1|
-|Fraserhealth.ca| 1|
+|viha.ca| 1|
+|vca.ca| 1|
+|fraserhealth.ca| 1|
 
 Two things to note about these domains:
 
