@@ -4,6 +4,8 @@ This section describes the user authentication strategy employed by the existing
 
 ## Acronyms
 
+The table below contains a list of common acronyms used in connection with Keycloak/SSO.
+
 | Acronym | Description |
 |---------|-------------|
 |OIDC IDP | OpenID Connect Identity Provider|
