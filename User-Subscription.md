@@ -23,12 +23,12 @@ The table below lists the number of users associated with each email domain. The
 |--------|------------|
 |leg.bc.ca| 14|
 |Translink.ca| 11|
-|Bchydro.com| 1|
-|Bclc.com| 1|
 |Phsa.ca| 3|
 |Bchousing.org| 2|
 |Bcogc.ca| 2|
 |Fnha.ca| 2|
+|Bchydro.com| 1|
+|Bclc.com| 1|
 |Bctransit.com| 1|
 |opcc.bc.ca| 1|
 |Ticorp.ca| 1|
