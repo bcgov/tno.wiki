@@ -15,24 +15,28 @@ The table below contains a list of common acronyms used in connection with Keycl
 
 ## The current system's user base
 
+A simple analysis of the current user base gives some context for discussing how these users can be migrated to the new system. 
+
+The table below lists the number of users associated with each email domain. The domains listed give a sense of the geographical and organizational scope of the user base and how many users of each organization have access to the system.
+
 | Domain | User Count |
 |--------|------------|
 |leg.bc.ca| 14|
+|Translink.ca| 11|
 |Bchydro.com| 1|
 |Bclc.com| 1|
-|Translink.ca| 11|
-|Bctransit.com| 1|
-|opcc.bc.ca| 1|
 |Phsa.ca| 3|
 |Bchousing.org| 2|
+|Bcogc.ca| 2|
+|Fnha.ca| 2|
+|Bctransit.com| 1|
+|opcc.bc.ca| 1|
 |Ticorp.ca| 1|
 |Sfu.ca| 1|
 |Bcldb.com| 1|
 |Mac.com| 1|
 |Victoriachamber.ca| 1|
 |Gov.ab.ca| 1|
-|Bcogc.ca| 2|
-|Fnha.ca| 2|
 |Aglg.ca| 1|
 |partnershipsbc.ca| 1|
 |Trustee.bc.ca| 1|
