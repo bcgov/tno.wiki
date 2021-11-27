@@ -12,3 +12,38 @@ The table below contains a list of common acronyms used in connection with Keycl
 |OCP-SSO | Open Shift Container Platform Single SignOn|
 |IDIM | Provincial Identity Information Management|
 |CLP | Common Logon Page|
+
+## The current system's user base
+
+| Domain | User Count |
+|--------|------------|
+|leg.bc.ca| 14|
+|Bchydro.com| 1|
+|Bclc.com| 1|
+|Translink.ca| 11|
+|Bctransit.com| 1|
+|opcc.bc.ca| 1|
+|Phsa.ca| 3|
+|Bchousing.org| 2|
+|Ticorp.ca| 1|
+|Sfu.ca| 1|
+|Bcldb.com| 1|
+|Mac.com| 1|
+|Victoriachamber.ca| 1|
+|Gov.ab.ca| 1|
+|Bcogc.ca| 2|
+|Fnha.ca| 2|
+|Aglg.ca| 1|
+|partnershipsbc.ca| 1|
+|Trustee.bc.ca| 1|
+|Rcybc.ca| 1|
+|bcombudsperson.ca| 1|
+|Oipc.bc.ca| 1|
+|elections.bc.ca| 1|
+|infrastructurebc.com| 1|
+|bcuc.com| 1|
+|interiorhealth.ca| 1|
+|northernhealth.ca| 1|
+|Viha.ca| 1|
+|Vca.ca| 1|
+|Fraserhealth.ca| 1|
