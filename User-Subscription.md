@@ -37,13 +37,13 @@ Our chosen platform (Open Shift) supports several authentication mechanisms. The
 1. IDIR
 1. BC Services Card
 
-At this point, only options 1 and 2 are being considered. Option 3 may come into play if it provides an answer to one or more business requirements that are not met using options 1 and 2. Potential users of the TNO application who possess credentials under any of these systems may, with a little extra configuration, obtain access. The TNO project has been assigned its own Keycloak Realm allowing for more control over the authentication strategies provided. This will allow us to leverage more out-of-the-box functionality and avoid time-consuming code customizations. 
+At this point, only options 1 and 2 are being considered. Option 3 may come into play if it provides an answer to one or more business requirements that are not met using options 1 and 2. Potential users of the TNO application who possess credentials under any of these systems may, with a little extra configuration, obtain access without the need to go through an enrollment process. 
 
 #### Obtaining Credentials
 
-The existing TNO system allows the Product Owner to create credentials on the fly and experience very little friction in the signup process. An advantage of a Keycloak solution is that many new users of the system will already have valid credentials through one of the three services listed above. Enrolling in one of these systems prior to signing up for TNO would introduce some friction. Some issues are outlined below. The numbers in the list relate to the authentication services enumerated above:
+The existing TNO system allows the Product Owner to create credentials on the fly with very little friction in the signup process. The need to enroll in one of these systems in order to access TNO would introduce some friction into the signup process. Some issues are outlined below. 
 
- 
+1. BCeID - 
 
 ## The current system's user base
 
