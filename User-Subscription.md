@@ -13,6 +13,23 @@ The table below contains a list of common acronyms used in connection with Keycl
 |IDIM | Provincial Identity Information Management|
 |CLP | Common Logon Page|
 
+## Authentication Requirements
+
+The requirements that the authentication system must meet are outlined in the contract. They are as follows:
+
+* Must allow for any type of email address
+* Authentication cannot be an obstacle for users 
+* Delete accounts and restore deleted accounts 
+* Control session duration 
+* Log users out of their accounts 
+* Login as other user accounts 
+* Unlimited accounts with same email 
+* Change usernames and passwords 
+* Configure when an account will be deleted by schedule 
+* Manage all users 
+* Editors control who reports can be sent to and from
+
+
 ## The current system's user base
 
 A simple analysis of the current user base gives some context for discussing how these users can be migrated to the new system and how their unique needs might be met using existing Keycloak standards.
