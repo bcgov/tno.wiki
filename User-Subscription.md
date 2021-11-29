@@ -34,10 +34,10 @@ The requirements that the authentication system must meet are outlined in the co
 Our chosen platform (Open Shift) supports several authentication mechanisms. These include:
 
 1. BCeID
-1. BC Services Card
 1. IDIR
+1. BC Services Card
 
-Potential users of the TNO application who possess credentials in any of these systems may, with a little extra configuration, obtain access to a Keycloak managed solution. The TNO project has been assigned its own Keycloak Realm allowing for more control over the authentication strategies provided. This will allow us to leverage more out-of-the-box functionality and avoid time-consuming code customizations. 
+At this point, only options 1 and 2 are being considered. Option 3 may come into play if it provides an answer to one or more business requirements that are not met using options 1 and 2. Potential users of the TNO application who possess credentials under any of these systems may, with a little extra configuration, obtain access. The TNO project has been assigned its own Keycloak Realm allowing for more control over the authentication strategies provided. This will allow us to leverage more out-of-the-box functionality and avoid time-consuming code customizations. 
 
 #### Obtaining Credentials
 
