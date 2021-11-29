@@ -49,7 +49,7 @@ The existing TNO system allows the Product Owner to create credentials on the fl
 
 A simple analysis of the current user base gives some context for discussing how these users can be migrated to the new system and how their unique needs might be met using existing Keycloak standards.
 
-The table below lists the number of users associated with each email domain. The domains listed give a sense of the geographical and organizational scope of the user base and how many users of each organization have access to the system. There are currently 532 records in the user table:
+The table below lists the number of users associated with each email domain. The domains listed give a sense of the organizational scope of the user base and how many users of each organization have access to the system. There are currently 532 records in the user table:
 
 | Domain | User Count | Organization |
 |--------|------------|--------------|
@@ -85,7 +85,7 @@ The table below lists the number of users associated with each email domain. The
 |vca.ca| 1| Victoria College of Art |
 |fraserhealth.ca| 1| Fraser Health |
 
-Two things to note about these domains:
+Not listed above are the Product Owner, Aktiv Solutions employees, Quartech employess/contractors and duplicate users. Two things to note about these domains:
 
 * A user can only have a gov.bc.ca email address if they are a government employee or contractor.
-* Any user with a gov.bc.ca email address will have an associated idir account, although it may not be active.
+* Any user with a gov.bc.ca email address will have had an active idir account at the time they were enrolled.
