@@ -17,17 +17,17 @@ The table below contains a list of common acronyms used in connection with Keycl
 
 The requirements that the authentication system must meet are outlined in the contract as follows:
 
-1, Must allow for any type of email address
-1, Authentication cannot be an obstacle for users 
-1, Delete accounts and restore deleted accounts 
-1, Control session duration 
-1, Log users out of their accounts 
-1, Login as other user accounts 
-1, Unlimited accounts with same email 
-1, Change usernames and passwords 
-1, Configure when an account will be deleted by schedule 
-1, Manage all users 
-1, Editors control who reports can be sent to and from
+1. Must allow for any type of email address
+1. Authentication cannot be an obstacle for users 
+1. Delete accounts and restore deleted accounts 
+1. Control session duration 
+1. Log users out of their accounts 
+1. Login as other user accounts 
+1. Unlimited accounts with same email 
+1. Change usernames and passwords 
+1. Configure when an account will be deleted by schedule 
+1. Manage all users 
+1. Editors control who reports can be sent to and from
 
 ### Keycloak Authentication Strategy
 
