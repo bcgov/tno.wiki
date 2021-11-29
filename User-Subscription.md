@@ -19,39 +19,39 @@ A simple analysis of the current user base gives some context for discussing how
 
 The table below lists the number of users associated with each email domain. The domains listed give a sense of the geographical and organizational scope of the user base and how many users of each organization have access to the system. There are currently 532 records in the user table:
 
-| Domain | User Count |
-|--------|------------|
-|gov.bc.ca| 449|
-|leg.bc.ca| 14|
-|translink.ca| 11|
-|phsa.ca| 3|
-|bchousing.org| 2|
-|bcogc.ca| 2|
-|fnha.ca| 2|
-|bchydro.com| 1|
-|bclc.com| 1|
-|bctransit.com| 1|
-|opcc.bc.ca| 1|
-|ticorp.ca| 1|
-|sfu.ca| 1|
-|bcldb.com| 1|
-|mac.com| 1|
-|victoriachamber.ca| 1|
-|gov.ab.ca| 1|
-|aglg.ca| 1|
-|partnershipsbc.ca| 1|
-|trustee.bc.ca| 1|
-|rcybc.ca| 1|
-|bcombudsperson.ca| 1|
-|oipc.bc.ca| 1|
-|elections.bc.ca| 1|
-|infrastructurebc.com| 1|
-|bcuc.com| 1|
-|interiorhealth.ca| 1|
-|northernhealth.ca| 1|
-|viha.ca| 1|
-|vca.ca| 1|
-|fraserhealth.ca| 1|
+| Domain | User Count | Organization |
+|--------|------------|--------------|
+|gov.bc.ca| 449| Government of British Columbia |
+|leg.bc.ca| 14| BC Legislature |
+|translink.ca| 11| Translink |
+|phsa.ca| 3| Provincial Health Services Authority |
+|bchousing.org| 2| BC Housing |
+|bcogc.ca| 2| BC Oil and Gas Commission |
+|fnha.ca| 2| First Nations Health Authority |
+|bchydro.com| 1| BC Hydro |
+|bclc.com| 1| BC Lottery Commission |
+|bctransit.com| 1| BC Transit |
+|opcc.bc.ca| 1| Office of the Police Complaint Commissioner |
+|ticorp.ca| 1| Transportation Investment Corporation |
+|sfu.ca| 1| Simon Fraser University |
+|bcldb.com| 1| BC Liquor Distribution Branch |
+|mac.com| 1| ?? |
+|victoriachamber.ca| 1| Victoria Chamber of Commerce |
+|gov.ab.ca| 1| Government of Alberta |
+|aglg.ca| 1| Auditor General for Local Government |
+|partnershipsbc.ca| 1| Infrastructure BC |
+|trustee.bc.ca| 1| Public Guardian and Trustee of BC |
+|rcybc.ca| 1| Representative for Children and Youth |
+|bcombudsperson.ca| 1| Ombudsperson BC |
+|oipc.bc.ca| 1| BC Information and Privacy Commissioner |
+|elections.bc.ca| 1| Elections BC |
+|infrastructurebc.com| 1| Infrastructure BC |
+|bcuc.com| 1| BC Utilities Commission |
+|interiorhealth.ca| 1| Interior Health |
+|northernhealth.ca| 1| Northern Health |
+|viha.ca| 1| Vancouver Island Health Authority (now islandhealth.ca) |
+|vca.ca| 1| Victoria College of Art |
+|fraserhealth.ca| 1| Fraser Health |
 
 Two things to note about these domains:
 
