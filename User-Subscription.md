@@ -15,7 +15,7 @@ The table below contains a list of common acronyms used in connection with Keycl
 
 ## Authentication Requirements
 
-The requirements that the authentication system must meet are outlined in the contract. They are as follows:
+The requirements that the authentication system must meet are outlined in the contract as follows:
 
 * Must allow for any type of email address
 * Authentication cannot be an obstacle for users 
@@ -29,6 +29,15 @@ The requirements that the authentication system must meet are outlined in the co
 * Manage all users 
 * Editors control who reports can be sent to and from
 
+### Keycloak Authentication Strategy
+
+Our chosen platform (Open Shift) supports several authentication mechanisms. These include:
+
+* BCeID
+* BC Services Card
+* IDIR
+
+Potential users of the TNO application who possess credentials in any of these systems may, with a little extra configuration, obtain access to a Keycloak managed solution. The TNO project has been assigned its own Keycloak Realm allowing for more control over the authentication strategies provided. This will allow us to leverage more out-of-the-box functionality and avoid time consuming code customizations.
 
 ## The current system's user base
 
