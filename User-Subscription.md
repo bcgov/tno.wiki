@@ -54,7 +54,7 @@ The existing TNO system allows the Product Owner to create credentials on the fl
 
 #### Product Owner Concerns
 
-Should a third-party authentication mechanism, such as IDIR or BCeID, be employed by the TNO application, it is necessary that some power of oversight be relinquished by the TNO administrators. However, there are many benefits to employing a standardized government-wide authentication mechanism. The list below summarizes the main drawbacks of using IDIR as perceived by the product owner:
+Should a third-party authentication mechanism, such as IDIR or BCeID, be employed by the TNO application, it is necessary that some power of oversight be relinquished by the TNO administrators. However, there are many benefits to employing a standardized, government-wide, secure and highly flexible authentication mechanism. The list below summarizes the main drawbacks of using IDIR as perceived by the product owner:
 
 * Can't give clients a clear and immediate explanation why their account is not working
 * Don't have authority to resolve any and all client issues immediately without relying on anyone else to do anything 
@@ -68,7 +68,13 @@ These roles consist of a set of authorization claims that define what the user c
 
 ## Existing user roles
 
+The following roles are defined for the existing TNO authentication mechanism.
 
+| Name | Role |
+|------|------|
+| User | Normal clients - they can only access TNO through website |
+| Worker | Junior TNO editors - they can access TNO through the website and limited access through Kalel |
+| Admin | Senior TNO editors - they can access TNO through website and complete access through Kalel |
 
 ## The current system's user base
 
