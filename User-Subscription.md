@@ -41,7 +41,7 @@ Our chosen platform (Open Shift) supports several authentication mechanisms. The
 1. IDIR
 1. BC Services Card
 
-At this point, only options 1 and 2 are being considered for TNO authentication. Option 3 may come into play if it provides an answer to one or more business requirements that are not met using options 1 and 2. Potential users of the TNO application who possess credentials under any of these systems may, with a little extra configuration to define their authorization parameters, obtain access without the need to go through an enrollment process. 
+At this point, only options 1 and 2 are being considered for TNO authentication. Option 3 may come into play if it provides an answer to one or more business requirements that are not met using options 1 and 2. Potential users of the TNO application who possess credentials under any of these systems may, with a little extra configuration to define their authorization parameters, obtain access without the need to go through an enrollment process. A role can be assigned at the time of their initial login that will give them access to a default set of actions.
 
 #### Obtaining Credentials
 
