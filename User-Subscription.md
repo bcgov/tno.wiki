@@ -52,11 +52,23 @@ The existing TNO system allows the Product Owner to create credentials on the fl
 1. IDIR - Enrollment in IDIR cannot be accomplished online and only Government employees or contractors can obtain an IDIR account. The creation of an account can only be requested by authorized personnel and the administration of the account is outside the control of the user and the party that requested its creation. 
 1. BCeID users are responsible for administering their account (deleting it, changing passwords, updating contact information, etc.). IDIR accounts are managed by the Government through the 77000 support line, so account administration must be performed over the phone. The changes that a user is authorized to make to their IDIR account depend on their relationship with the Government and the nature of the change. Some change requests may require authorization by a recognized Government contact.
 
+#### Product Owner Concerns
+
+Should a third-party authentication mechanism, such as IDIR or BCeID, be employed by the TNO application, it is necessary that some power of oversight be relinquished by the TNO administrators. However, there are many benefits to employing a standardized government-wide authentication mechanism. The list below summarizes the main drawbacks of using IDIR as perceived by the product owner:
+
+* Can't give clients a clear and immediate explanation why their account is not working
+* Don't have authority to resolve any and all client issues immediately without relying on anyone else to do anything 
+* Relied upon rules or regs are withdrawn or tightened over time and we are unable to cut IDIR out once it is in
+
 #### Using credentials
 
 After the user logs in to the TNO system, the system's behaviour is under the control of the application itself. After the user is signed in, the application knows who they are, a process known as authentication. Once a user is logged in the application is responsible for authorizing the user to undertake various actions or access various parts of the site, a process known as authorization. In the simplest case, the application will automatically create a user account with the default authorization settings. During initial development they may be given unrestricted access to all functionality but as security requirements are established a set of user roles will be defined. 
 
 These roles consist of a set of authorization claims that define what the user can and cannot do. These roles are defined under the Keycloak realm and fall within the control of the application and therefore an administrator of the application can define which claims should be assigned to each role and which roles should be assigned to each user. The hierarchy of roles is also under the control of the application and can be customized to the product owners requirements. For example, the product owner could be defined as the super-user of the system, giving them the ability to assign the administrator role to certain users. Administrators would have powerful capabilities over the application's functionality but would not be able to create other administrators. The way in which these relationships are defined is totally open for discussion.
+
+## Existing user roles
+
+
 
 ## The current system's user base
 
