@@ -15,9 +15,9 @@ The table below contains a list of common acronyms used in connection with Keycl
 
 ## Authentication Requirements
 
-The requirements that the authentication system must meet are outlined in the table below. These requirements were defined in the context of the existing system and address the current needs of the product owner. A departure from these constraints, under the current system, would cause a loss of functionality and/or ease of use for the product owner and/or users.
+The Product Owner's requirements for the authentication system are outlined in the table below. These requirements were defined in the context of the existing system. A departure from these constraints, under the current system, would cause a loss of functionality and/or ease of use for the product owner and/or users.
 
-The design of the new system can take most of these requirements into account by redefining how the system operates. It appears that many of these strategies were developed to avoid the limitations of the existing system while avoiding making changes to the code. With the advent of a completely redesigned solution, these issues can be avoided.
+The design of the new system can take most of these requirements into account by redefining how the system operates. It appears that many of these strategies were developed to avoid the limitations of the existing system while avoiding making changes to the code. With the advent of a completely redesigned solution, these issues can be accommodated or avoided.
 
 1. Must allow for any type of email address
 1. Authentication cannot be an obstacle for users 
