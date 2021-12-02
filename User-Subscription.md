@@ -41,9 +41,14 @@ At this point, only options 1 and 2 are being considered for TNO authentication.
 
 #### Obtaining Credentials
 
-The existing TNO system allows the Product Owner to create credentials on the fly with very little friction in the signup process. The need to enroll in one of these systems in order to access TNO would introduce some friction into the signup process. Some issues are outlined below. 
+The existing TNO system allows the Product Owner to create credentials on the fly with very little friction in the signup process. The need to enroll in one of these systems in order to access TNO would introduce some friction into the process. Some issues are outlined below. 
 
-1. BCeID - This service provides two classes of users that are supported by Siteminder - Business and Basic. Business accounts maintain a one-to-many relationship between the business and its BCeID users. A user can obtain a BCeID account by contacting the profile manager for the business account. 
+1. BCeID - This service provides two classes of users that are supported by Siteminder - Business and Basic. Business accounts maintain a one-to-many relationship between the business and its BCeID users. A user can obtain a BCeID account by contacting the profile manager for the business account. Basic accounts only take a couple of minutes to create and can be used to access various services immediately. The signup form for Basic BCeID is located here:
+
+https://www.bceid.ca/register/basic/account_details.aspx?type=regular&eServiceType=basic
+
+1. IDIR - Enrollment in IDIR cannot be accomplished online and only Government employees or contractors can obtain an IDIR account. The creation of an account can only be requested by authorized personnel and the administration of the account is outside the control of the party that requested its creation. 
+1. BCeID users are responsible for administering their account (deleting it, changing passwords, updating contact information, etc.). IDIR accounts are managed by the Government through the 77000 support line, so account administration must be performed over the phone. The changes that a user is authorized to make to their IDIR account depend on their relationship with the Government and the nature of the change. Some change requests may require authorization by a recognized Government contact.
 
 ## The current system's user base
 
