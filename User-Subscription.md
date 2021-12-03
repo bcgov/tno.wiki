@@ -21,13 +21,13 @@ The design of the new system can take most of these requirements into account by
 
 | Requirement | Status|
 |-------------|-------------|
-| Must allow for any type of email address | This requirement is met by the proposed authentication solution |
+| Must allow for any type of email address | This requirement is met by the proposed authentication solution. |
 | Authentication cannot be an obstacle for users  | Because authentication will be performed using pre-existing accounts (BCeID or IDIR) the signup process will be more streamlined than it is currently. A user will be able to sign in to the new system by clicking on a "Register" button. This will create a TNO account with the default privileges, giving them access to restricted functionality without the need for administrative oversight. A relevant role (or roles) can be assigned by an administrator at a later time. However, due to the fact that the accounts themselves are external to TNO, their administration is not under the control of the TNO staff. This is not such an issue for BCeID accounts (as these are administered by the individual user) but support issues relating to IDIR accounts may cause some friction (see Product Owner Concerns).  |
 | Delete accounts and restore deleted accounts  | Accounts can be deactivated (but not deleted) and reactivated at the application level. |
-| Control session duration  | |
-| Log users out of their accounts  | |
-| Login as other user accounts  | |
-| Unlimited accounts with same email  | |
+| Control session duration  | This should be possible but may require an exemption. |
+| Log users out of their accounts  | This requirement is met by the proposed authentication solution. |
+| Login as other user accounts  | This is provided by "impersonation". Impersonation allows one TNO user to masquerade as another user, an event that will be recorded in an audit log to track any malicious activity.  |
+| Unlimited accounts with same email  | Of the 532 user accounts in the existing system, 84 of them use the Product Owner's email address. These accounts are created by the Product Owner when an auto report or analysis is defined. As the contents of these reports are affected by the user's preferences, this approach allows the content of the report to be selected independently of any pre-existing user account. This is the sole reason for this requirement. The reporting and analysis components of the new system can be coded in a way that avoids the need for customized accounts. |
 | Change usernames and passwords  | |
 | Configure when an account will be deleted by schedule  | |
 | Manage all users  | |
