@@ -27,7 +27,7 @@ The design of the new system can take most of these requirements into account by
 | Control session duration  | This should be possible but may require an exemption. |
 | Log users out of their accounts  | This requirement is met by the proposed authentication solution. |
 | Login as other user accounts  | This is provided by "impersonation". Impersonation allows one TNO user to masquerade as another user, an event that will be recorded in an audit log to track any malicious activity.  |
-| Unlimited accounts with same email  | Of the 532 user accounts in the existing system, 84 of them use the Product Owner's email address. These accounts are created by the Product Owner when an auto report or analysis is defined. As the contents of these reports are affected by the user's preferences, this approach allows the content of the report to be selected independently of any pre-existing user account. This is the sole reason for this requirement. The reporting and analysis components of the new system can be coded in a way that avoids the need for customized accounts. |
+| Unlimited accounts with same email  | Of the 532 user accounts in the existing system, 84 of them use the Product Owner's email address. These accounts are created by the Product Owner when a stand-alone auto report or analysis is defined. As the contents of these reports are affected by the user's preferences, the use of an existing account may skew the results. This is the sole reason for this requirement. The reporting and analysis components of the new system can be coded to avoid this limitation. |
 | Change usernames and passwords  | |
 | Configure when an account will be deleted by schedule  | |
 | Manage all users  | |
