@@ -17,7 +17,7 @@ The table below contains a list of common acronyms used in connection with Keycl
 
 The Product Owner's requirements for the authentication system are outlined in the table below. These requirements were defined in the context of the existing TNO application. A departure from these constraints, under the current application, would cause a loss of functionality and/or ease of use for the product owner and/or users.
 
-The design of the new TNO application can take most of these requirements into account by redefining how the system operates. It appears that many of these strategies were developed to work around the limitations of the existing application. With the advent of a completely redesigned solution, these issues can be accommodated or avoided. The following points relate to the use of either BCeID or IDIR based authentication (see Keycloak Authentication Strategy).
+The design of the new TNO application can take most of these requirements into account by redefining how the system operates. It appears that many of these strategies were developed to work around the limitations of the existing application. With the advent of a completely redesigned solution, these issues can be accommodated or avoided. The following points relate to the use of either BCeID or IDIR based authentication (see _Keycloak Authentication Strategy_).
 
 | Requirement | Status|
 |-------------|-------------|
