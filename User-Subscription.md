@@ -17,12 +17,12 @@ The table below contains a list of common acronyms used in connection with Keycl
 
 The Product Owner's requirements for the authentication system are outlined in the table below. These requirements were defined in the context of the existing system. A departure from these constraints, under the current system, would cause a loss of functionality and/or ease of use for the product owner and/or users.
 
-The design of the new system can take most of these requirements into account by redefining how the system operates. It appears that many of these strategies were developed to avoid the limitations of the existing system while avoiding making changes to the code. With the advent of a completely redesigned solution, these issues can be accommodated or avoided.
+The design of the new system can take most of these requirements into account by redefining how the system operates. It appears that many of these strategies were developed to work around the limitations of the existing system. With the advent of a completely redesigned solution, these issues can be accommodated or avoided. The following points relate to the use of either BCeID or IDIR based authentication (see Keycloak Authentication Strategy).
 
-| Requirement | Description |
+| Requirement | Status|
 |-------------|-------------|
-| Must allow for any type of email address | |
-| Authentication cannot be an obstacle for users  | |
+| Must allow for any type of email address | This requirement is met by the proposed authentication solution |
+| Authentication cannot be an obstacle for users  | Because authentication will be performed using pre-existing accounts (BCeID or IDIR) the signup process will be more streamlined than it is currently. A user will be able to sign in to the new system by clicking on a "Register" button. This will create a TNO account to which a relevant role can be assigned by an administrator. Due to the fact that the accounts themselves are external to TNO, their administration is not under the control of the Product Owner. This is not such an issue for BCeID accounts (as these are administered by the individual user) but support issues relating to IDIR accounts may cause some friction (see Product Owner Concerns).  |
 | Delete accounts and restore deleted accounts  | |
 | Control session duration  | |
 | Log users out of their accounts  | |
