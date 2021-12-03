@@ -1,6 +1,6 @@
 # The User Subscription Process
 
-This section describes the user authentication strategy employed by the existing TNO system and the authentication requirements for the TNO rewrite. It also covers the authentication technologies available in Keycloak and how these could meet the contractual requirements.
+This section describes the user authentication strategy employed by the existing TNO application and the authentication requirements for the TNO rewrite. It also covers the authentication technologies available in Keycloak and how these could meet the contractual requirements.
 
 ## Acronyms
 
@@ -15,25 +15,23 @@ The table below contains a list of common acronyms used in connection with Keycl
 
 ## Authentication Requirements
 
-The Product Owner's requirements for the authentication system are outlined in the table below. These requirements were defined in the context of the existing system. A departure from these constraints, under the current system, would cause a loss of functionality and/or ease of use for the product owner and/or users.
+The Product Owner's requirements for the authentication system are outlined in the table below. These requirements were defined in the context of the existing TNO application. A departure from these constraints, under the current application, would cause a loss of functionality and/or ease of use for the product owner and/or users.
 
-The design of the new system can take most of these requirements into account by redefining how the system operates. It appears that many of these strategies were developed to work around the limitations of the existing system. With the advent of a completely redesigned solution, these issues can be accommodated or avoided. The following points relate to the use of either BCeID or IDIR based authentication (see Keycloak Authentication Strategy).
+The design of the new TNO application can take most of these requirements into account by redefining how the system operates. It appears that many of these strategies were developed to work around the limitations of the existing application. With the advent of a completely redesigned solution, these issues can be accommodated or avoided. The following points relate to the use of either BCeID or IDIR based authentication (see Keycloak Authentication Strategy).
 
 | Requirement | Status|
 |-------------|-------------|
 | Must allow for any type of email address | This requirement is met by the proposed authentication solution. |
-| Authentication cannot be an obstacle for users  | Because authentication will be performed using pre-existing accounts (BCeID or IDIR) the signup process will be more streamlined than it is currently. A user will be able to sign in to the new system by clicking on a "Register" button. This will create a TNO account with the default privileges, giving them access to restricted functionality without the need for administrative oversight. A relevant role (or roles) can be assigned by an administrator at a later time. However, due to the fact that the accounts themselves are external to TNO, their administration is not under the control of the TNO staff. This is not such an issue for BCeID accounts (as these are administered by the individual user) but support issues relating to IDIR accounts may cause some friction (see Product Owner Concerns).  |
+| Authentication cannot be an obstacle for users  | Because authentication will be performed using pre-existing accounts (BCeID or IDIR) the signup process will be more streamlined than it is currently. A user will be able to sign in to the new application by clicking on a "Register" button. This will create a TNO account with the default privileges, giving them access to restricted functionality without the need for administrative oversight. A relevant role (or roles) can be assigned by an administrator at a later time. However, due to the fact that the accounts themselves are external to TNO, their administration is not under the control of the TNO staff. This is not such an issue for BCeID accounts (as these are administered by the individual user) but support issues relating to IDIR accounts may cause some friction (see Product Owner Concerns).  |
 | Delete accounts and restore deleted accounts  | Accounts can be deactivated (but not deleted) and reactivated at the application level. |
 | Control session duration  | This should be possible but may require an exemption. |
 | Log users out of their accounts  | This requirement is met by the proposed authentication solution. |
 | Login as other user accounts  | This is provided by "impersonation". Impersonation allows one TNO user to masquerade as another user, an event that will be recorded in an audit log to track any malicious activity.  |
-| Unlimited accounts with same email  | Of the 532 user accounts in the existing system, 84 of them use the Product Owner's email address. These accounts are created by the Product Owner when a stand-alone auto report or analysis is defined. As the contents of these reports are affected by the user's preferences, the use of an existing account may skew the results. This is the sole reason for this requirement. The reporting and analysis components of the new system can be coded to avoid this limitation. |
-| Change usernames and passwords  | |
-| Configure when an account will be deleted by schedule  | |
-| Manage all users  | |
-| Editors control who reports can be sent to and from | |
-
-
+| Unlimited accounts with same email  | Of the 532 user accounts in the existing application, 84 of them use the Product Owner's email address. These accounts are created by the Product Owner when a stand-alone auto report or analysis is defined. As the contents of these reports are affected by the user's preferences, the use of an existing account may skew the results. This is the sole reason for this requirement. The reporting and analysis components of the new application can be coded to avoid this limitation. |
+| Change usernames and passwords | Individual users are responsible for managing their BCeID and IDIR passwords. This is also the case in the existing TNO application using a password change page and a "Forgot your password" link. These capabilities usually suffice for the user-directed profile management of online systems. Information on the need for this requirement has been requested.  |
+| Configure when an account will be deleted by schedule  | Once a BCeID or IDIR account has been added to the new TNO application it could be programmatically deactivated based on a schedule. |
+| Manage all users  | The TNO application would be unable to manage BCeID and IDIR profiles, but could have complete control over the access of those profiles to the application.  |
+| Editors control who reports can be sent to and from | This requirement does not appear to relate to user profile management and can be built into the application. |
 
 ### Keycloak Authentication Strategy
 
@@ -47,7 +45,7 @@ At this point, only options 1 and 2 are being considered for TNO authentication.
 
 #### Obtaining Credentials
 
-The existing TNO system allows the Product Owner to create credentials on the fly with very little friction in the signup process. The need to enroll in one of these systems in order to access TNO would introduce some friction into the process. Some issues are outlined below. 
+The existing TNO application allows the Product Owner to create credentials on the fly with very little friction in the signup process. The need to enroll in one of these systems in order to access TNO would introduce some friction into the process. Some issues are outlined below. 
 
 1. BCeID - This service provides two classes of users that are supported by Siteminder - Business and Basic. Business accounts maintain a one-to-many relationship between the business and its BCeID users. A user can obtain a BCeID account by contacting the profile manager for the business account. Basic accounts only take a couple of minutes to create and can be used to access various services immediately. The signup form for Basic BCeID is located here: https://www.bceid.ca/register/basic/account_details.aspx?type=regular&eServiceType=basic
 
@@ -64,9 +62,9 @@ Should a third-party authentication mechanism, such as IDIR or BCeID, be employe
 
 #### Using credentials
 
-After the user logs in to the TNO system, the system's behaviour is under the control of the application itself. After the user is signed in, the application knows who they are, a process known as authentication. Once a user is logged in the application is responsible for authorizing the user to undertake various actions or access various parts of the site, a process known as authorization. In the simplest case, the application will automatically create a user account with the default authorization settings. During initial development they may be given unrestricted access to all functionality but as security requirements are established a set of user roles will be defined. 
+After the user logs in to the TNO application, their behaviour is under the control of the application itself. After the user is signed in, the application knows who they are, a process known as _authentication_. Once a user is logged in the application is responsible for authorizing the user to undertake various actions or access various parts of the site, a process known as _authorization_. In the simplest case, the application will automatically create a user account with the default authorization settings. During initial development they may be given unrestricted access to all functionality but as security requirements are established a set of user roles will be defined. 
 
-These roles consist of a set of authorization claims that define what the user can and cannot do. These roles are defined under the Keycloak realm and fall within the control of the application and therefore an administrator of the application can define which claims should be assigned to each role and which roles should be assigned to each user. The hierarchy of roles is also under the control of the application and can be customized to the product owners requirements. For example, the product owner could be defined as the super-user of the system, giving them the ability to assign the administrator role to certain users. Administrators would have powerful capabilities over the application's functionality but would not be able to create other administrators. The way in which these relationships are defined is totally open for discussion.
+These roles consist of a set of authorization claims that define what the user can and cannot do. These roles are defined under the Keycloak realm and fall within the control of the application and therefore an administrator of the application can define which claims should be assigned to each role and which roles should be assigned to each user. The hierarchy of roles is also under the control of the application and can be customized to the product owners requirements. For example, the product owner could be defined as the super-user of the application, giving them the ability to assign the administrator role to certain users. Administrators would have powerful capabilities over the application's functionality but would not be able to create other administrators. The way in which these relationships are defined is totally open for discussion.
 
 ## Existing user roles
 
@@ -78,11 +76,11 @@ The following roles are defined for the existing TNO authentication mechanism.
 | Worker | Junior TNO editors - they can access TNO through the website and limited access through Kalel |
 | Admin | Senior TNO editors - they can access TNO through website and complete access through Kalel |
 
-## The current system's user base
+## The current application's user base
 
-A simple analysis of the current user base gives some context for discussing how these users can be migrated to the new system and how their unique needs might be met using existing Keycloak standards.
+A simple analysis of the current user base gives some context for discussing how these users can be migrated to the new application and how their unique needs might be met using existing Keycloak standards.
 
-The table below lists the number of users associated with each email domain. The domains listed give a sense of the organizational scope of the user base and how many users of each organization have access to the system. There are currently 532 records in the user table:
+The table below lists the number of users associated with each email domain. The domains listed give a sense of the organizational scope of the user base and how many users of each organization have access to the application. There are currently 532 records in the user table:
 
 | Domain | User Count | Organization |
 |--------|------------|--------------|
