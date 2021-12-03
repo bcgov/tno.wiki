@@ -45,7 +45,7 @@ At this point, only options 1 and 2 are being considered for TNO authentication.
 
 #### Obtaining Credentials
 
-The existing TNO application allows the Product Owner to create credentials on the fly with very little friction in the signup process. The need to enroll in one of these systems in order to access TNO would introduce some friction into the process, but many potential users may already possess a BCeID or IDIR profile, in which case signing up for the application could be as simple as clicking on a "Register" button. Some credential-related issues are outlined below. 
+The existing TNO application allows the Product Owner to create credentials on the fly with very little friction in the signup process. The need to enroll in one of these systems in order to access TNO would introduce some friction into the process, but many potential users may already possess a BCeID or IDIR profile. In this case signing up for the application could be as simple as clicking on a "Register" button. Some credential-related issues are outlined below. 
 
 1. BCeID - This service provides two classes of users that are supported by Siteminder - Business and Basic. Business accounts maintain a one-to-many relationship between the business and its BCeID users. A user can obtain a BCeID account by contacting the profile manager for the business account. Basic accounts only take a couple of minutes to create and can be used to access various services immediately. The signup form for Basic BCeID is located here: https://www.bceid.ca/register/basic/account_details.aspx?type=regular&eServiceType=basic
 
