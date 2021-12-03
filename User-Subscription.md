@@ -19,17 +19,19 @@ The Product Owner's requirements for the authentication system are outlined in t
 
 The design of the new system can take most of these requirements into account by redefining how the system operates. It appears that many of these strategies were developed to avoid the limitations of the existing system while avoiding making changes to the code. With the advent of a completely redesigned solution, these issues can be accommodated or avoided.
 
-1. Must allow for any type of email address
-1. Authentication cannot be an obstacle for users 
-1. Delete accounts and restore deleted accounts 
-1. Control session duration 
-1. Log users out of their accounts 
-1. Login as other user accounts 
-1. Unlimited accounts with same email 
-1. Change usernames and passwords 
-1. Configure when an account will be deleted by schedule 
-1. Manage all users 
-1. Editors control who reports can be sent to and from
+| Requirement | Description |
+|-------------|-------------|
+| Must allow for any type of email address | |
+| Authentication cannot be an obstacle for users  | |
+| Delete accounts and restore deleted accounts  | |
+| Control session duration  | |
+| Log users out of their accounts  | |
+| Login as other user accounts  | |
+| Unlimited accounts with same email  | |
+| Change usernames and passwords  | |
+| Configure when an account will be deleted by schedule  | |
+| Manage all users  | |
+| Editors control who reports can be sent to and from | |
 
 
 
