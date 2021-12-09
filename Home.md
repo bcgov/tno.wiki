@@ -39,8 +39,7 @@ Today's News Online (TNO) is a news aggregation system that takes in news source
 | [API: Editor](API-Editor)                                                   | Java - RESTful API to support the editor application                                        |
 | [App: Subscriber](App-Subscriber)                                           | React - Web application to support subscribers viewing and searching content                |
 | [API: Subscriber](API-Subscriber)                                           | Java - RESTful API to support the subscriber application                                    |
-| [User Subscription](User-Subscription)                                      | How to sign-up users and manage user authentication
-|
+| [User Subscription](User-Subscription)                                      | How to sign-up users and manage user authentication                                         |
 
 ## Primary Features
 
@@ -52,7 +51,7 @@ The intent of this project is to modernize the TNO platform, redesigning, -re-ar
 
 ### Ingest
 
-Listen, receive, and Import content. Organize and identify each type of media content. Manage connections and sources. Copy content to data store. Constantly checking for new or updated content. 
+Listen, receive, and Import content. Organize and identify each type of media content. Manage connections and sources. Copy content to data store. Constantly checking for new or updated content.
 
 ### Store
 
@@ -84,7 +83,7 @@ Scheduled notifications containing aggregated categorized content. Real time act
 
 ### Universal TNO Products
 
-Support existing TNO products including, Front Pages, Top Stories, TNO Morning Report and TNO Overview. All manually sent by TNO editors. 
+Support existing TNO products including, Front Pages, Top Stories, TNO Morning Report and TNO Overview. All manually sent by TNO editors.
 
 ### Archive/Clean
 
