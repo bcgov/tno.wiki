@@ -16,10 +16,23 @@ In addition to the relational database, there is also a non-relational database 
 | Alert            | Automated alert configuration                                 |
 | DataSource       | Configuration details for ingesting 3rd party content         |
 | Filter           | Configurable options to search for content                    |
-| Tag              | Provide a way to identify content so that it can be organized |
 | Preference       | User preference configuration options                         |
 | Component        | Web page component configuration                              |
 | ContentReference | Reference to ingested content to map to the Kafka Topic       |
+| Content          | Content created or edited within TNO                          |
+| TonePool         | Manage different types of tone pools                          |
+| Category         | Categorize content to be part of different reports            |
+| Tag              | Provide a way to identify content so that it can be organized |
+| Action           | Perform an action or rule on content                          |
+| MediaType        | Identify different types of media                             |
+| ContentType      | Identify different types of content                           |
+| FileReference    | Reference information for files associated with content       |
+| ContentLink      | Identify related content                                      |
+| ContentTone      | Many-to-many relationship between content and tone pools      |
+| ContentAction    | Many-to-many relationship between content and actions         |
+| ContentTag       | Many-to-many relationship between content and tags            |
+| ContentCategory  | Many-to-many relationship between content and categories      |
+| TimeTracking     | Capture time spent on content by resource                     |
 
 ## Audit Columns
 
@@ -44,17 +57,17 @@ Manage the various data sources being imported into TNO.
 | ----------- | ------------- | ------------ | --------------------------------------------------------- |
 | id          | int           | PK, Sequence |                                                           |
 | name        | varchar(50)   | \*, Unique   |                                                           |
-| abbr        | varchar(10)   | \*, Unique   |                                                           |
+| code        | varchar(10)   | \*, Unique   |                                                           |
 | description | varchar(2000) |              |                                                           |
 | isEnabled   | boolean       | \*           |                                                           |
-| typeId      | int           | \*, FK       |                                                           |
+| mediaTypeId | int           | \*, FK       |                                                           |
 | licenseId   | int           | \*, FK       |                                                           |
 | scheduleId  | int           | \*, FK       |                                                           |
 | topic       | varchar(50)   | \*           | The Kafka Topic this data source will be push to.         |
 | connection  | json          | \*           | Connection information.                                   |
 | lastRanOn   | timestamp     |              | Date and time when the process was last run successfully. |
 
-## Data Source Types
+## Media Types
 
 Identify the type of data source [RSS, ATOM, Newspaper, Radio News, Talk Radio, Regional, AV Archive, CC News, TV News, Today's Edition, Transcript, CP News, Scrum, Webcast]
 
@@ -64,6 +77,7 @@ Identify the type of data source [RSS, ATOM, Newspaper, Radio News, Talk Radio, 
 | name        | varchar(50)   | \*, Unique   |             |
 | description | varchar(2000) |              |             |
 | isEnabled   | boolean       | \*           |             |
+| sortOrder   | int           | \*           |             |
 
 ## Licenses
 
@@ -76,6 +90,7 @@ Manage the different types of licenses.
 | description | varchar(2000) |              |                                                                    |
 | isEnabled   | boolean       | \*           |                                                                    |
 | ttl         | int           | \*           | Number of days before content is purged. "`0`" represents forever. |
+| sortOrder   | int           | \*           |                                                                    |
 
 ## Schedules
 
@@ -106,6 +121,7 @@ Each reference will maintain the current status of its content and its location 
 | source      | varchar(50)  | PK       | The data source abbreviation code.                                                                              |
 | uid         | varchar(100) | PK       | The unique key to identify the content from the source.                                                         |
 | topic       | varchar(50)  | \*       | The topic the content was pushed.                                                                               |
-| offset      | int          | \*       | The location within the Kafka Topic.                                                                            |
+| partition   | int          | \*       | The partition within the Kafka Topic.                                                                           |
+| offset      | int          | \*       | The offset within the Kafka Topic.                                                                              |
 | status      | int          | \*       | The status of the content within TNO processing [InProgress(0), Success(1), Transcribed(2), NLP(3), Failed(-1)] |
 | publishedOn | timestamp    |          | When the content was published by the source.                                                                   |
