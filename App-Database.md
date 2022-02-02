@@ -4,7 +4,7 @@ This database provides tables to structure and manage editor, subscriber, and ad
 
 In addition to the relational database, there is also a non-relational database used for indexing and searching content, and a non-relational queue used for storing the body of content.
 
-> The database has not yet been designed but the following tables represent some early concepts.
+![Data Sources](assets/erd-data-sources.png)
 
 | Table            | Description                                                   |
 | ---------------- | ------------------------------------------------------------- |
@@ -50,8 +50,6 @@ All tables will have the following common auditing columns.
 ## Data Source
 
 Manage the various data sources being imported into TNO.
-
-![Data Sources](assets/erd-data-sources.png)
 
 | Column      | Type          | Required     | Description                                               |
 | ----------- | ------------- | ------------ | --------------------------------------------------------- |
