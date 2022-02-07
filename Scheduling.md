@@ -1,11 +1,12 @@
 # Jorel event summary
-The following table outlines all Jorel events and their scheduling requirements. All schedules limit execution to certain days of the week using the `frequency` column of the `events` table. This has the format `mtwtfss`. Days can be skipped by substituting a dash for the single character day abbreviation.
+
+The following table outlines all Jorel events and their scheduling requirements. Each Jorel instances run every 30 seconds and checks the `events` table to further refine the schedule. All schedules limit execution to certain days of the week using the `frequency` column of the `events` table. This has the format `mtwtfss`. Days can be skipped by substituting a dash for the single character day abbreviation.
 
 Events are selected for processing based on the value of the lastFtpRun column of the Events table using the following statement where `process` is the name of the Jorel instance that performs the task. The name of that field is a misnomer based on legacy functionality:
 
 `from EventsDao e where e.process=:process and e.lastFtpRun <> :runDate`
 
-This restricts the execution of a particular event to those that have not run on the current date. Some events require that this approach be fudged to provide the desired behaviour.
+This restricts the execution of a particular event to those that have not run on the current date. All events with a schedule other than `once per day` must fudge this approach to provide the desired behaviour. This is usually done by setting the value of `lastFtpRun` to something other than a date.
 
 | Event Type | Description | Schedule |
 | ---------- | -------- | --------- |
@@ -24,11 +25,12 @@ This restricts the execution of a particular event to those that have not run on
 | PLSQL | Executes an Oracle PLSQL statement | Once per day |
 | RSS | Imports news items from an RSS feed | Every 30 seconds |
 | Shellcommand | Execute a shell command on a target server (kill capture only) | Once per day |
-| Sync | Synchronize the full-text index with the latest news items| After news item(s) added |
+| Sync | Synchronize the full-text index with the latest news items| Every 30 seconds |
 | Syndication | Imports news items from the Canadian Press news feed | Every 30 seconds |
 
+## Event-type based scheduling
 
-
+Some events require schedules with large numbers of entries. The TNO developers decided to separate these events from the events table and create a child table to contain the individual instances of the event. This approach is followed by the `clip` and `alert` events.
 
 
 
