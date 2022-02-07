@@ -18,13 +18,13 @@ This restricts the execution of a particular event to those that have not run on
 | Expire | Expires old news items as per licensing terms | Once per day |
 | Expire3GP | Deletes old mpg and 3gp files from storage as per licensing terms | Once per day |
 | HTML| Generates custom HTML and stores it in the database | Once per day |
-| LDAP | Extracts and stores all email addresses from the Government Active Directory repo | Once per week |
+| LDAP | Extracts and stores all email addresses from AD repo | Once per week |
 | Monitor | Imports new newspaper content from files provided by a publisher | Every 30 seconds |
 | Pagewatcher| Monitors web pages of interest for changes | Once per day |
 | PLSQL | Executes an Oracle PLSQL statement | Once per day |
 | RSS | Imports news items from an RSS feed | Every 30 seconds |
 | Shellcommand | Execute a shell command on a target server (kill capture only) | Once per day |
-| Sync | Synchronize the full-text index with the latest news items| After news content is added |
+| Sync | Synchronize the full-text index with the latest news items| After news item(s) added |
 | Syndication | Imports news items from the Canadian Press news feed | Every 30 seconds |
 
 
