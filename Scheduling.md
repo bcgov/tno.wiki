@@ -1,5 +1,5 @@
 # Jorel event summary
-The following table outlines all Jorel events and their scheduling requirements. All schedules limit execution to certain days of the week using 
+The following table outlines all Jorel events and their scheduling requirements. All schedules limit execution to certain days of the week using the `frequency` column of the `events` table. This has the format `mtwtfss`. Days can be skipped by substituting a dash for the single character day abbreviation.
 
 | Event Type | Description | Schedule |
 | ---------- | -------- | --------- |
