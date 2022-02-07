@@ -4,7 +4,7 @@ This database provides tables to structure and manage editor, subscriber, and ad
 
 In addition to the relational database, there is also a non-relational database used for indexing and searching content, and a non-relational queue used for storing the body of content.
 
-![Data Sources](assets/erd-data-sources.png)
+![Data Model (ERD)](assets/erd.png)
 
 | Table            | Description                                                   |
 | ---------------- | ------------------------------------------------------------- |
