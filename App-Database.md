@@ -60,7 +60,6 @@ Manage the various data sources being imported into TNO.
 | isEnabled   | boolean       | \*           |                                                           |
 | mediaTypeId | int           | \*, FK       |                                                           |
 | licenseId   | int           | \*, FK       |                                                           |
-| scheduleId  | int           | \*, FK       |                                                           |
 | topic       | varchar(50)   | \*           | The Kafka Topic this data source will be push to.         |
 | connection  | json          | \*           | Connection information.                                   |
 | lastRanOn   | timestamp     |              | Date and time when the process was last run successfully. |
@@ -103,7 +102,10 @@ Each time the processes runs it will connect to the configuration to determine w
 | description       | varchar(2000) |              |                                                                                                                                                                         |
 | isEnabled         | boolean       | \*           |                                                                                                                                                                         |
 | delayMilliseconds | int           | \*           | Number of milliseconds before the process attempts to run again.                                                                                                        |
-| runAt             | timestamp     |              | The time of day to begin running. "`null`" is used when the schedule is continuous                                                                                      |
+| scheduleType      | timestamp     | \*           | Whether the schedule is `repeating` or `managed`.                                                                                                                       |
+| startAt           | time          |              | The time of day to start.                                                                                                                                               |
+| stopAt            | time          |              | The time of day to stop.                                                                                                                                                |
+| runOn             | timestamp     |              | The time of day to begin running. "`null`" is used when the schedule is continuous                                                                                      |
 | repeat            | int           | \*           | Number of times to run before waiting for next `RunAt`. "`0`" is used for continuous running.                                                                           |
 | runOnWeekDays     | int           | \*           | Which weekdays to run on. [0=N/A, 1=Sunday, 2=Monday, 4=Tuesday, 8=Wednesday, 16=Thursday, 32=Friday, 64=Saturday]                                                      |
 | runOnMonth        | int           | \*           | Which month to run on. [0=N/A, 1=January, 2=February, 4=March, 8=April, 16=May, 32=June, 64=July, 128=August, 256=September, 512=October, 1024=November, 2048=December] |
