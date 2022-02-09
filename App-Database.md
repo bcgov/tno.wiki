@@ -51,18 +51,19 @@ All tables will have the following common auditing columns.
 
 Manage the various data sources being imported into TNO.
 
-| Column      | Type          | Required     | Description                                               |
-| ----------- | ------------- | ------------ | --------------------------------------------------------- |
-| id          | int           | PK, Sequence |                                                           |
-| name        | varchar(50)   | \*, Unique   |                                                           |
-| code        | varchar(10)   | \*, Unique   |                                                           |
-| description | varchar(2000) |              |                                                           |
-| isEnabled   | boolean       | \*           |                                                           |
-| mediaTypeId | int           | \*, FK       |                                                           |
-| licenseId   | int           | \*, FK       |                                                           |
-| topic       | varchar(50)   | \*           | The Kafka Topic this data source will be push to.         |
-| connection  | json          | \*           | Connection information.                                   |
-| lastRanOn   | timestamp     |              | Date and time when the process was last run successfully. |
+| Column      | Type          | Required     | Description                                                           |
+| ----------- | ------------- | ------------ | --------------------------------------------------------------------- |
+| id          | int           | PK, Sequence |                                                                       |
+| name        | varchar(50)   | \*, Unique   |                                                                       |
+| code        | varchar(10)   | \*, Unique   | Abbreviation to identify data source. Used as soft link from content. |
+| description | varchar(2000) |              |                                                                       |
+| isEnabled   | boolean       | \*           |                                                                       |
+| mediaTypeId | int           | \*, FK       | Foreign key to media type.                                            |
+| licenseId   | int           | \*, FK       | Foreign key to license.                                               |
+| topic       | varchar(50)   | \*           | The Kafka Topic this data source will be push to.                     |
+| connection  | json          | \*           | Connection information.                                               |
+| lastRanOn   | timestamp     |              | Date and time when the process was last run successfully.             |
+| parentId    | int           | FK           | Foreign key to parent data source. Used for audio/video capture/clip. |
 
 ## Media Types
 
