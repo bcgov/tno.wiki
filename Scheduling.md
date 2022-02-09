@@ -2,7 +2,7 @@
 
 The following table outlines all Jorel events and their scheduling requirements. Each Jorel instance runs every 30 seconds and checks the `events` table to further refine the schedule. All schedules limit execution to certain days of the week using the `frequency` column of the `events` table. This has the format `mtwtfss`. Days can be skipped by substituting a dash for the single-character day abbreviation.
 
-Events are selected for processing based on the value of the lastFtpRun column of the Events table using the following statement where `process` is the name of the Jorel instance that performs the task. The name of that field is a misnomer based on legacy functionality:
+Events are selected for processing based on the value of the lastFtpRun column of the Events table using the following statement, where `process` is the name of the Jorel instance that performs the task. The name of that field is a misnomer based on legacy functionality:
 
 `from EventsDao e where e.process=:process and e.lastFtpRun <> :runDate`
 
