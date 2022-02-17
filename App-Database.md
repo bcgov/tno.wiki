@@ -46,6 +46,7 @@ All tables will have the following common auditing columns.
 | updatedById | uuid        | \*       | Loose foreign key reference to User, or blank guid for non-User. |
 | updatedBy   | varchar(50) | \*       | Username to identify the source.                                 |
 | updatedOn   | timestamp   | \*       | Date and time when updated. Trigger to update.                   |
+| version     | bigint      | \*       | Auto-incremented and used for optimistic concurrency.            |
 
 ## Data Source
 
