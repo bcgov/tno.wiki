@@ -28,11 +28,17 @@ Each component is designed with the [SOLID](https://en.wikipedia.org/wiki/SOLID)
 - Improve integration of third-party social media content into overall product including mainstream sources
 - Configure automated testing, including security testing, continuous integration / continuous development pipelines
 
-## Diagram
+## High Level Overview
 
-The following diagram provides a high-level overview of the integrated components, services, infrastructure and workflow that is required to support the TNO solution.
+The following diagrams provide a high-level overview of the full solution.
 
-![Architecture](assets/architecture.png)
+![Architecture](assets/architecture.svg)
+
+## Flowchart
+
+This flowchart provides a high-level overview of the integrated components, services, infrastructure and workflow that is required to support the TNO solution.
+
+![Flowchart](assets/architecture.png)
 
 | Component            | Description                                                                                                                                    |
 | -------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------- |
