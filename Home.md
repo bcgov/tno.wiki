@@ -34,13 +34,12 @@ Today's News Online (TNO) is a news aggregation system that takes in news source
 | [Infrastructure](Infrastructure)                                            | Infrastructure and environments to support solution                                         |
 | [Queue](Queue)                                                              | Kafka - Publisher/Subscriber services                                                       |
 | [Search](Search)                                                            | Elasticsearch - Indexing and searching content                                              |
-| [Database](App-Database)                                                    | PostgreSQL - Application data location                                                      |
+| [Database](Database)                                                        | PostgreSQL - Application data location                                                      |
+| [API](API)                                                                  | Java - RESTful API to support the applications                                              |
 | [App: Editor](App-Editor)                                                   | React - Web application to support editors managing the app and content                     |
-| [API: Editor](API-Editor)                                                   | Java - RESTful API to support the editor application                                        |
 | [App: Subscriber](App-Subscriber)                                           | React - Web application to support subscribers viewing and searching content                |
-| [API: Subscriber](API-Subscriber)                                           | Java - RESTful API to support the subscriber application                                    |
 | [User Subscription](User-Subscription)                                      | How to sign-up users and manage user authentication                                         |
-| [Scheduling](Scheduling)                                                    | Jorel scheduling review and new system design pointers                                         
+| [Scheduling](Scheduling)                                                    | Jorel scheduling review and new system design pointers                                      |
 
 ## Primary Features
 
