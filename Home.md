@@ -33,13 +33,15 @@ Today's News Online (TNO) is a news aggregation system that takes in news source
 | [Security](Security)                                                        | Authentication, membership, roles, and network                                              |
 | [Infrastructure](Infrastructure)                                            | Infrastructure and environments to support solution                                         |
 | [Queue](Queue)                                                              | Kafka - Publisher/Subscriber services                                                       |
+| [User Subscription](User-Subscription)                                      | User subscription, review and approval process                                              |
 | [Search](Search)                                                            | Elasticsearch - Indexing and searching content                                              |
 | [Database](Database)                                                        | PostgreSQL - Application data location                                                      |
-| [API](API)                                                                  | Java - RESTful API to support the applications                                              |
+| [Ingest Services](Ingest-Services)                                          | .NET - Console service applications that ingest and transform content from 3rd parties      |
+| [API](API)                                                                  | .NET - RESTful API to support the applications                                              |
 | [App: Editor](App-Editor)                                                   | React - Web application to support editors managing the app and content                     |
 | [App: Subscriber](App-Subscriber)                                           | React - Web application to support subscribers viewing and searching content                |
-| [User Subscription](User-Subscription)                                      | How to sign-up users and manage user authentication                                         |
-| [Scheduling](Scheduling)                                                    | Jorel scheduling review and new system design pointers                                      |
+| [Historical User Management](Historical-User-Management)                    | Historical solution sign-up and management of user authentication                           |
+| [Historical Scheduling](Scheduling)                                         | Jorel scheduling review and new system design pointers                                      |
 
 ## Primary Features
 
