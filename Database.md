@@ -52,19 +52,32 @@ All tables will have the following common auditing columns.
 
 Manage the various data sources being imported into TNO.
 
-| Column      | Type          | Required     | Description                                                           |
-| ----------- | ------------- | ------------ | --------------------------------------------------------------------- |
-| id          | int           | PK, Sequence |                                                                       |
-| name        | varchar(50)   | \*, Unique   |                                                                       |
-| code        | varchar(10)   | \*, Unique   | Abbreviation to identify data source. Used as soft link from content. |
-| description | varchar(2000) |              |                                                                       |
-| isEnabled   | boolean       | \*           |                                                                       |
-| mediaTypeId | int           | \*, FK       | Foreign key to media type.                                            |
-| licenseId   | int           | \*, FK       | Foreign key to license.                                               |
-| topic       | varchar(50)   | \*           | The Kafka Topic this data source will be push to.                     |
-| connection  | json          | \*           | Connection information.                                               |
-| lastRanOn   | timestamp     |              | Date and time when the process was last run successfully.             |
-| parentId    | int           | FK           | Foreign key to parent data source. Used for audio/video capture/clip. |
+| Column         | Type          | Required     | Description                                                           |
+| -------------- | ------------- | ------------ | --------------------------------------------------------------------- |
+| id             | int           | PK, Sequence |                                                                       |
+| name           | varchar(50)   | \*, Unique   |                                                                       |
+| code           | varchar(10)   | \*, Unique   | Abbreviation to identify data source. Used as soft link from content. |
+| description    | varchar(2000) |              |                                                                       |
+| isEnabled      | boolean       | \*           |                                                                       |
+| dataLocationId | int           | \*, FK       | Foreign key to data location.                                         |
+| mediaTypeId    | int           | \*, FK       | Foreign key to media type.                                            |
+| licenseId      | int           | \*, FK       | Foreign key to license.                                               |
+| ownerId        | int           | FK           | Foreign key to user.                                                  |
+| scheduleType   | int           |              | Identifies the type of schedule.                                      |
+| topic          | varchar(50)   | \*           | The Kafka Topic this data source will be push to.                     |
+| connection     | json          | \*           | Connection information.                                               |
+| parentId       | int           | FK           | Foreign key to parent data source. Used for audio/video capture/clip. |
+| retryLimit     | int           |              | Maximum number of retries after a failure.                            |
+
+## Data Service
+
+Provides a way for services to update the state of a data source.
+
+| Column         | Type      | Required | Description                                      |
+| -------------- | --------- | -------- | ------------------------------------------------ |
+| dataSourceId   | int       | PK, FK   | Foreign key to the parent data source            |
+| failedAttempts | int       | \*       | Number of sequential failures that have occurred |
+| lastRanOn      | timestamp |          | When the service ran successfully the last time  |
 
 ## Media Types
 
@@ -91,27 +104,41 @@ Manage the different types of licenses.
 | ttl         | int           | \*           | Number of days before content is purged. "`0`" represents forever. |
 | sortOrder   | int           | \*           |                                                                    |
 
+## Data Locations
+
+A data location represents a place where files are stored. Currently we only support local volume storage, but in time will support others (i.e. Azure, NAS, FTP, Local).
+
+| Column       | Type          | Required     | Description                                                                       |
+| ------------ | ------------- | ------------ | --------------------------------------------------------------------------------- |
+| id           | int           | PK, Sequence |                                                                                   |
+| name         | varchar(50)   | \*, Unique   |                                                                                   |
+| description  | varchar(2000) |              |                                                                                   |
+| isEnabled    | boolean       | \*           |                                                                                   |
+| sortOrder    | int           | \*           |                                                                                   |
+| locationType | int           | \*           | A way to identify types so that there can be multiple locations of the same time. |
+| connection   | json          | \*           | Connection settings and configuration                                             |
+
 ## Schedules
 
 Manage the different types of schedules and when processes are run (and how often).
 A process will run as often as the schedule allows.
 Each time the processes runs it will connect to the configuration to determine whether it should still run.
 
-| Column            | Type          | Required     | Description                                                                                                                                                             |
-| ----------------- | ------------- | ------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| id                | int           | PK, Sequence |                                                                                                                                                                         |
-| name              | varchar(50)   | \*, Unique   |                                                                                                                                                                         |
-| description       | varchar(2000) |              |                                                                                                                                                                         |
-| isEnabled         | boolean       | \*           |                                                                                                                                                                         |
-| delayMilliseconds | int           | \*           | Number of milliseconds before the process attempts to run again.                                                                                                        |
-| scheduleType      | timestamp     | \*           | Whether the schedule is `repeating` or `managed`.                                                                                                                       |
-| startAt           | time          |              | The time of day to start.                                                                                                                                               |
-| stopAt            | time          |              | The time of day to stop.                                                                                                                                                |
-| runOn             | timestamp     |              | The time of day to begin running. "`null`" is used when the schedule is continuous                                                                                      |
-| repeat            | int           | \*           | Number of times to run before waiting for next `RunAt`. "`0`" is used for continuous running.                                                                           |
-| runOnWeekDays     | int           | \*           | Which weekdays to run on. [0=N/A, 1=Sunday, 2=Monday, 4=Tuesday, 8=Wednesday, 16=Thursday, 32=Friday, 64=Saturday]                                                      |
-| runOnMonth        | int           | \*           | Which month to run on. [0=N/A, 1=January, 2=February, 4=March, 8=April, 16=May, 32=June, 64=July, 128=August, 256=September, 512=October, 1024=November, 2048=December] |
-| dayOfMonth        | int           | \*           | Which day of the month to run on. "`0`" means this setting is not applicable.                                                                                           |
+| Column        | Type          | Required     | Description                                                                                                                                                             |
+| ------------- | ------------- | ------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| id            | int           | PK, Sequence |                                                                                                                                                                         |
+| name          | varchar(50)   | \*, Unique   |                                                                                                                                                                         |
+| description   | varchar(2000) |              |                                                                                                                                                                         |
+| isEnabled     | boolean       | \*           |                                                                                                                                                                         |
+| delayMS       | int           | \*           | Number of milliseconds before the process attempts to run again.                                                                                                        |
+| scheduleType  | timestamp     | \*           | Whether the schedule is `repeating` or `managed`.                                                                                                                       |
+| startAt       | time          |              | The time of day to start.                                                                                                                                               |
+| stopAt        | time          |              | The time of day to stop.                                                                                                                                                |
+| runOn         | timestamp     |              | The time of day to begin running. "`null`" is used when the schedule is continuous                                                                                      |
+| repeat        | int           | \*           | Number of times to run before waiting for next `RunAt`. "`0`" is used for continuous running.                                                                           |
+| runOnWeekDays | int           | \*           | Which weekdays to run on. [0=N/A, 1=Sunday, 2=Monday, 4=Tuesday, 8=Wednesday, 16=Thursday, 32=Friday, 64=Saturday]                                                      |
+| runOnMonth    | int           | \*           | Which month to run on. [0=N/A, 1=January, 2=February, 4=March, 8=April, 16=May, 32=June, 64=July, 128=August, 256=September, 512=October, 1024=November, 2048=December] |
+| dayOfMonth    | int           | \*           | Which day of the month to run on. "`0`" means this setting is not applicable.                                                                                           |
 
 ## Content Reference
 
@@ -127,3 +154,27 @@ Each reference will maintain the current status of its content and its location 
 | offset      | int          | \*       | The offset within the Kafka Topic.                                                                              |
 | status      | int          | \*       | The status of the content within TNO processing [InProgress(0), Success(1), Transcribed(2), NLP(3), Failed(-1)] |
 | publishedOn | timestamp    |          | When the content was published by the source.                                                                   |
+
+## Content
+
+Content represents a story or news captured by or created within the solution.
+
+| Column         | Type         | Required | Description                                                                    |
+| -------------- | ------------ | -------- | ------------------------------------------------------------------------------ |
+| id             | long         | PK       |                                                                                |
+| status         | int          | \*       | The current status of the content, used to determine if it has been published. |
+| workflowStatus | int          | \*       | The current status of background services running processes on the content.    |
+| contentTypeId  | int          | \*, FK   | Controls the UI form                                                           |
+| mediaTypeId    | int          | \*, FK   | Identifies the type of media the content represents                            |
+| licenseId      | int          | \*, FK   | License this content must obey                                                 |
+| seriesId       | int          | FK       | Link to series this content is related to                                      |
+| ownerId        | int          | FK       | Link to editor who is responsible for this content                             |
+| dataSourceId   | int          | \*, FK   | Link to original source of content                                             |
+| source         | varchar(100) | \*       | Short code to identity original source of content                              |
+| headline       | varchar(500) | \*       | Story headline                                                                 |
+| uid            | varchar(100) | \*       | Unique identification provided by original source of content                   |
+| page           | varchar(10)  | \*       | The page the story originated from                                             |
+| publishedOn    | timestamp    | PK       | When the story was published                                                   |
+| summary        | text         | \*       | Summary of content                                                             |
+| transcription  | text         | \*       | Transcription of content                                                       |
+| sourceURL      | varchar(500) | \*       | URL to original source of content                                              |
