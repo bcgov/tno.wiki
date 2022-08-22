@@ -34,11 +34,13 @@ In contrast, newspapers can have a Many:1 relationship with a publisher. For exa
 * Parksville Qualicum Beach News
 * Mission City Record
 
-In this case, the publisher will upload many XML files to a specific directory throughout the day. Each file can contain news articles from any number of publications so maintaining the 1:1 relationship between a publication and a data source would involve some convoluted file parsing. Out of the following news sources:
+In this case, the publisher will upload many XML files to a specific directory throughout the day. Each file can contain news articles from any number of publications, so maintaining the 1:1 relationship between a publication and a data source would involve some convoluted file parsing. Out of the following news sources:
 
 * The Globe and Mail
 * Blacks News Group
 * Star Metro
 * Post Media
 
-Only the Globe and Mail is self-published in the sense mentioned above.
+Only the Globe and Mail is self-published in the sense mentioned above. Jorel handles this situation by recognizing the publisher, rather than the publication, as the data source. I (Stuart) have produced a proof of concept for newspaper ingestion that follows this approach. The main inconsistency between this and the approach taken in the MMIA solution is that there is currently no way to relate a news item to a publication other than through the data source.
+
+
