@@ -26,4 +26,19 @@ Data locations provide a way to share storage with different services, pods, and
 
 ### Special considerations
 
+Newspaper ingestion diverges from the other ingestion services (Syndication, Capture, Clip) in that those data sources are essentially self-published. This means that there is a 1:1 relationship between the data source and a syndication feed (BiV, The Narwal, Castanet etc.) The same goes for a Capture data source, which streams data from a single URL and a Clip data source which extracts clips from a single Capture file.
 
+In contrast, newspapers can have a Many:1 relationship with a publisher. For example, the Blacks News Group publishes content for the following papers and many more:
+
+* Alberni Valley News
+* Parksville Qualicum Beach News
+* Mission City Record
+
+In this case, the publisher will upload many XML files to a specific directory throughout the day. Each file can contain news articles from any number of publications so maintaining the 1:1 relationship between a publication and a data source would involve some convoluted file parsing. Out of the following news sources:
+
+* The Globe and Mail
+* Blacks News Group
+* Star Metro
+* Post Media
+
+Only the Globe and Mail is self-published in the sense mentioned above.
