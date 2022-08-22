@@ -21,3 +21,9 @@ As content is imported, if it is binary data like audio/video it will be saved t
 Data locations provide a way to share storage with different services, pods, and components.
 
 ![Shared Data Locations](assets/shared-data-locations.png)
+
+## Newspaper Ingestion
+
+### Special considerations
+
+
