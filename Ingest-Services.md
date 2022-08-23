@@ -82,9 +82,15 @@ Rather than being an owner of these papers (like the Blacks News Group), MeltWat
 
 #### File Name Formats
 
-| File Name | Description |
-|-----------|-------------|
-| hello there | start here |
+| File Name | Publisher | Filename Format | Description |
+|-----------|-------------|-----------|------------|
+| vapr20200426050528.fms | MeltWater | <prefix>yyyyMMddhhmmss.fms | File containing articles from the Vancouver Province (vapr) published on April 26, 2020 at 5:05:28 am.
+| vitc20200426070528.fms | MeltWater |   | |
+| vitc20200426070528.zip | MeltWater |   | |
+| bcng-20200426-12.xml | Black's News Group |   |
+| fap_news20191220TSG2019122056690490.xml | StarMetro |  |   |
+| 20200427.bcnwbccoronaelder.xml | Globe and Mail |    |    |
+
 
 
 ### File Content Examples
