@@ -95,6 +95,8 @@ Rather than being an owner of these papers (like the Blacks News Group), MeltWat
 
 ### File Content Examples
 
+Jira does not display formatted text well, so I grabbed some screenshots of the XML for the three providers. I also included the content of an fms file (Meltwater) although the code to ingest these has not yet been written. The stories in these articles have been trimmed, and some content has been truncated, in order to keep the image dimensions small.
+
 #### Globe and Mail
 
 ![Globe and Mail](assets/globe-and-mail-xml.png)
@@ -116,6 +118,17 @@ Rather than being an owner of these papers (like the Blacks News Group), MeltWat
 The newspaper service must handle diverse file formats in a standardized fashion. Ultimately news items from all sources must coalesce into the format the service submits to Kafka. This format must also be understood by the content service so it can create news items for the subscriber app to display. The source content format we currently use is shown below:
 
 ![Kafka source content](assets/kafka-source-content.png)
+
+There are several data points that need to be collected for each article in order to make the resulting news item useful:
+
+* Papername
+* Headline
+* Summary
+* Story
+* Author
+* Date
+* Id
+
 
 ### News item formatting
 
