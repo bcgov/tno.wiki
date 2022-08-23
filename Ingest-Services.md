@@ -113,7 +113,7 @@ Rather than being an owner of these papers (like the Blacks News Group), MeltWat
 
 ### A generic approach to extracting data
 
-The newspaper service must handle diverse file formats in a standardized fashion. 
+The newspaper service must handle diverse file formats in a standardized fashion. Ultimately news items from all sources must coalesce into the format the service submits to Kafka. This format must also be understood by the content service so it can create news items for the subscriber app to display. The source content format we currently use is shown below:
 
 ![Kafka source content](assets/kafka-source-content.png)
 
