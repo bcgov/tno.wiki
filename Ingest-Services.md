@@ -111,6 +111,12 @@ Rather than being an owner of these papers (like the Blacks News Group), MeltWat
 
 ![Meltwater](assets/post-media-fms.png)
 
+### A generic approach to extracting data
+
+The newspaper service must handle diverse file formats in a standardized fashion. 
+
+![Kafka source content](assets/kafka-source-content.png)
+
 ### News item formatting
 
 
