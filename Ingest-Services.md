@@ -82,14 +82,14 @@ Rather than being an owner of these papers (like the Blacks News Group), MeltWat
 
 #### File Name Formats
 
-| File Name | Publisher | Filename Format | Article Count | Description |
+| File Name | Publisher | Article Count | Description |
 |-----------|-------------|-----------|------------|----------------|
-| vapr20200426050528.fms | MeltWater | <prefix>yyyyMMddhhmmss.fms | One or more | File containing articles from the Vancouver Province (vapr) published on April 26, 2020 at 5:05:28 am.
-| vitc20200426070528.fms | MeltWater | <prefix>yyyyMMddhhmmss.fms  | One or more | File containing articles from the Victoria Times Colonist (vitc) published on April 26, 2020 at 7:05:28 am. |
-| vitc20200426070528.zip | MeltWater |  <prefix>yyyyMMddhhmmss.zip | One Image | Front page image from the Victoria Times Colonist (vitc) published on April 26, 2020 at 7:05:28 am. |
-| bcng-20200426-12.xml | Black's News Group | bcng-yyyyMMdd-<file-number>  | One or more | Blacks News Group file #12 published on April 26, 2020. |
-| news20191220TSG2019122056690490.xml | StarMetro | newsyyyyMMddTSGyyMMdd<unique-file-id>.xml |  One | File containing one article from StarMetro published on December 20, 2019 with the unique file id 56690490. |
-| 20200427.bcnwbccoronaelder.xml | Globe and Mail | yyyyMMdd.<unique-article-id>.xml  | One  | File containing one article from the Globe and Mail with the unique article id bcnwbccoronaelder published on April 27, 2020. |
+| vapr20200426050528.fms | MeltWater | One or more | File containing articles from the Vancouver Province (vapr) published on April 26, 2020 at 5:05:28 am.
+| vitc20200426070528.fms | MeltWater | One or more | File containing articles from the Victoria Times Colonist (vitc) published on April 26, 2020 at 7:05:28 am. |
+| vitc20200426070528.zip | MeltWater  | One Image | Front page image from the Victoria Times Colonist (vitc) published on April 26, 2020 at 7:05:28 am. |
+| bcng-20200426-12.xml | Black's News Group  | One or more | Blacks News Group file #12 published on April 26, 2020. |
+| news20191220TSG2019122056690490.xml | StarMetro |  One | File containing one article from StarMetro published on December 20, 2019 with the unique file id 56690490. |
+| 20200427.bcnwbccoronaelder.xml | Globe and Mail | One  | File containing one article from the Globe and Mail with the unique article id bcnwbccoronaelder published on April 27, 2020. |
 
 
 
