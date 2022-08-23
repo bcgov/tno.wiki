@@ -36,14 +36,14 @@ In contrast, newspapers can have a Many:1 relationship with a publisher. For exa
 * Parksville Qualicum Beach News
 * Mission City Record
 
-In this case, the publisher will upload many XML files to a specific directory throughout the day. Each file can contain news articles from any number of publications, so maintaining the 1:1 relationship between a publication and a data source would involve some convoluted file parsing. Out of the following news sources:
+Publishers will upload many XML files to a specific directory throughout the day. Each file can contain news articles from any number of publications, so maintaining the 1:1 relationship between a publication and a data source would involve some convoluted file parsing. Out of the following news sources:
 
 * The Globe and Mail
-* Star Metro
+* StarMetro
 * Blacks News Group
-* Post Media
+* Meltwater
 
-(hese will be referred to as the publishers in this document) only the Globe and Mail is self-published in the sense mentioned above. Jorel handles this situation by recognizing the publisher, rather than the publication, as the data source. I (Stuart) have produced a proof of concept for newspaper ingestion that follows this approach. The main inconsistency between this and the approach taken in the MMIA solution is that there is currently no way to relate a news item to a publication other than through the data source. The content service currently finds the publication using the "source" field of the SourceContent model. This will not currently work for publications that are imported from the sources listed above. Adding a "publication" field to the SourceContent model would at least allow the content service to identify the publication. I'll leave it to Jeremey Foster to hammer out the details.
+(these will be referred to as the publishers in this document) only the Globe and Mail and StarMetro are self-published in the sense mentioned above. Jorel handles this situation by recognizing the publisher, rather than the publication, as the data source. I (Stuart) have produced a proof of concept for newspaper ingestion that follows this approach. The main inconsistency between this and the approach taken in the MMIA solution is that there is currently no way to relate a news item to a publication other than through the data source. The content service currently finds the publication using the "source" field of the SourceContent model. This will not currently work for publications that are imported from all the sources listed above. Adding a "publication" field to the SourceContent model would allow the content service to identify the publication, something that's not possible now for Blacks and Metlwater publications. I'll leave it to Jeremey Foster to determine the best approach to handling this Many:1 relationship between newspaper and data source.
 
 ### File locations and import schedules
 
@@ -65,25 +65,34 @@ The removal of these files as candidates for ingestion, by moving them to the "p
 
 ### Ingestion formats
 
-Three of the four publishers provide content in XML format. The Globe and Mail and Star Metro use the News Industry Text Format standard (NITF). This provides some generalized standardization of features, although different approaches are taken to where in the document specific data are stored. For example, the Globe and Mail stores the story Id in the "id" attribute of the "pubdata" tag, whereas Star Metro stores it in the "id-string" attribute of the "doc-id" tag. This means that the location the newspaper service extracts the id from needs to be customized by publisher (this has been done in the POC for the service).
+Three of the four publishers provide content in XML format and these are the only sources that the POC works with at this point (it does not yet import fms formatted files). The Globe and Mail and StarMetro use the News Industry Text Format standard (NITF). This provides some generalized standardization of features, although different approaches are taken to where in the document specific data are stored. For example, the Globe and Mail stores the story id in the "id" attribute of the "pubdata" tag, whereas StarMetro stores it in the "id-string" attribute of the "doc-id" tag. This means that the location from which the newspaper service extracts the id, and other data, needs to be customized by the publisher (this has been done in the POC for the newspaper service).
 
-Blacks Newsgroup provides documents with the XML extension, but they do not parse as XML. The main issue is that they are missing a single parent element. The POC addressed this 
+Blacks Newsgroup provides documents with the XML extension, but they do not parse as XML. They are missing a single parent element and have multiple <bcng> elements, at the top level, instead. The POC addressed this by inserting a <document> tag after the <XML> tag and a </document> tag at the end of the file. The <story> tag also contains poorly formatted HTML code that breaks the XML parser. The POC avoids this limitation by wrapping the story in CDATA tags.
+
+Meltwater provides content for papers that include:
+
+* The Province
+* The Times Colonist
+* The Oliver Chronicle
+* The Peachland Review
+
+Rather than being an owner of these papers, MeltWater aggregates content from other publishers. From our perspective, however, we can view them as publishing content that we consume. They send content to us in fms format. Several Google searches have failed to produce any information about this format, but I have included an example article from an fms file below. 
 
 #### Globe and Mail
 
 ![Globe and Mail](assets/globe-and-mail-xml.png)
 
-#### Star Metro
+#### StarMetro
 
-![Star Metro](assets/star-metro-xml.png)
+![StarMetro](assets/star-metro-xml.png)
 
 #### Blacks News Group
 
 ![Blacks News Group](assets/blacks-news-group-xml.png)
 
-#### Post Media
+#### Meltwater(.fms format)
 
-![Post Media](assets/post-media-fms.png)
+![Meltwater](assets/post-media-fms.png)
 
 ### News item formatting
 
@@ -91,8 +100,8 @@ Blacks Newsgroup provides documents with the XML extension, but they do not pars
 
 * The Globe and Mail
 * Blacks News Group
-* Star Metro
-* Post Media
+* StarMetro
+* Meltwater
 
 
 ### Version management
