@@ -82,7 +82,8 @@ Rather than being an owner of these papers (like the Blacks News Group), MeltWat
 
 #### File Name Formats
 
-|----- File Name -----|----- Description |
+| File Name | Description |
+|-----------|-------------|
 | hello there | start here |
 
 
