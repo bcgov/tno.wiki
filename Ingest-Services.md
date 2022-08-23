@@ -41,6 +41,16 @@ In this case, the publisher will upload many XML files to a specific directory t
 * Star Metro
 * Post Media
 
-Only the Globe and Mail is self-published in the sense mentioned above. Jorel handles this situation by recognizing the publisher, rather than the publication, as the data source. I (Stuart) have produced a proof of concept for newspaper ingestion that follows this approach. The main inconsistency between this and the approach taken in the MMIA solution is that there is currently no way to relate a news item to a publication other than through the data source.
+These will be referred to as the publishers in this document. Only the Globe and Mail is self-published in the sense mentioned above. Jorel handles this situation by recognizing the publisher, rather than the publication, as the data source. I (Stuart) have produced a proof of concept for newspaper ingestion that follows this approach. The main inconsistency between this and the approach taken in the MMIA solution is that there is currently no way to relate a news item to a publication other than through the data source. The content service currently finds the publication using the "source" field of the SourceContent model. This will not currently work for publications that are imported from the sources listed above. Adding a "publication" field to the SourceContent model would at least allow the content service to identify the publication. I'll leave it to Jeremey Foster to hammer out the details.
+
+### File locations and import schedules
+
+The publishers currently upload content to locations on the TNO production server. I have never had access to this location and for the purposes of development relied on example files sent to me by Roberto Correia. In an August 15, 2022, email Roberto proposed this solution to give MMIA timely access to these files:
+
+>"I think we want to avoid asking anything of the providers with respect to tweaks or changes to how we receive the content. It’s not as bad as it used to be but it’s still pretty likely that things will get broken on their end if we start asking for changes.
+
+I think the easiest solution would be for me to write a simple cron script on Ragu that checks if there are any new Vancouver Sun imports and copies them to somewhere TNO 2.0 can process. I say easiest but there still could be some hoops to jump through to get Ragu to see where TNO 2.0 exists. The main advantage is that it’s not likely to be disruptive to the current prod environment."
+
+
 
 
