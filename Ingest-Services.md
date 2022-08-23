@@ -67,6 +67,18 @@ The removal of these files as candidates for ingestion, by moving them to the "p
 
 ![Globe and Mail](assets/globe-and-mail-xml.png)
 
+#### Blacks News Group
+
+![Blacks News Group](assets/blacks-news-group-xml.png)
+
+#### Star Metro
+
+![Star Metro](assets/star-metro-xml.png)
+
+#### Post Media
+
+![Post Media](assets/post-media-fms.png)
+
 ### News item formatting
 
 
