@@ -51,6 +51,36 @@ The publishers currently upload content to locations on the TNO production serve
 
 >I think the easiest solution would be for me to write a simple cron script on Ragu that checks if there are any new Vancouver Sun imports and copies them to somewhere TNO 2.0 can process. I say easiest but there still could be some hoops to jump through to get Ragu to see where TNO 2.0 exists. The main advantage is that it’s not likely to be disruptive to the current prod environment."
 
+In another email, Roberto described the schedule by which these files are ingested:
 
+>"The way it works now the various providers upload their content pretty well whenever although most of it comes in between 10pm -> 6am. Newspaper content at least. Each provider uploads their files to a specific folder and TNO 1.0 monitors those folders. Imports the files as they come in and immediately move them to a processed folder. Once a day that processed folder is cleaned out and those imports are moved into a cold storage location."
+
+This type of schedule is described by MMIA's "continuous" schedule type. Roberto clarified the following in another email:
+
+>"As far as TNO 1.0 is concerned it is assuming that any source could come in at any time. So while in practice certain papers come in late evening, others in the morning, some once a week and still other more sporadically TNO doesn’t care. If it shows up it's ingested ASAP."
+
+The removal of these files as candidates for ingestion, by moving them to the "processed" folder, goes a long way toward preventing the re-processing of content, although MMIA's multi-process architecture might complicate this. Ultimately the newspaper service's duplication detection code should prevent the creation of duplicate content.
+
+### Ingestion formats
+
+#### Globe and Mail
+
+![Globe and Mail](assets/globe-and-mail-xml.png)
+
+### News item formatting
+
+
+
+* The Globe and Mail
+* Blacks News Group
+* Star Metro
+* Post Media
+
+
+### Version management
+
+Times are not recorded, so version can't be calculated based on time.
+
+### File inconsistencies
 
 
