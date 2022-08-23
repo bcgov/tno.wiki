@@ -24,7 +24,7 @@ Data locations provide a way to share storage with different services, pods, and
 
 ## Newspaper Ingestion
 
-A proof of concept for the newspaper ingestion service has been created which helped guide the research into the issue presented here. The POC will be referred to occasionally in this document.
+A proof of concept for the newspaper ingestion service has been created which helped guide research into the issues presented here. The POC will be referred to occasionally in this discussion.
 
 ### Special considerations
 
