@@ -83,7 +83,7 @@ Rather than being an owner of these papers (like the Blacks News Group), MeltWat
 #### File Name Formats
 
 | File Name | Publisher | Article Count | Description |
-|-----------|-------------|-----------|------------|----------------|
+|-----------|-------------|-----------|------------|
 | vapr20200426050528.fms | MeltWater | One or more | File containing articles from the Vancouver Province (vapr) published on April 26, 2020 at 5:05:28 am.
 | vitc20200426070528.fms | MeltWater | One or more | File containing articles from the Victoria Times Colonist (vitc) published on April 26, 2020 at 7:05:28 am. |
 | vitc20200426070528.zip | MeltWater  | One Image | Front page image from the Victoria Times Colonist (vitc) published on April 26, 2020 at 7:05:28 am. |
