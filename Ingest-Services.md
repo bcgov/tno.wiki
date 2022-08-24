@@ -213,8 +213,17 @@ Each story is preceded by a `!@TEXT=` delimiter and each subsequent paragraph is
 
 ### Version management
 
-Times are not recorded, so version can't be calculated based on time.
+A publisher may include an article with the same id in several files. This will occur if the text of the article has been updated in some way and the new version of the article is sent in another file later in the day. None of the import formats used include a published time (only date) so the only way to tell which version of an article is the latest is from the order in which the files were received. The only exception to this relates to the Blacks News Group files, which include the time in the filename. 
+
+At the moment the POC for the newspaper service only sends an article to Kafka once. If there is already a content_reference record for the article it will be skipped, so only the most out-of-date article will be ingested. Three possible approaches to this might be:
+
+1. Keep only the first version of the article.
+1. If a new version of an existing article is received, update the existing article text with the new content.
+1. Add a new version of the article each time it is received.
+
+I believe the existing system keeps all versions of each article, but we can confirm that at a later date.
 
 ### File inconsistencies
 
+It's been a couple of years since I worked on this, so the details are a little hazy, but I remember discovering some inconsistencies in the data sent by Blacks News Group and possibly MeltWater also. The one issue that comes to mind is that the value of the Papername field is not always the same for the same paper. There may be differences in the use of capitalization and white space etc., so we should be mindful of this.
 
