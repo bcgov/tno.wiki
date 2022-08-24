@@ -121,13 +121,14 @@ The newspaper service must handle diverse file formats in a standardized fashion
 
 There are several data points that need to be collected for each article in order to make the resulting news item useful:
 
-* Papername
-* Headline
-* Summary
-* Story
-* Author
-* Date
-* Id
+| Field name | Kafka Equivalent | Notes |
+|------------|------------------|-------|
+| Papername | source | |
+| Headline  | title | |
+| Story   | summary | |
+| Author  | authors | |
+| Date    | publishedOn | |
+| Id      | id | |
 
 
 ### News item formatting
