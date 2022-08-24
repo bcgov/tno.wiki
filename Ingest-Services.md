@@ -137,7 +137,7 @@ Each publisher has a unique way of formatting story content. It is important tha
 
 #### The Globe and Mail
 
-Stories are well formed (they parse properly) and are formatted using paragraph tags. This is the only use of HTML tags in the stories I've seen. Unicode characters are inserted using HTML entities, e.g. the apostrophe is represented by &#8217;. 
+Stories are well formed (they parse properly) and are formatted using paragraph tags. This is the only use of HTML tags in the stories I've seen. Unicode characters are inserted using HTML entities, e.g. the apostrophe is represented by `&#8217;`. 
 
     <p>Bridget Milner wakes each morning whenever her two cats, Ninja and KitKat, begin meowing for their breakfast.</p>
     <p>This fail-safe alarm helps bring the 87-year-old a measure of normalcy as she enters her ninth week of isolation in her one-bedroom apartment at 
@@ -147,7 +147,6 @@ Stories are well formed (they parse properly) and are formatted using paragraph 
     doctor told her to quarantine herself after she caught the seasonal flu.</p>
     <p>Ms. Milner, like thousands of older Canadians who live in locked-down facilities, is trying her best to cope with her situation, but her 
     routine and her indomitable attitude could also uplift those isolating at home with a good deal more freedom.</p>
-
 
 #### Blacks News Group
 
