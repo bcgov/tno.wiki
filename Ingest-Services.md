@@ -151,7 +151,7 @@ The first 6 of these relate to the fields in the table above. The remaining thre
 
 These values could be configured in the Ingest Settings tab and written to the Connection string in the same way as for other content types. A mockup of how this might appear is shown below:
 
-![Newspaper Configuration](assets/newspaper-configuration.png)
+![Newspaper Configuration](assets/newspaper-config.png)
 
 ### News item formatting
 
