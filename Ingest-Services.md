@@ -150,7 +150,7 @@ Stories are well formed (they parse properly) and are formatted using paragraph 
 
 #### StarMetro
 
-Story text is always wrapped in CDATA tags and is free of any HTML tags or entities. The only formatting used is the paragraph break, which is indicated by a vertical bar, '|', character (this will need to be replaced with a <p> tag).
+Story text is always wrapped in CDATA tags and is free of any HTML tags or entities. The only formatting used is the paragraph break, which is indicated by a vertical bar, '|', character (this will need to be replaced with a `<p>` tag).
 
     <![CDATA[LeadHis parents were Russian spies whose international escapades became the fodder of an American television series.|On Thursday, Alexander 
     Vavilov was himself thrust into a real-life drama when he received news from the Supreme Court of Canada that will forever impact his future.|According 
@@ -175,7 +175,7 @@ The code must have been produced by a Wysiwyg editor that doesn't enforce proper
 
 #### Meltwater
 
-Each story is preceded by a `!@TEXT=` delimiter and each subsequent paragraph is preceded by a vertical bar, '|, character. Each line of the story is terminated by a carriage return and two consecutive carriage returns indicate a paragraph break. The text contains no HTML tags or entities.
+Each story is preceded by a `!@TEXT=` delimiter and each subsequent paragraph is preceded by a vertical bar, '|', character. Each line of the story is terminated by a carriage return and two consecutive carriage returns indicate a paragraph break. The text contains no HTML tags or entities.
 
     !@TEXT=For Vancouver author Iona Whishaw it's business as usual
     during these pandemic times.
