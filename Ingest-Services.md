@@ -80,7 +80,7 @@ Meltwater provides content for papers that include:
 
 Rather than being an owner of these papers (like the Blacks News Group), MeltWater aggregates content from other publishers. From our perspective, however, we can view them as publishing content that we consume. They send content to us in fms files. Several Google searches have failed to produce any information about this format, but I have included an example article from an fms file below. In contrast with the bcng files, which may each contain items from multiple publications, each MeltWater file contains content from only one publication. The publication from which these articles are sourced is identified using a four character file name prefix (see the list of filenames below for examples). The MeltWater files for the Province and Times Colonist are accompanied by a zip file containing a small low-resolution front page image of the issue that contains the article.
 
-#### File Name Formats
+### File Name Formats
 
 | File Name | Publisher | Article Count | Description |
 |-----------|-------------|-----------|------------|
@@ -133,12 +133,18 @@ There are several data points that need to be collected for each article in orde
 
 ### News item formatting
 
+Each publisher has a unique way of formatting story content. It is important that each story is displayed in the subscriber interface in a readable format, but the method by which this is accomplished varies. Currently the POC for the newspaper service saves the XML inner text as the story, which removes all formatting. We'll need to decide whether formatting should be applied prior to sending the text to Kafka, or whether the content service should do this. A description of the different story text formats is shown below:
 
+#### The Globe and Mail
 
-* The Globe and Mail
-* Blacks News Group
-* StarMetro
-* Meltwater
+`<p>Bridget Milner wakes each morning whenever her two cats, Ninja and KitKat, begin meowing for their breakfast.</p>
+<p>This fail-safe alarm helps bring the 87-year-old a measure of normalcy as she enters her ninth week of isolation in her one-bedroom apartment at Vancouver&#8217;s Haro Park Centre, a 150-unit complex for seniors that has been battling an outbreak of COVID-19 that has so far killed 12 of her fellow residents.</p>
+<p>On Feb. 20, three weeks before the novel coronavirus was confirmed in the facility and residents were kept in their rooms, Ms. Milner&#8217;s doctor told her to quarantine herself after she caught the seasonal flu.</p>
+<p>Ms. Milner, like thousands of older Canadians who live in locked-down facilities, is trying her best to cope with her situation, but her routine and her indomitable attitude could also uplift those isolating at home with a good deal more freedom.</p>
+`
+#### Blacks News Group
+#### StarMetro
+#### Meltwater
 
 
 ### Version management
