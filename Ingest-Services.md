@@ -134,7 +134,6 @@ The newspaper service must understand where in the XML document for each data so
 
         "papername": "attr!pubdata!name",
         "headline": "hl1",
-        "summary": "hl1",
         "story": "body.content",
         "author": "byline",
         "date": "attr!pubdata!date.publication",
@@ -144,6 +143,13 @@ The newspaper service must understand where in the XML document for each data so
         "escape-content": "false",
         "add-parent": "false"
 
+The first 6 of these relate to the fields in the table above. The remaining three perform the following functions:
+
+* dateFmt - A formatting string to use in parsing the date value extracted from the `date` field.
+* escape-content - Indicates whether the story text should be wrapped in CDATA tags.
+* add-parent - Determines whether a top-level parent tag should be added to the document (BCNG only).
+
+These values could be configured 
 
 ### News item formatting
 
