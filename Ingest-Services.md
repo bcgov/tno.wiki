@@ -150,6 +150,8 @@ Stories are well formed (they parse properly) and are formatted using paragraph 
 
 #### StarMetro
 
+Story text is always wrapped in CDATA tags and is free of any HTML tags or entities. The only formatting used is the paragraph break, which is indicated by a vertical bar, '|', character (this will need to be replaced with a <p> tag).
+
     <![CDATA[LeadHis parents were Russian spies whose international escapades became the fodder of an American television series.|On Thursday, Alexander 
     Vavilov was himself thrust into a real-life drama when he received news from the Supreme Court of Canada that will forever impact his future.|According 
     to the country's highest court, Canada cannot take away the citizenship of the 25-year-old Canadian-born man simply because his parents secretly worked 
@@ -158,11 +160,11 @@ Stories are well formed (they parse properly) and are formatted using paragraph 
     here to "employees of a foreign government" are not eligible for citizenship by birth in the country. However, the court said that rule only applies to 
     those foreign employees with diplomatic protection and immunity rights. Spies don't enjoy those privileges.|]]>
 
-
-
 #### Blacks News Group
 
-Stories consist of complex code that can contain any HTML tag. This includes the frequent use of anchor and iframe tags. Each line of the story is contained in a paragraph tag with a `num` attribute that indicates the line number. The code must have been produced by a Wysiwyg editor that doesn't enforce proper syntax. Thankfully browsers are forgiving, so if we choose to retain at least some of this formatting we won't have to fix every issue. I can't imagine the authors performing the HTML formatting manually (this could explain the poor syntax) but I could be wrong. This will be the most challenging format to sanitize. The POC for the newspaper service wraps these stories in CDATA tags so that the XML parser ignores the syntax errors.
+Stories consist of complex code that can contain any HTML tag. This includes the frequent use of anchor and iframe tags. Each line of the story is contained in a paragraph tag with a `num` attribute that indicates the line number. 
+
+The code must have been produced by a Wysiwyg editor that doesn't enforce proper syntax. Thankfully browsers are forgiving, so if we choose to retain at least some of this formatting we won't have to fix every issue. I can't imagine the authors performing the HTML formatting manually (this could explain the poor syntax) but I could be wrong. This will be the most challenging format to sanitize. The POC for the newspaper service wraps these stories in CDATA tags so that the XML parser ignores the syntax errors.
 
     <p num="0"><p>Thunder in the Valley has been cancelled for 2020. This time, it is due to the coronavirus pandemic and a B.C. ministerial order banning large gatherings this summer.</p>
     </p><p num="1"><p>The Alberni Valley Drag Racing Association announced the cancellation on its website on Friday, April 24, 2020, following a Thursday night board meeting.</p>
@@ -173,6 +175,17 @@ Stories consist of complex code that can contain any HTML tag. This includes the
 
 #### Meltwater
 
+    !@TEXT=For Vancouver author Iona Whishaw it's business as usual
+    during these pandemic times.
+
+    |"It's really not much of a different schedule from what I had
+    before," said Whishaw about staying home amid the COVID-19 crisis.
+    "For me, I have a daily writing habit and I do my daily writing
+    habit. That's all there is to it."
+
+    |Whishaw is the writer behind the successful Lane Winslow Mystery
+    novels. The seventh in the string of books - A Match Made for Murder
+    - was just released.
 
 ### Version management
 
