@@ -130,6 +130,20 @@ There are several data points that need to be collected for each article in orde
 | Date    | publishedOn | The date the article was published on. No time is provided, but could be extracted from the file name for MeltWater. |
 | Id      | id | The value used to index the articles and prevent duplication of content. |
 
+The newspaper service must understand where in the XML document for each data source these fields are stored. I designed a preliminary method for representing this mapping in the Connection string for each data source that uses a character delimited text format. The Connection entries for the GLOBE data source are shown below:
+
+        "papername": "attr!pubdata!name",
+        "headline": "hl1",
+        "summary": "hl1",
+        "story": "body.content",
+        "author": "byline",
+        "date": "attr!pubdata!date.publication",
+        "id": "attr!pubdata!id",
+        "item": "nitf",
+        "dateFmt": "yyyyMMdd",
+        "escape-content": "false",
+        "add-parent": "false"
+
 
 ### News item formatting
 
@@ -173,7 +187,7 @@ The code must have been produced by a Wysiwyg editor that doesn't enforce proper
     </p><p num="4"><p>This is the second year in a row that the popular drag racing event has been cancelled. The 2019 event was cancelled after the AVDRA and Alberni-Clayoquot Regional District were at odds over whether the races could return to the Alberni Valley Regional Airport, where the races had a successful run for more than a decade.</p>
     </p><p num="5"><p>The City of Port Alberni had given permission for the race to run on Stamp Avenue in both 2019 and 2020, and with construction happening on San Group's plot of land at the corner of Roger Street and Stamp Avenue, new ideas for public parking were in the works for this year's event.</p>
 
-#### Meltwater
+#### MeltWater
 
 Each story is preceded by a `!@TEXT=` delimiter and each subsequent paragraph is preceded by a vertical bar, '|', character. Each line of the story is terminated by a carriage return and two consecutive carriage returns indicate a paragraph break. The text contains no HTML tags or entities.
 
