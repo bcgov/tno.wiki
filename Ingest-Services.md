@@ -175,6 +175,8 @@ The code must have been produced by a Wysiwyg editor that doesn't enforce proper
 
 #### Meltwater
 
+Each story is preceded by a `!@TEXT=` delimiter and each subsequent paragraph is preceded by a vertical bar, '|, character. Each line of the story is terminated by a carriage return and two consecutive carriage returns indicate a paragraph break. The text contains no HTML tags or entities.
+
     !@TEXT=For Vancouver author Iona Whishaw it's business as usual
     during these pandemic times.
 
