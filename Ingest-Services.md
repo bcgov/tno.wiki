@@ -130,7 +130,7 @@ There are several data points that need to be collected for each article in orde
 | Date    | publishedOn | The date the article was published on. No time is provided, but could be extracted from the file name for MeltWater. |
 | Id      | id | The value used to index the articles and prevent duplication of content. |
 
-The newspaper service must understand where in the XML document for each data source these fields are stored. I designed a preliminary method for representing this mapping in the Connection string for each data source that uses a character delimited text format. The Connection entries for the GLOBE data source are shown below:
+The newspaper service must understand where in the XML document for each data source these fields are stored. I designed a preliminary method for representing this mapping in the Connection string, for each data source, that uses a character delimited text format. The Connection entries for the GLOBE data source are shown below:
 
         "papername": "attr!pubdata!name",
         "headline": "hl1",
@@ -138,14 +138,13 @@ The newspaper service must understand where in the XML document for each data so
         "author": "byline",
         "date": "attr!pubdata!date.publication",
         "id": "attr!pubdata!id",
-        "item": "nitf",
         "dateFmt": "yyyyMMdd",
         "escape-content": "false",
         "add-parent": "false"
 
 The first 6 of these relate to the fields in the table above. The remaining three perform the following functions:
 
-* dateFmt - A formatting string to use in parsing the date value extracted from the `date` field.
+* dateFmt - A format string to use in parsing the date value extracted from the `date` field.
 * escape-content - Indicates whether the story text should be wrapped in CDATA tags.
 * add-parent - Determines whether a top-level parent tag should be added to the document (BCNG only).
 
