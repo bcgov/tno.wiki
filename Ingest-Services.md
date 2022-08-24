@@ -123,12 +123,12 @@ There are several data points that need to be collected for each article in orde
 
 | Field name | Kafka Equivalent | Notes |
 |------------|------------------|-------|
-| Papername | source | |
-| Headline  | title | |
-| Story   | summary | |
-| Author  | authors | |
-| Date    | publishedOn | |
-| Id      | id | |
+| Papername | source | Because Blacks and MeltWater files relate to multiple publications this doesn't currently work. |
+| Headline  | title | The title of each article is the link text in the subscriber app. |
+| Story   | summary | Summaries are only provided for Blacks articles. This is usually used for the story text. |
+| Author  | authors | Represents the byline of the article. |
+| Date    | publishedOn | The date the article was published on. No time is provided, but could be extracted from the file name for MeltWater. |
+| Id      | id | The value used to index the articles and prevent duplication of content. |
 
 
 ### News item formatting
