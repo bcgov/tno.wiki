@@ -123,7 +123,7 @@ There are several data points that need to be collected for each article in orde
 
 | Field name | Kafka Equivalent | Notes |
 |------------|------------------|-------|
-| Papername | source | Because Blacks and MeltWater files relate to multiple publications this doesn't currently work. |
+| Papername | source | Because Blacks and MeltWater files relate to multiple publications this doesn't currently work for those publications. |
 | Headline  | title | The title of each article is the link text in the subscriber app. |
 | Story   | summary | Summaries are only provided for Blacks articles. This is usually used for the story text. |
 | Author  | authors | Represents the byline of the article. |
