@@ -149,7 +149,9 @@ The first 6 of these relate to the fields in the table above. The remaining thre
 * escape-content - Indicates whether the story text should be wrapped in CDATA tags.
 * add-parent - Determines whether a top-level parent tag should be added to the document (BCNG only).
 
-These values could be configured 
+These values could be configured in the Ingest Settings tab and written to the Connection string in the same way as for other content types. A mockup of how this might appear is shown below:
+
+![Newspaper Configuration](assets/newspaper-configuration.png)
 
 ### News item formatting
 
