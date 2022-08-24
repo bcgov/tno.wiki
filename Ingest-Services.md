@@ -137,12 +137,15 @@ Each publisher has a unique way of formatting story content. It is important tha
 
 #### The Globe and Mail
 
-<html
-<p>Bridget Milner wakes each morning whenever her two cats, Ninja and KitKat, begin meowing for their breakfast.</p>
-<p>This fail-safe alarm helps bring the 87-year-old a measure of normalcy as she enters her ninth week of isolation in her one-bedroom apartment at Vancouver&#8217;s Haro Park Centre, a 150-unit complex for seniors that has been battling an outbreak of COVID-19 that has so far killed 12 of her fellow residents.</p>
-<p>On Feb. 20, three weeks before the novel coronavirus was confirmed in the facility and residents were kept in their rooms, Ms. Milner&#8217;s doctor told her to quarantine herself after she caught the seasonal flu.</p>
-<p>Ms. Milner, like thousands of older Canadians who live in locked-down facilities, is trying her best to cope with her situation, but her routine and her indomitable attitude could also uplift those isolating at home with a good deal more freedom.</p>
-</html>
+    <p>Bridget Milner wakes each morning whenever her two cats, Ninja and KitKat, begin meowing for their breakfast.</p>
+    <p>This fail-safe alarm helps bring the 87-year-old a measure of normalcy as she enters her ninth week of isolation in her one-bedroom apartment at 
+    Vancouver&#8217;s Haro Park Centre, a 150-unit complex for seniors that has been battling an outbreak of COVID-19 that has so far killed 12 of her 
+    fellow residents.</p>
+    <p>On Feb. 20, three weeks before the novel coronavirus was confirmed in the facility and residents were kept in their rooms, Ms. Milner&#8217;s 
+    doctor told her to quarantine herself after she caught the seasonal flu.</p>
+    <p>Ms. Milner, like thousands of older Canadians who live in locked-down facilities, is trying her best to cope with her situation, but her 
+    routine and her indomitable attitude could also uplift those isolating at home with a good deal more freedom.</p>
+
 
 #### Blacks News Group
 #### StarMetro
