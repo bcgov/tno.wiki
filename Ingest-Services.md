@@ -226,3 +226,6 @@ I believe the existing system keeps all versions of each article, but we can con
 
 It's been a couple of years since I worked on this, so the details are a little hazy, but I remember discovering some inconsistencies in the data sent by Blacks News Group and possibly MeltWater also. The one issue that comes to mind is that the value of the Papername field is not always the same for the same paper. There may be differences in the use of capitalization and white space etc., so we should be mindful of this.
 
+### Memos
+
+Scott stressed how important the `section` element is to the usefulness of the news item. This is currently not being extracted.
