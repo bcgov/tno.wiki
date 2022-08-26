@@ -128,7 +128,7 @@ There are several data points that need to be collected for each article in orde
 | Story   | summary | Summaries are only provided for Blacks articles. This is usually used for the story text. |
 | Author  | authors | Represents the byline of the article. |
 | Date    | publishedOn | The date the article was published on. No time is provided, but could be extracted from the file name for MeltWater. |
-| Id      | id | The value used to index the articles and prevent duplication of content. |
+| Id      | uid | The value used to index the articles and prevent duplication of content. |
 
 The newspaper service must understand where in the XML document for each data source these fields are stored. I designed a preliminary method for representing this mapping in the Connection string, for each data source, that uses a character delimited text format. The Connection entries for the GLOBE data source are shown below:
 
@@ -151,6 +151,17 @@ The first 6 of these relate to the fields in the table above. The remaining thre
 These values could be configured in the Ingest Settings tab and written to the Connection string in the same way as for other content types. A mockup of how this might appear is shown below:
 
 [![Newspaper Configuration](assets/newspaper-config.png)](assets/newspaper-config.png)
+
+### Adding new newspaper ingestion formats
+
+<b>In order to provide a flexible newspaper ingestion service, the product owner may require an ingestion solution that can parse any import format.</b> The method of extracting data from the file using tag names and attributes, shown above, should allow an administrator or editor to add a new XML newspaper data source without making any code changes. This will not be the case for newspapers that do not provide XML files for ingestion. The FMS file format is a case in point. Obviously, an FMS file will not parse as XML, so it can't be loaded into an XmlDocument object (the approach taken by the POC solution).
+
+Due to this divergence of formats, we could take one of two approaches:
+
+1. Keep the code that imports news items in XML format and create a separate method for importing FMS files.
+1. Build a parser that treats both XML and FMS files as string-delimited file formats, and drop the use of a formal XML parser.
+
+If the FMS file import approach mentioned in point 1 only parses FMS files, we have not met the requirement highlighted above (I'm guessing this will be a requirement). If we follow the second approach (point 2) we may find that the solution is capable of parsing both XML and FMS files and, possibly, any potential text import format. These are subjects for consideration.
 
 ### News item formatting
 
