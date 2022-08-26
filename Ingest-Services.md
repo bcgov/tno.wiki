@@ -154,14 +154,16 @@ These values could be configured in the Ingest Settings tab and written to the C
 
 ### Adding new newspaper ingestion formats
 
-<b>In order to provide a flexible newspaper ingestion service, the product owner may require an ingestion solution that can parse any import format.</b> The method of extracting data from the file using tag names and attributes, shown above, should allow an administrator or editor to add a new XML newspaper data source without making any code changes. This will not be the case for newspapers that do not provide XML files for ingestion. The FMS file format is a case in point. Obviously, an FMS file will not parse as XML, so it can't be loaded into an XmlDocument object (the approach taken by the POC solution).
+<b><I\i>In order to provide a flexible newspaper ingestion service, the product owner may require an ingestion solution that can parse any import format.</i></b> The method of extracting data from the file using tag names and attributes, shown above, should allow an administrator or editor to add a new XML newspaper data source without making any code changes. This will not be the case for newspapers that do not provide XML files for ingestion. The FMS file format is a case in point. Obviously, an FMS file will not parse as XML, so it can't be loaded into an XmlDocument object (the approach taken by the POC solution).
 
 Due to this divergence of formats, we could take one of two approaches:
 
 1. Keep the code that imports news items in XML format and create a separate method for importing FMS files.
 1. Build a parser that treats both XML and FMS files as string-delimited file formats, and drop the use of a formal XML parser.
 
-If the FMS file import approach mentioned in point 1 only parses FMS files, we have not met the requirement highlighted above (I'm guessing this will be a requirement). If we follow the second approach (point 2) we may find that the solution is capable of parsing both XML and FMS files and, possibly, any potential text import format. These are subjects for consideration.
+If the FMS file import approach mentioned in point 1 only parses FMS files, we have not met the requirement highlighted above (I'm guessing the PO will want this). If we follow the second approach we may find that the solution is capable of parsing both XML and FMS files and, possibly, other potential import formats. It is likely that, if approach 2 is followed, it will not handle <i>every</i> unknown file format, so code customizations may be required anyway. Lastly, it's been over 10 years since a new newspaper format was added to TNO, so it may not be cost-effective to provide a one-size-fits-all solution when it may never be used. 
+
+Bearing in mind that print publications are waning in importance, as new technologies arise, the ability to dynamically define a newspaper import format may be waning in priority. It's also possible that MMIA could negotiate the use of XML in any future agreements with publishers. These are subjects for consideration.
 
 ### News item formatting
 
