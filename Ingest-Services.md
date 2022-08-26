@@ -154,7 +154,7 @@ These values could be configured in the Ingest Settings tab and written to the C
 
 ### Adding new newspaper ingestion formats
 
-<b><i>In order to provide a flexible newspaper ingestion service, the product owner may require an ingestion solution that can parse any import format.</i></b> The method of extracting data from the file using tag names and attributes, shown above, should allow an administrator or editor to add a new XML newspaper data source without making any code changes. This will not be the case for newspapers that do not provide XML files for ingestion. The FMS file format is a case in point. Obviously, an FMS file will not parse as XML, so it can't be loaded into an XmlDocument object (the approach taken by the POC solution).
+<b><i>In order to provide a flexible newspaper ingestion service, the product owner may require a solution that can parse any import format.</i></b> The method of extracting data from the file using tag names and attributes, shown above, should allow an administrator or editor to add a new XML newspaper data source without making any code changes. This will not be the case for newspapers that do not provide XML files for ingestion. The FMS file format is a case in point. Obviously, an FMS file will not parse as XML, so it can't be loaded into an XmlDocument object (the approach taken by the POC solution).
 
 Due to this divergence of formats, we could take one of two approaches:
 
