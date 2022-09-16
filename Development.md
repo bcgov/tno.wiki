@@ -104,3 +104,24 @@ To perform this first rebase (see above), then perform another rebase with the o
 - Rebase with intent to edit `git rebase -i {remote}/{source branch}`
 - Using the VS Code editor it will display a UI form that will allow you to squash each commit down to your single commit. Note that you do not want to squash all the way down to the original source branch commit. You only want to squash your commits.
 - Once you have selected which commits to squash VS Code editor will display a text file containing all the commit messages. Update the message appropriately and save the file and close it. Your local branch will now be squashed.
+
+## Testing on Mobile
+
+[BrowserStack](https://www.browserstack.com/) can be used to test your local changes on an iOS/Android device. A free account may be utilized to test with this feature. 
+
+### Setup
+
+- Download [BrowserStack Local](https://www.browserstack.com/docs/live/local-testing)
+- When the download finishes ensure it is running on your local machine
+- Navigate to the [BrowserStack Live](https://live.browserstack.com/)
+- Select your mobile device of choice, and browser 
+![image](https://user-images.githubusercontent.com/15724124/190826691-8bd53541-0a5f-45f5-b4be-48f010259287.png)
+- After the device loads, navigate to the local application (localhost:40080 by default)
+- At first you will be redirected to a screen indicating an invalid redirect uri, and that is because BrowserStack currently does not support localhost and uses [bs-local](https://www.browserstack.com/question/39574)
+![image](https://user-images.githubusercontent.com/15724124/190826965-a43ca298-5fd5-4459-ab36-380431f8cdf5.png)
+- To solve this, navigate to Keycloak locally (http://localhost:50001/ by default), then navigate to Clients > TNO-App > Valid Redirect URI's and add an option for bs-local.com:40080 
+- Refresh the browser on the iOS device and it should load as expected
+- Debugging can be done with the inspector tools located on the left panel
+
+
+
