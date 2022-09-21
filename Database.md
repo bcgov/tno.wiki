@@ -6,33 +6,34 @@ In addition to the relational database, there is also a non-relational database 
 
 ![Data Model (ERD)](assets/erd.png)
 
-| Table            | Description                                                   |
-| ---------------- | ------------------------------------------------------------- |
-| User             | User account information                                      |
-| Role             | User roles                                                    |
-| Claim            | User access privileges                                        |
-| Account          | User account management                                       |
-| Report           | Automated report configuration                                |
-| Alert            | Automated alert configuration                                 |
-| DataSource       | Configuration details for ingesting 3rd party content         |
-| Filter           | Configurable options to search for content                    |
-| Preference       | User preference configuration options                         |
-| Component        | Web page component configuration                              |
-| ContentReference | Reference to ingested content to map to the Kafka Topic       |
-| Content          | Content created or edited within TNO                          |
-| TonePool         | Manage different types of tone pools                          |
-| Category         | Categorize content to be part of different reports            |
-| Tag              | Provide a way to identify content so that it can be organized |
-| Action           | Perform an action or rule on content                          |
-| MediaType        | Identify different types of media                             |
-| ContentType      | Identify different types of content                           |
-| FileReference    | Reference information for files associated with content       |
-| ContentLink      | Identify related content                                      |
-| ContentTone      | Many-to-many relationship between content and tone pools      |
-| ContentAction    | Many-to-many relationship between content and actions         |
-| ContentTag       | Many-to-many relationship between content and tags            |
-| ContentCategory  | Many-to-many relationship between content and categories      |
-| TimeTracking     | Capture time spent on content by resource                     |
+| Table            | Description                                                        |
+| ---------------- | ------------------------------------------------------------------ |
+| User             | User account information                                           |
+| Role             | User roles                                                         |
+| Claim            | User access privileges                                             |
+| Account          | User account management                                            |
+| Report           | Automated report configuration                                     |
+| Alert            | Automated alert configuration                                      |
+| Source           | List of content sources                                            |
+| Ingest           | Configuration details for ingesting 3rd party content              |
+| Product          | List of product designations to control where content is displayed |
+| Filter           | Configurable options to search for content                         |
+| Preference       | User preference configuration options                              |
+| Component        | Web page component configuration                                   |
+| ContentReference | Reference to ingested content to map to the Kafka Topic            |
+| Content          | Content created or edited within TNO                               |
+| TonePool         | Manage different types of tone pools                               |
+| Category         | Categorize content to be part of different reports                 |
+| Tag              | Provide a way to identify content so that it can be organized      |
+| Action           | Perform an action or rule on content                               |
+| MediaType        | Identify different types of media for ingest services              |
+| FileReference    | Reference information for files associated with content            |
+| ContentLink      | Identify related content                                           |
+| ContentTone      | Many-to-many relationship between content and tone pools           |
+| ContentAction    | Many-to-many relationship between content and actions              |
+| ContentTag       | Many-to-many relationship between content and tags                 |
+| ContentCategory  | Many-to-many relationship between content and categories           |
+| TimeTracking     | Capture time spent on content by resource                          |
 
 ## Audit Columns
 
