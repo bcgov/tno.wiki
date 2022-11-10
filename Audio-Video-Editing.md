@@ -37,8 +37,8 @@ The most intuitive packages allow you to drag and drop multiple media files into
 | WeVideo| The interface and editing experience is intuitive, smooth and fast. Unfortunately, this is an online-only solution which means the videos have to upload before you can edit them. This is very time-consuming. This also means that you are competing for server resources with other users every time you export a video making it a slow process. The package also has limited export options - the lowest export resolution is 640x480. | US$4.99 per month | https://www.wevideo.com/ |
 | VideoProc Vlogger | Intuitive interface with multiple timelines. Clips can be split/spliced across timelines. Export options are flexible but the lowest resolution available is 480x480. | Free | https://www.videoproc.com/video-editing-software/ |
 | MAGIX Movie Studios 2023 | The installer would not download. | US$35.88 per year. | https://www.magix.com/us/video-editor/movie-studio/ |
-| EaseUS | Intuitive editor with multiple timelines. Timeline display is a little confusing as there is a primary video and multiple Picture In Picture timelines, but works ok. Export options are ok, but lowest resolution is 640x350. | US$17.97 per month | https://multimedia.easeus.com/video-editor/index.html |
-| MiniTool MovieMaker | test | Free | HTTP:// |
-| OpenShot | test | Free | HTTP:// |
+| EaseUS | Intuitive editor with multiple timelines. The timeline display is a little confusing as there is a primary video timeline and multiple Picture In Picture timelines that can be edited separately, but it works well. Export options are flexible, but the lowest resolution is 640x350. | US$17.97 per month | https://multimedia.easeus.com/video-editor |
+| MiniTool MovieMaker | Uses a single timeline, but clips can be placed side by side, split into segments and the segments can be moved into the desired order. Output options are limited, with no control over frame rate and the lowest resolution is 1280x720. | CAD$19.03 per month | HTTP:// |
+| OpenShot | Intuitive interface with multiple timelines. Videos can be split/spliced by dragging segments across timelines. Output options are rich with full control over frame rate. Supports 320x240 resolution, but not 352x288. | Free | https://www.openshot.org |
 | Vegas Pro 20 | test | Free | HTTP:// |
 
