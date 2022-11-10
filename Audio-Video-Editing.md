@@ -23,6 +23,8 @@ The product owner specified the following requirement for the exported video for
 
 The most intuitive packages allow you to drag and drop multiple media files into a media library. Media can be dragged from the library to a timeline in which they are cut into sections. The best packages support multiple timelines (one for each media file) that can be edited independently. Individual clips can be dragged between timelines and arranged in the correct order using the mouse.
 
+The more expensive solutions provide features that are not required by TNO editors. These include transitions, effects, colour management and rich media libraries that include music and images. The free solutions tend not to have these features, but as TNO editors do not use them this is not important.
+
 ## Findings
 
 | Package | Assessment | Price | Website |
