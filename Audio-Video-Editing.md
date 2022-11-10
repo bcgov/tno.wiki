@@ -23,9 +23,9 @@ For each package, the following steps were followed:
 
 | Package | Assessment | Price | Website |
 |------------------|-----------------|-----------------|-------------|
-| Clickchamp | test | Free | HTTP:// |
+| Clipchamp | Intuitive and easy to use. Limited export options (480p, 720p and 1080p). Requires a Microsoft 365 subscription to run the free version. An "Essentials" version is available for a fee. | Free/$13 per month for Essentials. Editing can be done online or by installing a desktop app. | https://app.clipchamp.com/ |
 | Microsoft Video Editor | test | Free | HTTP:// |
-| Filmora | test | Free | HTTP:// |
+| Filmora | test | Free | https://filmora.wondershare.net/filmora-video-editor.html |
 | DaVinci Resolve| test | Free | HTTP:// |
 | VideoPad | test | Free | HTTP:// |
 | Shotcut | test | Free | HTTP:// |
@@ -35,7 +35,7 @@ For each package, the following steps were followed:
 | Avidimux | Video Format conversion package. | Free | HTTP:// |
 | VideoProc Vlogger | test | Free | HTTP:// |
 | MAGIX Movie Studios 2023 | The package would not run. | Free | HTTP:// |
-| EaseUS | test | Free | [HTTP://](https://multimedia.easeus.com/video-editor/index.html) |
+| EaseUS | test | Free | https://multimedia.easeus.com/video-editor/index.html |
 | MiniTool MovieMaker | test | Free | HTTP:// |
 | OpenShot | test | Free | HTTP:// |
 | Vegas Pro 20 | test | Free | HTTP:// |
