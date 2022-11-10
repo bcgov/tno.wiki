@@ -23,8 +23,8 @@ For each package, the following steps were followed:
 
 | Package | Assessment | Price | Website |
 |------------------|-----------------|-----------------|-------------|
-| Clipchamp | Intuitive and easy to use. Limited export options (480p, 720p and 1080p). Requires a Microsoft 365 subscription to run the free version. An "Essentials" version is available for a fee. | Free/$13 per month for Essentials. Editing can be done online or by installing a desktop app. | https://app.clipchamp.com/ |
-| Microsoft Video Editor | test | Free | HTTP:// |
+| Clipchamp | Intuitive and easy to use. Limited export options (480p, 720p and 1080p). Requires a Microsoft 365 subscription to run the free version. An "Essentials" version is available for a fee. Editing can be performed online or by installing a desktop app.| Free/$13 per month for Essentials. | https://app.clipchamp.com/ |
+| Microsoft Video Editor | Doesn't provide a timeline for editing making the task difficult and time consuming. Limited export options (540p, 720p and 1080p.) | Free (included with Windows, in the Photos app and standalone) | Pre-installed |
 | Filmora | test | Free | https://filmora.wondershare.net/filmora-video-editor.html |
 | DaVinci Resolve| test | Free | HTTP:// |
 | VideoPad | test | Free | HTTP:// |
