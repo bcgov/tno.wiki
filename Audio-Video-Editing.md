@@ -19,6 +19,8 @@ For each package, the following steps were followed:
 1. Export the video as an mp4 file and ensure it plays.
 1. To save time, audio editing was not assessed, but each package allows the editing of uncompressed audio files.
 
+The product owner specified the following requirement for the exported video format: H.264 > MP4 > 352 x 288 > 25 fps. I have noted when a package is capable of meeting this requirement. One thing to note is that the files posted by the editors have a resolution of 320x240.
+
 The most intuitive packages allow you to drag and drop multiple media files into a media library. Media can be dragged from the library to a timeline in which they are cut into sections. The best packages support multiple timelines (one for each media file) that can be edited independently. Individual clips can be dragged between timelines and arranged in the correct order using the mouse.
 
 ## Findings
@@ -30,7 +32,7 @@ The most intuitive packages allow you to drag and drop multiple media files into
 | Wondershare Filmora | Excellent interface and functionality. Supports many mp4 export resolutions including 320x240 and 352x288. Also supports multiple frame rates including 25 fps, 24 fps and 30 fps. Can export using 15 different audio and video formats. | Currently US$79.99 for a perpetual license (down from US$146.95)| https://filmora.wondershare.net/filmora-video-editor.html |
 | VideoPad | Good interface with all the features of Filmora, but a little more difficult to use. Exports in 320x240 resolution, but not 352x288. Frame rates include 24, 25 and 30 fps. | Free | https://www.nchsoftware.com/videopad |
 | Shotcut | Not a very intuitive interface. There only seems to be a single timeline, so dragging and dropping a second video places it on top of the first one. Doing this overwrites the original clip where they overlap. Export options allow full customization of resolution and frame rate. Had trouble exporting the edited video and only completed the first 20%. | Free | https://shotcut.org |
-| Movavi Video Editor | test | Free | https://www.movavi.com/video-editor-plus/ |
+| Movavi Video Editor | Like Shotcut, Movavi uses a single timeline. I was able to split/splice the video clips successfully. Supports many export resolutions, frame rates and video formats including 320x240/352x288 and 25 fps mp4. | $54.95 per year. | https://www.movavi.com/video-editor-plus/ |
 | PowerDirector 365 | test | Free | HTTP:// |
 | WeVideo| test | Free | https://www.wevideo.com/ |
 | Avidimux | Video Format conversion package. | Free | HTTP:// |
