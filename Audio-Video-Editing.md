@@ -33,7 +33,7 @@ The most intuitive packages allow you to drag and drop multiple media files into
 | VideoPad | Good interface with all the features of Filmora, but a little more difficult to use. Exports in 320x240 resolution, but not 352x288. Frame rates include 24, 25 and 30 fps. | Free | https://www.nchsoftware.com/videopad |
 | Shotcut | Not a very intuitive interface. There only seems to be a single timeline, so dragging and dropping a second video places it on top of the first one. Doing this overwrites the original clip where they overlap. Export options allow full customization of resolution and frame rate. Had trouble exporting the edited video and only completed the first 20%. | Free | https://shotcut.org |
 | Movavi Video Editor | Like Shotcut, Movavi uses a single timeline. I was able to split/splice the video clips successfully. Supports many export resolutions, frame rates and video formats including 320x240/352x288 and 25 fps mp4. | CAD$54.95 per year. | https://www.movavi.com/video-editor-plus/ |
-| PowerDirector 365 | test | CAD$5.58 per month | https://www.cyberlink.com/index_en_CA.html |
+| PowerDirector 365 | Intuitive interface with multiple timelines. Files can be split/spliced by dragging and dropping between timelines. This package asks if you want to leave a gap when deleting unwanted sections, which takes a bit of time to respond to. Allows the definition of export profiles that support 320x240 resolution, but no 352x288. Good choice of frame rates including 25 fps. | CAD$5.58 per month | https://www.cyberlink.com/index_en_CA.html |
 | WeVideo| test | Free | https://www.wevideo.com/ |
 | Avidimux | Video Format conversion package. | Free | HTTP:// |
 | VideoProc Vlogger | test | Free | HTTP:// |
