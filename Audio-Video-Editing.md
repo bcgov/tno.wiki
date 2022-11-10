@@ -23,5 +23,20 @@ For each package, the following steps were followed:
 
 | Package | Assessment | Price | Website |
 |------------------|-----------------|-----------------|-------------|
-| test | test | test | HTTP:// |
+| Clickchamp | test | Free | HTTP:// |
+| Microsoft Video Editor | test | Free | HTTP:// |
+| Filmora | test | Free | HTTP:// |
+| DaVinci Resolve| test | Free | HTTP:// |
+| VideoPad | test | Free | HTTP:// |
+| Shotcut | test | Free | HTTP:// |
+| Movavi Video Editor | test | Free | HTTP:// |
+| PowerDirector 365 | test | Free | HTTP:// |
+| WeVideo| test | Free | https://www.wevideo.com/ |
+| Avidimux | Video Format conversion package. | Free | HTTP:// |
+| VideoProc Vlogger | test | Free | HTTP:// |
+| MAGIX Movie Studios 2023 | The package would not run. | Free | HTTP:// |
+| EaseUS | test | Free | [HTTP://](https://multimedia.easeus.com/video-editor/index.html) |
+| MiniTool MovieMaker | test | Free | HTTP:// |
+| OpenShot | test | Free | HTTP:// |
+| Vegas Pro 20 | test | Free | HTTP:// |
 
