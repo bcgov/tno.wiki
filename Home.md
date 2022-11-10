@@ -42,7 +42,7 @@ Today's News Online (TNO) is a news aggregation system that takes in news source
 | [App: Subscriber](App-Subscriber)                                           | React - Web application to support subscribers viewing and searching content                |
 | [Historical User Management](Historical-User-Management)                    | Historical solution sign-up and management of user authentication                           |
 | [Historical Scheduling](Scheduling)                                         | Jorel scheduling review and new system design pointers                                      |
-| [Audio/Video Editing](Scheduling)                                         | Jorel scheduling review and new system design pointers                                      |
+| [Audio/Video Editing](Audio-Video-Editing)                                         | Jorel scheduling review and new system design pointers                                      |
 
 ## Primary Features
 
