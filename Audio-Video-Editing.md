@@ -19,17 +19,18 @@ For each package, the following steps were followed:
 1. Export the video as an mp4 file and ensure it plays.
 1. To save time, audio editing was not assessed, but each package allows the editing of uncompressed audio files.
 
+The most intuitive packages allow you to drag and drop multiple media files into a media library. Media can be dragged from the library to a timeline in which they are cut into sections. The best packages support multiple timelines (one for each media file) that can be edited independently. Individual clips can be dragged between timelines and arranged in the correct order using the mouse.
+
 ## Findings
 
 | Package | Assessment | Price | Website |
 |------------------|-----------------|-----------------|-------------|
 | Clipchamp | Intuitive and easy to use. Limited export options (480p, 720p and 1080p). Requires a Microsoft 365 subscription to run the free version. An "Essentials" version is available for a fee. Editing can be performed online or by installing a desktop app.| Free/$13 per month for Essentials. | https://app.clipchamp.com/ |
-| Microsoft Video Editor | Doesn't provide a timeline for editing making the task difficult and time consuming. Limited export options (540p, 720p and 1080p.) | Free (included with Windows, in the Photos app and standalone) | Pre-installed |
-| Filmora | test | Free | https://filmora.wondershare.net/filmora-video-editor.html |
-| DaVinci Resolve| test | Free | HTTP:// |
-| VideoPad | test | Free | HTTP:// |
-| Shotcut | test | Free | HTTP:// |
-| Movavi Video Editor | test | Free | HTTP:// |
+| Microsoft Video Editor | Uses a storyboard instead of a timeline for editing making the task disjointed and time-consuming. Limited export options (540p, 720p and 1080p.) | Free (included with Windows, in the Photos app and standalone) | Pre-installed |
+| Wondershare Filmora | Excellent interface and functionality. Supports many mp4 export resolutions including 320x240 and 352x288. Also supports multiple frame rates including 25 fps, 24 fps and 30 fps. Can export using 15 different audio and video formats. | Currently US$79.99 for a perpetual license (down from US$146.95)| https://filmora.wondershare.net/filmora-video-editor.html |
+| VideoPad | Good interface with all the features of Filmora, but a little more difficult to use. Exports in 320x240 resolution, but not 352x288. Frame rates include 24, 25 and 30 fps. | Free | https://www.nchsoftware.com/videopad |
+| Shotcut | Not a very intuitive interface. There only seems to be a single timeline, so dragging and dropping a second video places it on top of the first one. Doing this overwrites the original clip where they overlap. Export options allow full customization of resolution and frame rate. Had trouble exporting the edited video and only completed the first 20%. | Free | https://shotcut.org |
+| Movavi Video Editor | test | Free | https://www.movavi.com/video-editor-plus/ |
 | PowerDirector 365 | test | Free | HTTP:// |
 | WeVideo| test | Free | https://www.wevideo.com/ |
 | Avidimux | Video Format conversion package. | Free | HTTP:// |
