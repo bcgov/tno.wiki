@@ -1,9 +1,8 @@
 ## Rationale
 
-These are potential audio/video editors for Windows for use by MMIA staff on the new Government PC platform. The switch from Mac to Windows requires a replacement for Apple's Quicktime editor as this has not been supported on Windows since 2009. The ticket associated with this task (TNO-371) required the compilation of "a List of Viable Audio/Video Editing Software". A somewhat loose definition of "Viable" was taken in order to make this list as comprehensive as possible and to allow the editors to assess the viability of a product based on their own experience with it. Some packages were ruled out based on the following criteria:
+These are potential audio/video editors for Windows for use by MMIA staff on the new Government PC platform. The switch from Mac to Windows requires a replacement for Apple's Quicktime editor as this has not been supported on Windows since 2009. The ticket associated with this task (TNO-371) required the compilation of "a List of Viable Audio/Video Editing Software". A somewhat loose definition of "Viable" was taken in order to make this list as comprehensive as possible and to allow the editors to assess the viability of a product based on their own experience with it. Some packages were ruled out based on the following:
 
 1. The lowest pricing option available was deemed too high. This was hard to assess without any guidelines, but if the cost involved payments of hundreds of dollars per year or a perennial license that costs more than $300 the package was not assessed.
-1. The installer was over 1 Gigabyte in size, indicating that the package had more features than required.
 1. The software was written with a feature set fitting the Hollywood movie industry rather than the application at hand.
 
 All the packages assessed are available for immediate download online and provide free trial plans. 
