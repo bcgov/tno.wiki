@@ -2,7 +2,7 @@
 
 ### Background
 
-This commentary relates to TNO-758 - MP4 clips are not viewable in the browser. Jeremy F had issues playing some MP4 clips that were extracted from captured streams on Raspberry Pi devices in the server room. When played in the MMIA Editor interface, the audio worked but the video did not. The goal of this ticket was to explore different ffmpeg configurations to ensure that both the audio and video components of a clip worked.
+This commentary relates to TNO-758 - MP4 clips are not viewable in the browser. Jeremy F had issues playing some MP4 clips that were extracted from captured streams on Raspberry Pi devices in the server room. When played in the MMIA Editor interface, the audio worked but the video did not. The captured files were in mpg format and the extracted clips were mp4 files. The goal of this ticket was to explore different ffmpeg configurations to ensure that both the audio and video components of a clip worked.
 
 Jeremy and I determined that the most efficient approach would be to address the issue for captured streamed internet video (CBC Newsworld). This would allow me to work independently and not be constrained by the need for access to the server room or any of its contents. While this might not address all the issues with the Raspberry Pi based content, the findings would be applicable to captured content of all types.
 
@@ -33,7 +33,7 @@ I did find one limitation with this approach. If a file is played while recordin
 
 The next step was to determine if I could create a clip from a captured file.
 
-### Creating clips from mkv files using ffmpeg
+### Creating mp4 clips from mkv files using ffmpeg
 
 I configured the Clip service to extract a five-minute video from an mkv file while the Capture service was writing to it. I started the Clip service locally and it successfully extracted the clip, showing that clips can also be extracted from in-progress mkv files. However, the audio and video components of the clip were out of sync.
 
