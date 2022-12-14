@@ -1,3 +1,25 @@
+## Audio/Video clipping and presentation using HTML5 Video tag
+
+### Background
+
+This commentary relates to TNO-758 - MP4 clips are not viewable in the browser. Jeremy F had issues playing some MP4 clips that were extracted from captured streams on Raspberry Pi devices in the server room. When played in the MMIA Editor interface the audio worked, but the video did not. The goal of this ticket was to explore different ffmpeg configurations to ensure that both the audio and video components of a clip worked.
+
+Jeremy and I determined that the most efficient approach would be to address the issue for captured streamed internet video (CBC Newsworld). This would allow me to work independently and not be constrained by the need for access to the server room or any of its contents. While this might not address all the issues with the Raspberry Pi based content, the findings would be applicable to captured content of all types.
+
+### Limitations of the HTML5 video tag
+
+The HTML5 video tag supports three formats:
+
+* MP4
+* WebM
+* Ogg
+
+MP4 and WebM are container formats which can include audio, video and subtitle streams in a single file. These components are kept in sync with each other using timestamps. For our purposes, we will be using the H.264 codec for video compression and the ogg (vorbis) format for audio. 
+
+Although the formally supported formats are limited to those listed above, the browser manufacturer can support others. There is no direct link between the container format and the extension assigned to a particular file. The WebM container format is based on the Matroska standard and WebM files typically have the extension .mkv (Matroska Video). These files will play successfully in the latest versions of Microsoft Edge, Google Chrom and Firefox.
+
+## Audio/Video editiors
+
 ### Rationale
 
 These are potential audio/video editors for Windows for use by MMIA staff on the new Government PC platform. The switch from Mac to Windows requires a replacement for Apple's Quicktime editor as this has not been supported on Windows since 2009. The ticket associated with this task (TNO-371) required the compilation of "a List of Viable Audio/Video Editing Software". A somewhat loose definition of "Viable" was taken in order to make this list as comprehensive as possible and to allow the editors to assess the viability of a product based on their own experience with it. Some packages were ruled out based on the following:
