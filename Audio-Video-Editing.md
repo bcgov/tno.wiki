@@ -4,6 +4,8 @@
 
 This commentary relates to TNO-758 - MP4 clips are not viewable in the browser. Jeremy F had issues playing some MP4 clips that were extracted from captured streams on Raspberry Pi devices in the server room. When played in the MMIA Editor interface, the audio worked but the video did not. The captured files were in mpg format and the extracted clips were mp4 files. The goal of this ticket was to explore different ffmpeg configurations to ensure that both the audio and video components of a clip worked.
 
+This ticket should involve few, if any, code changes as most of the issues can be addressed by changing the ingests' configuration, such as modifying the extension of the capture file name or customizing the copy arguments for the clip ingest. As such this is largely a research task rather than a coding one and will not require a pull request.
+
 Jeremy and I determined that the most efficient approach would be to address the issue for captured streamed internet video (CBC Newsworld). This would allow me to work independently and not be constrained by the need for access to the server room or any of its contents. While this might not address all the issues with the Raspberry Pi based content, the findings would be applicable to captured content of all types.
 
 ### Limitations of the HTML5 video tag
@@ -20,7 +22,7 @@ Although the formally supported formats are limited to those listed above, the b
 
 ### Capturing mkv files using ffmpeg
 
-Our initial solution for video capture involved writing to .mp4 files. It became clear that this would prevent us from viewing or clipping a stream while recording was in progress. It also made files that had failed during recording unreadable. One potential solution was to write to a different container format, so experiments were undertaken using mpg, resulting in the reported behaviour. I chose the Matroska format as a third option. Ffmpeg automatically determines the output format from the extension of the output file provided, so writing to Capture.mkv ensures that the resulting file uses the Matroska format.
+Our initial solution for video capture involved writing to .mp4 files. It became clear that this would prevent us from viewing or clipping a stream while recording was in progress. It also made files that had failed during recording unreadable. One potential solution was to write to a different container format, so experiments were undertaken using mpg, resulting in the behaviour reported in TNO-758. I chose the Matroska format as a third option. Ffmpeg automatically determines the output format from the extension of the output file provided, so writing to Capture.mkv ensures that the resulting file uses the Matroska format.
 
 I used the capture service to record the CBC Newsworld stream to the local file `14-27-40-CBC News - 01.mkv` in the CBC capture directory for that day and determined the following:
 
