@@ -47,7 +47,7 @@ which copies the audio and video between the source and destination files withou
 
 -c:v libx264 -c:a copy
 
-These results should be verified using video captured in the server room when time allows.
+These results should be verified using video captured in the server room when the resources are accessible.
 
 ## Audio/Video editing software
 
