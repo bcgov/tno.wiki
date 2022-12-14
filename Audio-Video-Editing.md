@@ -1,4 +1,4 @@
-## Audio/Video clipping and presentation using HTML5 Video tag
+## Audio/Video clipping and presentation using HTML5 Video tags
 
 ### Background
 
@@ -16,9 +16,28 @@ The HTML5 video tag supports three formats:
 
 MP4 and WebM are container formats which can include audio, video and subtitle streams in a single file. These components are kept in sync with each other using timestamps. For our purposes, we will be using the H.264 codec for video compression and the ogg (vorbis) format for audio. 
 
-Although the formally supported formats are limited to those listed above, the browser manufacturer can support others. There is no direct link between the container format and the extension assigned to a particular file. The WebM container format is based on the Matroska standard and WebM files typically have the extension .mkv (Matroska Video). These files will play successfully in the latest versions of Microsoft Edge, Google Chrom and Firefox.
+Although the formally supported formats are limited to those listed above, the browser manufacturer can support others. There is no direct link between the container format and the extension assigned to a particular file. The WebM container format is based on the Matroska standard and WebM files typically have the extension mkv (Matroska Video). These files will play successfully in the latest versions of Microsoft Edge, Google Chrome and Firefox.
 
-## Audio/Video editiors
+### Capturing mkv files using ffmpeg
+
+Our initial solution for video capture involved writing to .mp4 files. It became clear that this would prevent us from viewing or clipping a stream while recording was in progress. It also made files that had failed during recording unreadable. One potential solution would be to write to a different container format, so I chose the Matroska format. Ffmpeg automatically determines the output format from the extension of the output file provided, so writing to Capture.mkv ensures that the resulting file uses the Matroska format.
+
+I used the capture service to record the CBC Newsworld stream to the local file `14-27-40-CBC News - 01.mkv` in the CBC capture directory for that day and determined the following:
+
+* The file was captured without error.
+* Accessing the file from the storage menu of the editor app allowed me to play it in the browser.
+* The file played successfully while it was being recorded.
+* The file still played successfully after the capture process was terminated prematurely.
+
+If did find one limitation with this approach. If a file is played while recording is in progress the progress bar does not provide much control over playback. Normally the current position of the playback head is displayed in minutes and seconds and the total length of the video is also displayed on the timeline. In this case, because the length of the video is increasing as playback progresses, the position of the playback head is indeterminate. Also, only the portion of the video that was recorded prior to the file being accessed will play, e.g., if the recording started 1 minute 35 seconds prior to viewing, only the first 1 minute and 35 seconds of video will play. 
+
+The next step was to determine if I could create a clip from a captured file.
+
+### Creating clips from mkv files using ffmpeg
+
+I configured the Clip service to extract a five-minute video from an mkv file while the Capture service was writing to it. I started the Clip service locally and it successfully extracted the clip, showing that clips can also be extracted from in-progress captures. However, the audio and video components of the clip were out of sync.
+
+## Audio/Video editing software
 
 ### Rationale
 
