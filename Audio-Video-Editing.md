@@ -1,4 +1,4 @@
-## Rationale
+### Rationale
 
 These are potential audio/video editors for Windows for use by MMIA staff on the new Government PC platform. The switch from Mac to Windows requires a replacement for Apple's Quicktime editor as this has not been supported on Windows since 2009. The ticket associated with this task (TNO-371) required the compilation of "a List of Viable Audio/Video Editing Software". A somewhat loose definition of "Viable" was taken in order to make this list as comprehensive as possible and to allow the editors to assess the viability of a product based on their own experience with it. Some packages were ruled out based on the following:
 
@@ -7,7 +7,7 @@ These are potential audio/video editors for Windows for use by MMIA staff on the
 
 All the packages assessed are available for immediate download online and provide free trial plans. 
 
-## Approach
+### Approach
 
 For each package, the following steps were followed:
 
@@ -24,7 +24,7 @@ The most intuitive packages allow you to drag and drop multiple media files into
 
 The more expensive solutions provide features that are not required by TNO editors. These include transitions, effects, colour management and rich media libraries that include music and images. The free solutions tend not to have these features, but as TNO editors do not use them this is not important.
 
-## Findings
+### Findings
 
 | Package | Assessment | Price | Website |
 |------------------|-----------------|-----------------|-------------|
