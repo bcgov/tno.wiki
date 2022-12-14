@@ -29,13 +29,23 @@ I used the capture service to record the CBC Newsworld stream to the local file 
 * The file played successfully while it was being recorded.
 * The file still played successfully after the capture process was terminated prematurely.
 
-If did find one limitation with this approach. If a file is played while recording is in progress the progress bar does not provide much control over playback. Normally the current position of the playback head is displayed in minutes and seconds and the total length of the video is also displayed on the timeline. In this case, because the length of the video is increasing as playback progresses, the position of the playback head is indeterminate. Also, only the portion of the video that was recorded prior to the file being accessed will play, e.g., if the recording started 1 minute 35 seconds prior to viewing, only the first 1 minute and 35 seconds of video will play. 
+If did find one limitation with this approach. If a file is played while recording is in progress the progress bar does not provide much control over playback. Normally the current position of the playback head is displayed in minutes and seconds and the total length of the video is also displayed on the timeline. In this case, because the length of the video is increasing as playback progresses, the position of the playback head is indeterminate. Also, only the portion of the video that was recorded prior to the file being accessed will play, e.g., if the recording started 1 minute 35 seconds prior to viewing, only the first 1 minute and 35 seconds of video will play. As our approach to playing captured streams has not been fleshed out, I'm not sure if this will be an issue.
 
 The next step was to determine if I could create a clip from a captured file.
 
 ### Creating clips from mkv files using ffmpeg
 
-I configured the Clip service to extract a five-minute video from an mkv file while the Capture service was writing to it. I started the Clip service locally and it successfully extracted the clip, showing that clips can also be extracted from in-progress captures. However, the audio and video components of the clip were out of sync.
+I configured the Clip service to extract a five-minute video from an mkv file while the Capture service was writing to it. I started the Clip service locally and it successfully extracted the clip, showing that clips can also be extracted from in-progress mkv files. However, the audio and video components of the clip were out of sync.
+
+This is due to the nature of asymmetric video compression where only the changes from the previous frame are recorded between keyframes. A keyframe is a full-frame snapshot from which the changes are calculated for the following frames until a new keyframe is provided. If a requested clip must start exactly ten minutes into the video it is possible that the frame at that timestamp is a partial one. In that case, the clip process will start extracting video from the following keyframe. This results in lip-sync issues. 
+
+The syncronization issue relates to the `copy` settings for the ffmpeg clip command. The default setting in the editor app is:
+
+-c:v copy -c:a copy
+
+which copies the audio and video between the source and destination files without re-encoding. The issue was resolved by re-encoding the video using the H.264 codec library libx264 as follows:
+
+-c:v libx264 -c:a copy
 
 ## Audio/Video editing software
 
