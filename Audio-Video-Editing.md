@@ -2,7 +2,7 @@
 
 ### Background
 
-This commentary relates to TNO-758 - MP4 clips are not viewable in the browser. Jeremy F had issues playing some MP4 clips that were extracted from captured streams on Raspberry Pi devices in the server room. When played in the MMIA Editor interface the audio worked, but the video did not. The goal of this ticket was to explore different ffmpeg configurations to ensure that both the audio and video components of a clip worked.
+This commentary relates to TNO-758 - MP4 clips are not viewable in the browser. Jeremy F had issues playing some MP4 clips that were extracted from captured streams on Raspberry Pi devices in the server room. When played in the MMIA Editor interface, the audio worked but the video did not. The goal of this ticket was to explore different ffmpeg configurations to ensure that both the audio and video components of a clip worked.
 
 Jeremy and I determined that the most efficient approach would be to address the issue for captured streamed internet video (CBC Newsworld). This would allow me to work independently and not be constrained by the need for access to the server room or any of its contents. While this might not address all the issues with the Raspberry Pi based content, the findings would be applicable to captured content of all types.
 
