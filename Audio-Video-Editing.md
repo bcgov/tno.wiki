@@ -37,7 +37,7 @@ The next step was to determine if I could create a clip from a captured file.
 
 I configured the Clip service to extract a five-minute video from an mkv file while the Capture service was writing to it. I started the Clip service locally and it successfully extracted the clip, showing that clips can also be extracted from in-progress mkv files. However, the audio and video components of the clip were out of sync.
 
-This is due to the nature of asymmetric video compression where only the changes from the previous frame are recorded between keyframes. A keyframe is a full-frame snapshot from which the changes are calculated for the following frames until a new keyframe is provided. If a requested clip must start exactly ten minutes into the video it is possible that the frame at that timestamp is a partial one. In that case, the clip process will start extracting video from the following keyframe. This results in lip-sync issues. 
+This is due to the nature of asymmetric video compression where only the changes from the previous frame are recorded between keyframes. A keyframe is a full-frame snapshot from which the changes are calculated for the following frames until a new keyframe is provided. If a requested clip must start exactly ten minutes into the video, it is possible that the frame at that timestamp is a partial one. In that case, the clip process will start extracting video from the following keyframe. This results in lip-sync issues. 
 
 The syncronization issue relates to the `copy` settings for the ffmpeg clip command. The default setting in the editor app is:
 
