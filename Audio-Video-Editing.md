@@ -20,7 +20,7 @@ Although the formally supported formats are limited to those listed above, the b
 
 ### Capturing mkv files using ffmpeg
 
-Our initial solution for video capture involved writing to .mp4 files. It became clear that this would prevent us from viewing or clipping a stream while recording was in progress. It also made files that had failed during recording unreadable. One potential solution was to write to a different container format, so experiments were undertaken using mpg resulting in the reported behaviour. I chose the Matroska format as a third option. Ffmpeg automatically determines the output format from the extension of the output file provided, so writing to Capture.mkv ensures that the resulting file uses the Matroska format.
+Our initial solution for video capture involved writing to .mp4 files. It became clear that this would prevent us from viewing or clipping a stream while recording was in progress. It also made files that had failed during recording unreadable. One potential solution was to write to a different container format, so experiments were undertaken using mpg, resulting in the reported behaviour. I chose the Matroska format as a third option. Ffmpeg automatically determines the output format from the extension of the output file provided, so writing to Capture.mkv ensures that the resulting file uses the Matroska format.
 
 I used the capture service to record the CBC Newsworld stream to the local file `14-27-40-CBC News - 01.mkv` in the CBC capture directory for that day and determined the following:
 
