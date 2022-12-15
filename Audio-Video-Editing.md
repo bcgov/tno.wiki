@@ -16,7 +16,7 @@ The HTML5 video tag supports three formats:
 * WebM
 * Ogg
 
-MP4 and WebM are container formats which can include audio, video and subtitle streams in a single file. These components are kept in sync with each other using timestamps. For our purposes, we will be using the H.264 codec for video compression and the ogg (vorbis) format for audio. 
+MP4 and WebM are container formats which can include audio, video and subtitle streams in a single file. These components are kept in sync with each other using timestamps. For our purposes, we will be using the H.264 codec for video compression and the vorbis format for audio. 
 
 Although the formally supported formats are limited to those listed above, the browser manufacturer can support others. Also of note, a WebM file need not have the extension webm. The WebM container format is based on the Matroska standard and WebM files typically have the extension mkv (Matroska Video). These files will play successfully in the latest versions of Microsoft Edge, Google Chrome and Firefox.
 
