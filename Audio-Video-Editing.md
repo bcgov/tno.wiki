@@ -71,7 +71,7 @@ The following table summarizes the arguments used in the ffprobe command above:
 | -show_entries packet=pts | Select the Picture TimeStamp value from all packets. |
 | -of | Output format. |
 | compact=p=0:nk=1 | Use the compact output format and suppress all descriptive text |
-| -read_intervals 999999 | Seek to the position in the video stream indicated by the offset in seconds and return data relating to the previous Group Of Pictures (GOP). In order to get the last group of pictures in the stream you need to use an offset that is greater than or equal to the length of the stream. In our case, this is unlikely to exceed 24 hours (86,400 seconds) but using a larger value increases the utility of the command. A GOP, in the context of this command, is the set of packets written to the file since the previous keyframe. No more than a few dozen of these will be returned. |
+| -read_intervals 999999 | Seek to the position in the video stream indicated by the offset in seconds and return data relating to the previous Group Of Pictures (GOP). In order to get the last group of pictures in the stream an offset is required that is greater than or equal to the length of the stream. In our case, this is unlikely to exceed 24 hours (86,400 seconds) but using a larger value increases the utility of the command. A GOP, in the context of this command, is the set of packets written to the file since the previous keyframe. No more than a few dozen of these will be returned. |
 | -select_streams v:0 | Select the first video stream. |
 | live.mkv | The name of the file to probe. |
 | tail -1 | Only return the last picture time stamp in the list. |
