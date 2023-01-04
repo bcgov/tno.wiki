@@ -53,11 +53,15 @@ These results should be verified using video captured in the server room when th
 
 ### Obtaining the duration of an in-progress capture
 
-In researching the mkv format I successfully extracted clips from an in-progress recording on my development system. Unfortunately, it is not possible to extract the duration of such a stream as, in this case, the container metadata represents duration as N/A. The clip service relies on the availability of this information to determine whether the entire timespan of the clip exists within the captured file. The clip service currently retrieves the video duration using ffprobe as follows:
+In researching the mkv format I successfully extracted clips from an in-progress recording on my development system using ffmpeg, without the involvement of the clip service. Unfortunately, it is not possible to extract the duration of such a stream as, in this case, the container metadata represents duration as N/A. The clip service relies on the availability of this information to determine whether the entire timespan of the clip exists within the captured file. The clip service currently retrieves the video duration using ffprobe as follows:
 
 ffprobe -i '{inputFile}' -show_format -v quiet | sed -n 's/duration=//p'
 
-These in-progress mkv recordings can be opened and viewed on Windows using the VLC media player. In such a case the `duration` field of the video metadata is blank, when viewed in the VLC player's media information dialog, but the length of the video stream is shown at the end of the timeline under the video frame. This means this information must be available in 
+These in-progress mkv recordings can be opened and viewed on Windows using the VLC media player. In such a case the `duration` field of the video metadata is blank, when viewed in the VLC player's media information dialog, but the length of the video stream is shown at the end of the timeline beneath the video frame. This means this information is available in the file in some form. I was able to retrieve the current duration of an in-progress mkv recording using the following command:
+
+ffprobe -v 0 -show_entries packet=pts -of compact=p=0:nk=1 -read_intervals 999999 -select_streams v:0 live.mkv | tail -1
+
+This command relies on the hierarchical structure of the file to retrieve the Picture Timestamp of the final packet in the container's first video stream. The file's hierarchy can be defined as follows: Container>Stream>Packet>Frame. Each packet of frames contains a picture timestamp (pts) indicating the offset of that packet, in milliseconds, from the start of the file. 
 
 ## Audio/Video editing software
 
