@@ -76,6 +76,8 @@ The following table summarizes the arguments used in the ffprobe command above:
 | live.mkv | The name of the file to probe. |
 | tail -1 | Only return the last picture time stamp in the list. |
 
+In testing, this command returned the value `11215367` indicating a stream duration of 187 minutes.
+
 ## Audio/Video editing software
 
 ### Rationale
