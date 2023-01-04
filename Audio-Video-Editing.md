@@ -37,7 +37,7 @@ The next step was to determine if I could create a clip from a captured file.
 
 ### Creating mp4 clips from mkv files using ffmpeg
 
-I configured the Clip service to extract a five-minute video from an mkv file while the Capture service was writing to it. I started the Clip service locally and it successfully extracted the clip, showing that clips can also be extracted from in-progress mkv files. However, the audio and video components of the clip were out of sync.
+I configured the Clip service to extract a five-minute video from an mkv file while the Capture service was writing to it. I started the Clip service locally and it successfully extracted the clip, showing that clips can also be extracted from in-progress mkv files. (In a later conversation with Jeremy it became clear that the clip service allows clip extraction by copying the in-progress video to a second file - see "Obtaining the duration of an in-progress capture" below.) The audio and video components of the clip extracted in this way were out of sync.
 
 This is due to the nature of asymmetric video compression where only the changes from the previous frame are recorded between keyframes. A keyframe is a full-frame snapshot from which the changes are calculated for the following frames until a new keyframe is provided. If a requested clip must start exactly ten minutes into the video, it is possible that the frame at that timestamp is a partial one. In that case, the clip process will start extracting video from the following keyframe. This can result in lip-sync issues. 
 
@@ -50,6 +50,14 @@ which copies the audio and video between the source and destination files withou
 -c:v libx264 -c:a copy
 
 These results should be verified using video captured in the server room when the resources are accessible.
+
+### Obtaining the duration of an in-progress capture
+
+In researching the mkv format I successfully extracted clips from an in-progress recording on my development system. Unfortunately, it is not possible to extract the duration of such a stream as, in this case, the container metadata represents duration as N/A. The clip service relies on the availability of this information to determine whether the entire timespan of the clip exists within the captured file. The clip service currently retrieves the video duration using ffprobe as follows:
+
+ffprobe -i '{inputFile}' -show_format -v quiet | sed -n 's/duration=//p'
+
+These in-progress mkv recordings can be opened and viewed on Windows using the VLC media player. In such a case the `duration` field of the video metadata is blank, when viewed in the VLC player's media information dialog, but the length of the video stream is shown at the end of the timeline under the video frame. This means this information must be available in 
 
 ## Audio/Video editing software
 
