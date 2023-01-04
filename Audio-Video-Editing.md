@@ -67,7 +67,7 @@ The following table summarizes the arguments used in the ffprobe command above:
 
 | Argument | Description |
 |----------|-------------|
-| -v 0 | Suppress all output except errors. |
+| -v 0 | Limit output to the fields requested, but report errors. |
 | -show_entries packet=pts | Select the Picture TimeStamp value from all packets. |
 | -of | Output format. |
 | compact=p=0:nk=1 | Use the compact output format and suppress all descriptive text |
