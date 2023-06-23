@@ -11,11 +11,9 @@ _Within one year of launch, our goal is to generate over M dollars revenue annua
 
 **Product Roadmap**
 
-[Product Roadmap Jan 2023.pptx](https://github.com/bcgov/tno/files/10563155/Product.Roadmap.Jan.2023.pptx)
+[MMIA Roadmap 2023_24_June 16 2023.pptx](https://github.com/bcgov/tno/files/11850287/MMIA.Roadmap.2023_24_June.16.2023.pptx)
 
 ![image](https://user-images.githubusercontent.com/53833920/216195976-8792f304-8cb3-4859-8682-c95505573a8f.png)
-![image](https://user-images.githubusercontent.com/53833920/216196042-4390190d-068f-4b89-9ecc-cefd3f4cef48.png)
-![image](https://user-images.githubusercontent.com/53833920/216196097-15acb1a2-127c-4fbb-8cf4-6ec451fc1040.png)
-![image](https://user-images.githubusercontent.com/53833920/216196143-e87e63c2-6f0e-4a7d-9586-5bbe7dd8abc8.png)
-![image](https://user-images.githubusercontent.com/53833920/216196239-54bec674-91a4-4ac2-8406-6b240cead423.png)
+
+![MMIA Roadmap 2023_24_June 16 2023](https://github.com/bcgov/tno/assets/14224382/7deaaffd-0909-4591-a9ac-6d09043ea666)
 
