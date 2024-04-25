@@ -80,8 +80,8 @@ Copy files from one location to another.
 
 ### Event Handler Service
 
-
+Provides adhoc functionality when it receives a message to do work.  One example is cleaning folders of their content.
 
 ### Scheduler Service
 
-Send messages to other services based on a schedule to auto generate notifications and reports.
+Send messages to other services based on a schedule to auto generate notifications, reports, and events.
