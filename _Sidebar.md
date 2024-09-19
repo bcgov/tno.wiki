@@ -1,1 +1,2 @@
-# Support
+
+[Support](support/README.md)
