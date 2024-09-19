@@ -1,3 +1,2 @@
-[Home](Home)
-
-[Support](Support)
+* [Home](Home)
+* [Support](Support)
