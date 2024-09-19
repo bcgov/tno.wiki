@@ -25,3 +25,11 @@ Today's News Online (TNO) is a news aggregation system that takes in news source
 - [Development](Development)
 - [Architecture](Architecture)
 - [Support](Support)
+
+## Objective
+
+The intent of this project is to modernize the TNO platform, redesigning, -re-architecting and rebuilding the TNO system to meet the growing demand and reporting requirements of the system.
+
+> The solution will be design with the following goals; Modern, Containerized, Cloud, Microservice, Secure, Responsive, Scalable, Maintainable, Upgradeable, and Engaging.
+
+[![Features](assets/features.png)](assets/features.png)
