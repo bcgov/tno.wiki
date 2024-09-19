@@ -70,7 +70,7 @@ Nginx is used as a reverse-proxy to the two web applications. This provides the 
 
 #### High Level Architecture
 
-![Architecture](../assets/architecture-high-level.png)
+![Architecture](assets/architecture-high-level.png)
 
 ### Ingestion Services
 
@@ -78,7 +78,7 @@ Content is added to the solution through two primary processes. The majority of 
 
 The following diagram explains how the ingestion process works. These services through configuration pull in content from 3rd parties and send messages to Kafka. Then the Content Service, which is a Kafka Consumer and Producer receives these messages and adds the content to the PostgreSQL database. Once it has completed its work it sends a new message to Kafka to ask for the content to be indexed. The Indexing Service, which is a Kafka Consumer and Producer receives this new message and indexes the content in Elasticsearch. Once it has completed its work it sends a new message to Kafka to inform the system that this content is now available to Subscribers. Which also results in other unrelated Kafka Consumer services to pick up the message and perform their respective actions to the content.
 
-![Ingest Service Workflow](../assets/ingest-services-workflow.png)
+![Ingest Service Workflow](assets/ingest-services-workflow.png)
 
 #### Syndication Service
 
